@@ -35,7 +35,7 @@ export function layout(title, active, content, route = active || '/') {
     <nav aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
     <div class="header-actions">
       <a href="/explore#catalog-search" class="nav-search" aria-label="Search software">${glass}<span>Search</span></a>
-      <button class="theme" type="button" aria-label="Switch to light theme">☼</button></div>
+      <button class="theme" type="button" aria-label="Switch to light theme">&#x263C;</button></div>
   </div></header>
   <main id="main" class="wrap"><div id="save-error" role="alert"></div>${content}</main>
   <footer class="footer"><div class="wrap footer-inner">

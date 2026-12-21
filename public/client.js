@@ -32,7 +32,7 @@ for (const button of document.querySelectorAll('.copy')) {
 const theme = document.querySelector('.theme');
 function updateThemeButton() {
   const light = root.dataset.theme === 'light';
-  theme.textContent = light ? 'â˜¾' : 'â˜¼';
+  theme.textContent = light ? '\u263E' : '\u263C';
   theme.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
 }
 updateThemeButton();
