@@ -1,3 +1,5 @@
+﻿import { inject } from '/vercel-analytics.js';
+inject({ mode: 'production' });
 
 const root = document.documentElement;
 function discardFailedImage(image) {
@@ -30,7 +32,7 @@ for (const button of document.querySelectorAll('.copy')) {
 const theme = document.querySelector('.theme');
 function updateThemeButton() {
   const light = root.dataset.theme === 'light';
-  theme.textContent = light ? '☾' : '☼';
+  theme.textContent = light ? 'â˜¾' : 'â˜¼';
   theme.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
 }
 updateThemeButton();
@@ -313,3 +315,4 @@ if (filters) {
     results.setAttribute('aria-busy', 'false');
   }
 }
+
