@@ -1,0 +1,315 @@
+
+const root = document.documentElement;
+function discardFailedImage(image) {
+  if (image.matches('.app-mark img')) image.remove();
+}
+document.addEventListener('error', event => {
+  if (event.target instanceof HTMLImageElement) discardFailedImage(event.target);
+}, true);
+for (const image of document.images) {
+  if (image.complete && !image.naturalWidth) discardFailedImage(image);
+}
+
+for (const button of document.querySelectorAll('.copy')) {
+  button.addEventListener('click', async () => {
+    const code = button.previousElementSibling;
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      button.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      button.textContent = document.execCommand('copy') ? 'Copied' : 'Selected';
+    }
+    setTimeout(() => { button.textContent = 'Copy'; }, 1800);
+  });
+}
+const theme = document.querySelector('.theme');
+function updateThemeButton() {
+  const light = root.dataset.theme === 'light';
+  theme.textContent = light ? '☾' : '☼';
+  theme.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
+}
+updateThemeButton();
+let switchingTheme = false;
+theme.addEventListener('click', async () => {
+  if (switchingTheme) return;
+  const change = () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  try {
+    localStorage.setItem('rustysoft-theme', root.dataset.theme);
+  } catch {
+    // Theme stays active for the current page.
+  }
+  updateThemeButton();
+  };
+  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) { change(); return; }
+  switchingTheme = true;
+  const box = theme.getBoundingClientRect();
+  const x = box.left + box.width / 2, y = box.top + box.height / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth-x), Math.max(y, innerHeight-y));
+  try {
+    const transition = document.startViewTransition(change);
+    await transition.ready;
+    const animation = root.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${radius}px at ${x}px ${y}px)`]}, {duration:600,easing:'cubic-bezier(.65,0,.35,1)',pseudoElement:'::view-transition-new(root)',fill:'both'});
+    await animation.finished;
+    await transition.finished;
+  } catch { /* The theme remains usable if animation is unavailable. */ }
+  finally { switchingTheme = false; }
+});
+
+const searchInput = document.querySelector('main input[type="search"]');
+for (const key of document.querySelectorAll('.key')) {
+  key.addEventListener('click', () => key.closest('form, .searchbox')?.querySelector('input[type="search"]')?.focus());
+}
+document.addEventListener('keydown', event => {
+  const shortcut = (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k';
+  if (!shortcut && (event.key !== '/' || event.ctrlKey || event.altKey || event.metaKey ||
+      event.target.closest('input, textarea, select, [contenteditable]'))) return;
+  event.preventDefault();
+  if (searchInput) searchInput.focus();
+  else location.assign('/explore#catalog-search');
+});
+
+const prefix = 'rustysoft-saved:';
+const saveError = document.querySelector('#save-error');
+const findApps = document.querySelector('#find-apps');
+let refreshList;
+
+function isSaved(slug) {
+  try {
+    return localStorage.getItem(prefix + slug) === '1';
+  } catch {
+    saveError.textContent = 'Enable site storage to use bookmarks.';
+    return false;
+  }
+}
+
+function updateBookmarks() {
+  for (const button of document.querySelectorAll('[data-save]')) {
+    const saved = isSaved(button.dataset.save);
+    button.hidden = false;
+    button.setAttribute('aria-pressed', String(saved));
+    button.title = saved ? 'Remove from saved apps' : 'Save app';
+    const label = button.querySelector('span');
+    if (label) label.textContent = saved ? 'Saved' : 'Save';
+  }
+}
+
+function refreshBookmarks() {
+  if (findApps && refreshList) refreshList();
+  else updateBookmarks();
+}
+
+document.addEventListener('click', event => {
+  const button = event.target.closest('[data-save]');
+  if (!button) return;
+  const slug = button.dataset.save;
+  const index = [...document.querySelectorAll('[data-save]')].indexOf(button);
+  try {
+    if (isSaved(slug)) localStorage.removeItem(prefix + slug);
+    else localStorage.setItem(prefix + slug, '1');
+    saveError.textContent = '';
+  } catch {
+    saveError.textContent = 'Could not update bookmarks. Check browser storage settings.';
+    return;
+  }
+  refreshBookmarks();
+  if (findApps && !button.isConnected) {
+    const remaining = document.querySelectorAll('[data-save]');
+    (remaining[index] ?? remaining[index - 1] ?? (findApps.hidden ? searchInput : findApps)).focus();
+  }
+});
+window.addEventListener('storage', event => {
+  if (event.key === null || event.key.startsWith(prefix)) refreshBookmarks();
+});
+window.addEventListener('pageshow', refreshBookmarks);
+updateBookmarks();
+
+const homeSearch = document.querySelector('#home-search');
+if (homeSearch) {
+  const chips = document.querySelectorAll('[data-category]');
+  const grid = document.querySelector('#home-results .grid');
+  const featured = [...grid.children];
+  const title = document.querySelector('#home-title');
+  const all = document.querySelector('#all-matches');
+  let category = '';
+  let timer;
+  let catalog;
+  async function showMatches() {
+    catalog ??= Promise.all([
+      fetch('/api/search.json').then(response => {
+        if (!response.ok) throw new Error('Search index unavailable');
+        return response.json();
+      }),
+      import('./card.js'), import('./search.js')
+    ]);
+    try {
+      const [apps, { card }, { searchCatalog }] = await catalog;
+      const q = homeSearch.value.trim();
+      const matches = searchCatalog(apps, { q, category, sort: 'stars' });
+      const active = Boolean(q || category);
+      title.textContent = active ? (matches.length ? `${matches.length} matching ${matches.length === 1 ? 'app' : 'apps'}` : 'No matches. Try another name or category.') : 'Featured applications';
+      if (active) grid.innerHTML = matches.slice(0, 9).map(card).join('');
+      else grid.replaceChildren(...featured);
+      all.hidden = !active || matches.length <= 9;
+      all.href = '/explore?' + new URLSearchParams({ q, category, sort: 'stars' });
+      updateBookmarks();
+    } catch {
+      catalog = null;
+      title.textContent = 'Live search unavailable. Browse by category.';
+      grid.replaceChildren(...featured);
+      all.hidden = true;
+    }
+  }
+  title.setAttribute('aria-live', 'polite');
+  homeSearch.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(showMatches, 120);
+  });
+  for (const chip of chips) {
+    chip.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      category = chip.dataset.category;
+      for (const item of chips) item.setAttribute('aria-current', String(item === chip));
+      showMatches();
+    });
+  }
+  homeSearch.form.addEventListener('formdata', event => {
+    if (category) event.formData.set('category', category);
+  });
+}
+
+if (searchInput?.id === 'alternative-search') {
+  const count = document.querySelector('#alternative-count');
+  const normalize = value => value.toLowerCase().replace(/[ .-]/g, '');
+  const comparisons = [...document.querySelectorAll('.comparisons article')].map(node => ({
+    node, text: normalize(node.innerText)
+  }));
+  function filterComparisons() {
+    const query = normalize(searchInput.value);
+    let total = 0;
+    for (const { node, text } of comparisons) {
+      node.hidden = !text.includes(query);
+      if (!node.hidden) total++;
+    }
+    count.textContent = total ? `${total} comparison${total === 1 ? '' : 's'}` : 'No matches. Try a different app name.';
+  }
+  searchInput.addEventListener('input', filterComparisons);
+  filterComparisons();
+}
+
+const filters = document.querySelector('#filters');
+if (filters) {
+  const status = document.querySelector('#result-status');
+  const results = document.querySelector('#results');
+  const grid = results.querySelector('.grid');
+  const more = document.querySelector('#more-results');
+  const cards = new Map([...grid.children].map(card => [card.querySelector('a').pathname.split('/').pop(), card]));
+  const fields = new FormData(filters);
+  let visible = 24;
+  let timer;
+  const pageSize = 24;
+  const params = new URLSearchParams(location.search);
+  function syncControlsFromURL() {
+    for (const [key, fallback] of fields) {
+      const field = filters.elements.namedItem(key);
+      if (!field) continue;
+      field.value = (new URLSearchParams(location.search).get(key) ?? fallback).slice(0, 100);
+    }
+    const platform = filters.elements.namedItem('platform').value;
+    for (const button of filters.querySelectorAll('[data-platform-choice]')) button.setAttribute('aria-pressed', String(button.dataset.platformChoice === platform));
+    const category = filters.elements.namedItem('category').value;
+    for (const button of filters.querySelectorAll('[data-category-choice]')) button.setAttribute('aria-pressed', String(button.dataset.categoryChoice === category));
+  }
+  syncControlsFromURL();
+  results.setAttribute('aria-busy', 'true');
+  try {
+    const [response, { card }, { searchCatalog }] = await Promise.all([
+      fetch('/api/search.json'), import('./card.js'), import('./search.js')
+    ]);
+    if (!response.ok) throw new Error('Catalog unavailable');
+    const apps = await response.json();
+    function getCard(app) {
+      if (!cards.has(app.slug)) {
+        const template = document.createElement('template');
+        template.innerHTML = card(app);
+        cards.set(app.slug, template.content.firstElementChild);
+      }
+      return cards.get(app.slug);
+    }
+    function render() {
+      const criteria = Object.fromEntries(new FormData(filters));
+      const pool = findApps ? apps.filter(app => isSaved(app.slug)) : apps;
+      const matched = searchCatalog(pool, criteria);
+      const query = new URLSearchParams();
+      for (const [key, value] of Object.entries(criteria)) {
+        if (value && !(key === 'sort' && value === 'az')) query.set(key, value);
+      }
+      history.replaceState(history.state, '', location.pathname + (query.size ? '?' + query : '') + location.hash);
+      grid.replaceChildren(...matched.slice(0, visible).map(getCard));
+      updateBookmarks();
+      status.textContent = matched.length ? `Showing ${Math.min(visible, matched.length)} of ${matched.length} ${matched.length === 1 ? 'application' : 'applications'}` : 'No applications match. Try another search or clear your filters.';
+      more.hidden = matched.length <= visible;
+      if (findApps) {
+        findApps.hidden = pool.length > 0;
+        if (!pool.length) status.textContent = 'No saved apps yet. Use the bookmark button on any app to add it here.';
+      }
+    }
+    function resetPage() {
+      clearTimeout(timer);
+      visible = pageSize;
+      render();
+    }
+    filters.addEventListener('submit', event => { event.preventDefault(); resetPage(); });
+    filters.elements.namedItem('q').addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(resetPage, 170);
+    });
+    filters.querySelectorAll('select').forEach(select => select.addEventListener('change', resetPage));
+    filters.querySelectorAll('[data-platform-choice]').forEach(button => button.addEventListener('click', () => {
+      filters.elements.namedItem('platform').value = button.dataset.platformChoice;
+      for (const item of filters.querySelectorAll('[data-platform-choice]')) item.setAttribute('aria-pressed', String(item === button));
+      resetPage();
+    }));
+    filters.querySelectorAll('[data-category-choice]').forEach(button => button.addEventListener('click', () => {
+      filters.elements.namedItem('category').value = button.dataset.categoryChoice;
+      for (const item of filters.querySelectorAll('[data-category-choice]')) item.setAttribute('aria-pressed', String(item === button));
+      resetPage();
+    }));
+    document.querySelector('#clear-filters').addEventListener('click', () => {
+      filters.reset();
+      history.replaceState(history.state, '', location.pathname);
+      syncControlsFromURL();
+      resetPage();
+      filters.elements.namedItem('q').focus();
+    });
+    more.addEventListener('click', () => {
+      const oldCount = grid.children.length;
+      visible += pageSize;
+      render();
+      grid.children[oldCount]?.querySelector('a').focus();
+    });
+    refreshList = render;
+    render();
+    window.addEventListener('popstate', () => { syncControlsFromURL(); resetPage(); });
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting) || more.hidden) return;
+        visible += pageSize;
+        render();
+      }, { rootMargin: '0px 0px 250px 0px' });
+      observer.observe(more);
+    }
+    document.querySelector("#fallback").hidden = true;
+  } catch {
+    status.textContent = 'Interactive filters are temporarily unavailable. Browse by category to see all applications.';
+    filters.querySelectorAll('input, select, button').forEach(control => { control.disabled = true; });
+  } finally {
+    results.setAttribute('aria-busy', 'false');
+  }
+}

@@ -1,0 +1,2240 @@
+{
+  "alacritty": {
+    "website": "https://alacritty.org",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "Terminal emulator": "direct"
+    }
+  },
+  "altair": {
+    "website": "https://altair.gerstudio.com/",
+    "rust": 95,
+    "type": "Desktop",
+    "relations": {
+      "UniGetUI": "direct",
+      "Microsoft Store": "partial",
+      "winget": "partial"
+    }
+  },
+  "alter-zero": {
+    "website": null,
+    "rust": 88,
+    "type": "Terminal",
+    "relations": {
+      "Claude Code": "partial",
+      "Codex CLI": "partial"
+    }
+  },
+  "amdgpu_top": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "nvtop": "partial"
+    }
+  },
+  "anicraft": {
+    "website": null,
+    "rust": 95,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Animate": "partial"
+    }
+  },
+  "apiferry": {
+    "website": "https://saikatnjm.github.io/apiferry/",
+    "rust": 75,
+    "type": "Desktop",
+    "relations": {
+      "Postman": "partial"
+    }
+  },
+  "argus": {
+    "website": "https://argustask.com",
+    "rust": 78,
+    "type": "Desktop",
+    "relations": {
+      "Windows Task Manager": "direct"
+    }
+  },
+  "artcraft": {
+    "website": "https://getartcraft.com",
+    "rust": 59,
+    "type": "Desktop",
+    "relations": {}
+  },
+  "asciinema": {
+    "website": "https://asciinema.org",
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {
+      "script": "partial"
+    }
+  },
+  "ast-grep": {
+    "website": "https://ast-grep.github.io/",
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "Semgrep": "partial"
+    }
+  },
+  "atuin": {
+    "website": "https://atuin.sh",
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "Shell history search": "partial"
+    },
+    "release": "18.29.0",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "guide": "https://docs.atuin.sh/18.24/guide/installation/"
+  },
+  "bandwhich": {
+    "website": null,
+    "rust": 100,
+    "type": "Terminal",
+    "relations": {
+      "nethogs": "direct",
+      "iftop": "partial"
+    }
+  },
+  "basalt": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "Obsidian": "partial"
+    }
+  },
+  "bat": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "cat": "direct"
+    }
+  },
+  "biome": {
+    "website": "https://biomejs.dev",
+    "rust": 84,
+    "type": "Terminal",
+    "relations": {
+      "Prettier": "direct",
+      "ESLint": "partial"
+    }
+  },
+  "bore": {
+    "website": null,
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "ngrok": "partial"
+    }
+  },
+  "bottom": {
+    "website": "https://bottom.pages.dev",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "top / htop": "direct"
+    }
+  },
+  "brush": {
+    "website": "https://brush.sh",
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "Bash": "partial"
+    }
+  },
+  "cadcraft": {
+    "website": null,
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "AutoCAD": "partial"
+    }
+  },
+  "caligula": {
+    "website": null,
+    "rust": 86,
+    "type": "Terminal",
+    "relations": {
+      "balenaEtcher": "partial"
+    }
+  },
+  "caramel": {
+    "website": "https://caramel.video",
+    "rust": 71,
+    "type": "Terminal",
+    "relations": {
+      "Plex Media Server": "partial",
+      "Jellyfin": "partial",
+      "Emby Server": "partial"
+    }
+  },
+  "choose": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "cut": "partial"
+    }
+  },
+  "craft-anything": {
+    "website": null,
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {}
+  },
+  "craft-launcher": {
+    "website": null,
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {}
+  },
+  "csvlens": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "less": "partial"
+    }
+  },
+  "cyme": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "lsusb": "direct"
+    }
+  },
+  "czkawka": {
+    "website": null,
+    "rust": 44,
+    "type": "Terminal",
+    "relations": {
+      "dupeGuru": "partial",
+      "fdupes": "partial"
+    }
+  },
+  "dbdelve": {
+    "website": "https://dbdelve.github.io/",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "DBeaver": "partial",
+      "TablePlus": "partial",
+      "DataGrip": "partial"
+    }
+  },
+  "deckcraft": {
+    "website": "https://getartcraft.com/apps/slidecraft",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "PowerPoint": "partial"
+    }
+  },
+  "delta": {
+    "website": "https://dandavison.github.io/delta/",
+    "rust": 91,
+    "type": "Terminal",
+    "relations": {
+      "diff": "partial"
+    }
+  },
+  "deno": {
+    "website": "https://deno.com",
+    "rust": 61,
+    "type": "Terminal",
+    "relations": {
+      "Node.js": "partial"
+    }
+  },
+  "designcraft": {
+    "website": "https://getartcraft.com/apps/designcraft",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Adobe InDesign": "partial"
+    }
+  },
+  "deskdive": {
+    "website": "https://lymvista.github.io/DeskDive/",
+    "rust": 85,
+    "type": "Terminal",
+    "relations": {
+      "OpenAI Skydive": "partial"
+    }
+  },
+  "difftastic": {
+    "website": "https://difftastic.wilfred.me.uk/",
+    "rust": 80,
+    "type": "Terminal",
+    "relations": {
+      "diff": "partial"
+    }
+  },
+  "diskus": {
+    "website": null,
+    "rust": 100,
+    "type": "Terminal",
+    "relations": {
+      "du": "partial"
+    }
+  },
+  "diting": {
+    "website": "https://diting.aginx.net/",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "Chrome": "partial"
+    }
+  },
+  "dprint": {
+    "website": "https://dprint.dev",
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "Prettier": "partial"
+    }
+  },
+  "dua-cli": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "ncdu": "direct",
+      "du": "partial"
+    }
+  },
+  "dust": {
+    "website": null,
+    "rust": 78,
+    "type": "Terminal",
+    "relations": {
+      "du": "direct"
+    }
+  },
+  "dysk": {
+    "website": "https://dystroy.org/dysk",
+    "rust": 62,
+    "type": "Terminal",
+    "relations": {
+      "df": "partial"
+    }
+  },
+  "easytier": {
+    "website": "https://easytier.cn",
+    "rust": 83,
+    "type": "Terminal",
+    "relations": {
+      "ZeroTier": "partial",
+      "Tailscale": "partial"
+    }
+  },
+  "edit": {
+    "website": null,
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "nano": "partial"
+    }
+  },
+  "effectcraft": {
+    "website": "https://getartcraft.com/apps/effectcraft",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "Adobe After Effects": "partial"
+    }
+  },
+  "espanso": {
+    "website": "https://espanso.org",
+    "rust": 56,
+    "type": "Terminal",
+    "relations": {
+      "TextExpander": "direct"
+    }
+  },
+  "eza": {
+    "website": "https://eza.rocks",
+    "rust": 91,
+    "type": "Terminal",
+    "relations": {
+      "ls": "direct"
+    }
+  },
+  "fd": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "find": "direct"
+    }
+  },
+  "ferris-idea": {
+    "website": "https://damiendrash.github.io/ferris-idea/",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "IntelliJ IDEA Ultimate": "partial"
+    }
+  },
+  "ferrite": {
+    "website": null,
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "Typora": "partial"
+    }
+  },
+  "ferron": {
+    "website": "https://ferron.sh",
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "nginx": "partial",
+      "Apache HTTP Server": "partial"
+    }
+  },
+  "figcraft": {
+    "website": "https://getartcraft.com/apps/figcraft",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Figma": "partial"
+    }
+  },
+  "filmcraft": {
+    "website": "https://getartcraft.com/apps/filmcraft",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Premiere Pro": "partial",
+      "CapCut": "partial"
+    }
+  },
+  "fish": {
+    "website": "https://fishshell.com",
+    "rust": 70,
+    "type": "Terminal",
+    "relations": {
+      "Bash": "partial",
+      "Zsh": "partial"
+    }
+  },
+  "fnm": {
+    "website": "https://fnm.vercel.app",
+    "rust": 66,
+    "type": "Terminal",
+    "relations": {
+      "nvm": "direct"
+    }
+  },
+  "fontcraft": {
+    "website": null,
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {}
+  },
+  "fresh": {
+    "website": "https://getfresh.dev/",
+    "rust": 83,
+    "type": "Terminal",
+    "relations": {
+      "nano": "partial",
+      "VS Code": "partial"
+    }
+  },
+  "frust": {
+    "website": "https://frust.dev",
+    "rust": 95,
+    "type": "framework",
+    "relations": {
+      "Flutter": "partial"
+    }
+  },
+  "fselect": {
+    "website": "https://fselect.rocks",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "find": "partial"
+    }
+  },
+  "git-cliff": {
+    "website": "https://git-cliff.org",
+    "rust": 92,
+    "type": "Terminal",
+    "relations": {
+      "conventional-changelog": "direct"
+    }
+  },
+  "gitoxide": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "Git": "partial"
+    }
+  },
+  "gitu": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Magit": "partial"
+    }
+  },
+  "gitui": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "lazygit": "direct"
+    }
+  },
+  "glazewm": {
+    "website": null,
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "i3": "partial",
+      "FancyZones": "partial"
+    }
+  },
+  "gping": {
+    "website": null,
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {
+      "ping": "partial"
+    }
+  },
+  "greptimedb": {
+    "website": "https://greptime.com/product/db",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "InfluxDB": "partial"
+    }
+  },
+  "gridcraft": {
+    "website": null,
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Microsoft Excel": "partial"
+    }
+  },
+  "gyroflow": {
+    "website": "https://gyroflow.xyz",
+    "rust": 74,
+    "type": "Desktop",
+    "relations": {
+      "Warp Stabilizer": "partial"
+    }
+  },
+  "halloy": {
+    "website": "https://halloy.chat/",
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "HexChat": "direct"
+    }
+  },
+  "helix": {
+    "website": "https://helix-editor.com",
+    "rust": 76,
+    "type": "Terminal",
+    "relations": {
+      "Vim": "partial"
+    }
+  },
+  "hexyl": {
+    "website": null,
+    "rust": 100,
+    "type": "Terminal",
+    "relations": {
+      "xxd": "partial"
+    }
+  },
+  "himalaya": {
+    "website": "https://pimalaya.org",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Mutt": "partial"
+    }
+  },
+  "hurl": {
+    "website": "https://hurl.dev",
+    "rust": 72,
+    "type": "Terminal",
+    "relations": {
+      "Postman": "partial"
+    }
+  },
+  "hwatch": {
+    "website": null,
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "watch": "direct"
+    }
+  },
+  "hyperfine": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "time": "partial"
+    }
+  },
+  "iamb": {
+    "website": "https://iamb.chat",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Element": "partial"
+    }
+  },
+  "jan": {
+    "website": "https://jan.ai/",
+    "rust": 56,
+    "type": "Desktop",
+    "relations": {
+      "ChatGPT": "partial"
+    }
+  },
+  "jaq": {
+    "website": null,
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "jq": "partial"
+    }
+  },
+  "jj": {
+    "website": "https://jj-vcs.dev",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Git": "partial"
+    }
+  },
+  "jless": {
+    "website": "https://jless.io",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "jq": "partial"
+    }
+  },
+  "joshuto": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "ranger": "direct"
+    }
+  },
+  "just": {
+    "website": "https://just.systems",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "make": "partial"
+    }
+  },
+  "kdash": {
+    "website": "https://kdash-rs.github.io",
+    "rust": 92,
+    "type": "Terminal",
+    "relations": {
+      "k9s": "partial"
+    }
+  },
+  "kiri": {
+    "website": "https://runkiri.com",
+    "rust": 79,
+    "type": "Desktop",
+    "relations": {
+      "Docker Desktop": "partial"
+    }
+  },
+  "kmon": {
+    "website": "https://kmon.cli.rs",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "lsmod / modprobe": "partial"
+    }
+  },
+  "kotora": {
+    "website": "https://kotora.moe",
+    "rust": 80,
+    "type": "Desktop",
+    "relations": {
+      "Taiga": "partial"
+    }
+  },
+  "lapce": {
+    "website": "https://lap.dev/lapce/",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "VS Code": "partial"
+    }
+  },
+  "larafim": {
+    "website": null,
+    "rust": 69,
+    "type": "Desktop",
+    "relations": {
+      "Laravel Herd": "partial",
+      "Laragon": "partial"
+    }
+  },
+  "leanget": {
+    "website": "https://leanget.pages.dev",
+    "rust": 80,
+    "type": "Desktop",
+    "relations": {
+      "Internet Download Manager": "partial"
+    }
+  },
+  "lightcraft": {
+    "website": "https://getartcraft.com/apps/lightcraft",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Lightroom": "partial"
+    }
+  },
+  "lsd": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "ls": "direct"
+    }
+  },
+  "lurk": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "strace": "partial"
+    }
+  },
+  "lychee": {
+    "website": "https://lychee.cli.rs",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "LinkChecker": "partial"
+    }
+  },
+  "macchina": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "neofetch": "direct"
+    }
+  },
+  "magic-wormhole-rs": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "magic-wormhole": "direct"
+    }
+  },
+  "materialcraft": {
+    "website": "https://getartcraft.com/apps/materialcraft",
+    "rust": 93,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Substance 3D Designer": "partial"
+    }
+  },
+  "mcfly": {
+    "website": null,
+    "rust": 88,
+    "type": "Terminal",
+    "relations": {
+      "Shell history search": "partial"
+    }
+  },
+  "mdbook": {
+    "website": "https://rust-lang.github.io/mdBook/",
+    "rust": 76,
+    "type": "Terminal",
+    "relations": {
+      "GitBook": "partial"
+    }
+  },
+  "meilisearch": {
+    "website": "https://www.meilisearch.com",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Elasticsearch": "partial"
+    }
+  },
+  "miniserve": {
+    "website": null,
+    "rust": 91,
+    "type": "Terminal",
+    "relations": {
+      "http-server": "partial"
+    }
+  },
+  "mise": {
+    "website": "https://mise.jdx.dev",
+    "rust": 81,
+    "type": "Terminal",
+    "relations": {
+      "asdf": "direct",
+      "nvm": "partial",
+      "direnv": "partial",
+      "make": "partial"
+    }
+  },
+  "mister-download-manager": {
+    "website": "https://misterdownloadmanager.com",
+    "rust": 71,
+    "type": "Desktop",
+    "relations": {
+      "Internet Download Manager": "direct"
+    }
+  },
+  "monolith": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "SingleFile": "partial"
+    }
+  },
+  "muelle": {
+    "website": "https://muelle.crafter.run",
+    "rust": 83,
+    "type": "Desktop",
+    "relations": {
+      "Built-in taskbar": "partial"
+    }
+  },
+  "navi": {
+    "website": null,
+    "rust": 71,
+    "type": "Terminal",
+    "relations": {
+      "cheat": "partial"
+    }
+  },
+  "ncspot": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Spotify": "partial"
+    }
+  },
+  "neovide": {
+    "website": "https://neovide.dev",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "Vim": "partial"
+    }
+  },
+  "noir-player": {
+    "website": null,
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "MusicBee": "partial",
+      "foobar2000": "partial",
+      "Rhythmbox": "partial"
+    }
+  },
+  "nushell": {
+    "website": "https://www.nushell.sh/",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "Bash": "partial",
+      "Zsh": "partial",
+      "PowerShell": "partial"
+    }
+  },
+  "oculante": {
+    "website": null,
+    "rust": 94,
+    "type": "Desktop",
+    "relations": {
+      "IrfanView": "partial"
+    }
+  },
+  "oha": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "ApacheBench": "partial"
+    }
+  },
+  "onefetch": {
+    "website": "https://onefetch.dev",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "neofetch": "partial"
+    }
+  },
+  "openidea": {
+    "website": "https://openidea.sh",
+    "rust": 42,
+    "type": "Desktop",
+    "relations": {
+      "IntelliJ IDEA Ultimate": "partial"
+    }
+  },
+  "opentaskbar": {
+    "website": null,
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "Built-in taskbar": "partial"
+    }
+  },
+  "ouch": {
+    "website": null,
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {
+      "tar": "partial",
+      "zip / unzip": "partial"
+    }
+  },
+  "ox": {
+    "website": null,
+    "rust": 79,
+    "type": "Terminal",
+    "relations": {
+      "nano": "partial"
+    }
+  },
+  "oxipng": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "OptiPNG": "partial"
+    }
+  },
+  "oxker": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "lazydocker": "partial"
+    }
+  },
+  "oxlint": {
+    "website": "https://oxc.rs",
+    "rust": 81,
+    "type": "Terminal",
+    "relations": {
+      "ESLint": "partial"
+    }
+  },
+  "pathfinder": {
+    "website": null,
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "SmartGit": "partial"
+    }
+  },
+  "pdfcraft": {
+    "website": "https://getartcraft.com/apps/pdfcraft",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Acrobat": "partial"
+    }
+  },
+  "photocraft": {
+    "website": "https://getartcraft.com/apps/photocraft",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Photoshop": "partial"
+    }
+  },
+  "pingnoo-renew": {
+    "website": null,
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Pingnoo": "direct",
+      "mtr": "partial",
+      "traceroute": "partial"
+    }
+  },
+  "pixi": {
+    "website": "https://pixi.sh",
+    "rust": 88,
+    "type": "Terminal",
+    "relations": {
+      "Conda": "partial"
+    }
+  },
+  "polars": {
+    "website": "https://docs.pola.rs",
+    "rust": 60,
+    "type": "library",
+    "relations": {
+      "pandas": "partial"
+    }
+  },
+  "prek": {
+    "website": "https://prek.j178.dev/",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "pre-commit": "direct"
+    }
+  },
+  "presenterm": {
+    "website": "https://mfontanini.github.io/presenterm/",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "PowerPoint": "partial"
+    }
+  },
+  "procs": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "ps": "direct"
+    }
+  },
+  "pyrefly": {
+    "website": null,
+    "rust": 81,
+    "type": "Terminal",
+    "relations": {
+      "mypy": "partial",
+      "Pyright": "partial"
+    }
+  },
+  "qdrant": {
+    "website": "https://qdrant.tech",
+    "rust": 90,
+    "type": "Terminal",
+    "relations": {
+      "Milvus": "partial"
+    }
+  },
+  "qsv": {
+    "website": "https://qsv.dathere.com",
+    "rust": 72,
+    "type": "Terminal",
+    "relations": {
+      "csvkit": "partial"
+    }
+  },
+  "quickwit": {
+    "website": "https://quickwit.io",
+    "rust": 89,
+    "type": "Terminal",
+    "relations": {
+      "Elasticsearch": "partial"
+    }
+  },
+  "rage": {
+    "website": "https://age-encryption.org/v1",
+    "rust": 82,
+    "type": "Terminal",
+    "relations": {
+      "age": "direct"
+    }
+  },
+  "rainfrog": {
+    "website": null,
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "psql": "partial"
+    }
+  },
+  "rathole": {
+    "website": null,
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "ngrok": "partial"
+    }
+  },
+  "rio": {
+    "website": "https://rioterm.com",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "Terminal emulator": "direct"
+    }
+  },
+  "rip2": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "rm": "partial"
+    }
+  },
+  "ripgrep": {
+    "website": null,
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {
+      "grep": "direct",
+      "The Silver Searcher": "direct",
+      "ack": "direct"
+    }
+  },
+  "ripgrep-all": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "pdfgrep": "partial"
+    }
+  },
+  "rnote": {
+    "website": "https://rnote.flxzt.net",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "OneNote": "partial"
+    }
+  },
+  "rodeo": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "Midnight Commander": "partial",
+      "Vifm": "partial",
+      "ranger": "partial",
+      "lf": "partial",
+      "nnn": "partial"
+    }
+  },
+  "rqbit": {
+    "website": null,
+    "rust": 84,
+    "type": "Terminal",
+    "relations": {
+      "qBittorrent": "partial"
+    }
+  },
+  "rquickshare": {
+    "website": null,
+    "rust": 75,
+    "type": "Desktop",
+    "relations": {
+      "Quick Share": "partial"
+    }
+  },
+  "rscode": {
+    "website": "https://rscode.app",
+    "rust": 95,
+    "type": "Desktop",
+    "relations": {
+      "VS Code": "partial"
+    }
+  },
+  "ruff": {
+    "website": "https://docs.astral.sh/ruff",
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "Flake8": "direct",
+      "Black": "direct"
+    }
+  },
+  "ruffle": {
+    "website": "https://ruffle.rs",
+    "rust": 80,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Flash Player": "partial"
+    }
+  },
+  "rust-anything": {
+    "website": "https://rustanything.ai",
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {}
+  },
+  "rustbird": {
+    "website": null,
+    "rust": 95,
+    "type": "Desktop",
+    "relations": {
+      "Thunderbird": "partial"
+    }
+  },
+  "rustdesk": {
+    "website": "https://rustdesk.com",
+    "rust": 69,
+    "type": "Desktop",
+    "relations": {
+      "TeamViewer": "partial"
+    }
+  },
+  "rustfs": {
+    "website": "https://rustfs.com/download/",
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "MinIO": "partial"
+    }
+  },
+  "rustic": {
+    "website": "https://rustic.cli.rs",
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "restic": "direct"
+    }
+  },
+  "rustpm": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "PM2": "partial"
+    }
+  },
+  "rustscan": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Nmap": "partial"
+    }
+  },
+  "rustyfiles": {
+    "website": "https://rustyfiles.com",
+    "rust": 94,
+    "type": "Desktop",
+    "relations": {
+      "File Explorer": "partial",
+      "Finder": "partial"
+    }
+  },
+  "rustyremote": {
+    "website": null,
+    "rust": 100,
+    "type": "Desktop",
+    "relations": {
+      "mRemoteNG": "partial"
+    }
+  },
+  "safe-anything": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Semgrep": "partial",
+      "Gitleaks": "partial"
+    }
+  },
+  "satty": {
+    "website": "https://satty-org.github.io/Satty/",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Flameshot": "partial"
+    }
+  },
+  "sayglyph": {
+    "website": null,
+    "rust": 65,
+    "type": "Desktop",
+    "relations": {
+      "Wispr Flow": "partial"
+    }
+  },
+  "sccache": {
+    "website": null,
+    "rust": 94,
+    "type": "Terminal",
+    "relations": {
+      "ccache": "partial"
+    }
+  },
+  "sd": {
+    "website": null,
+    "rust": 85,
+    "type": "Terminal",
+    "relations": {
+      "sed": "partial"
+    }
+  },
+  "senzo": {
+    "website": null,
+    "rust": 55,
+    "type": "Desktop",
+    "relations": {
+      "Stremio": "partial",
+      "Kodi": "partial"
+    }
+  },
+  "serie": {
+    "website": "https://lusingander.github.io/serie/",
+    "rust": 100,
+    "type": "Terminal",
+    "relations": {
+      "tig": "partial"
+    }
+  },
+  "servo": {
+    "website": "https://servo.org",
+    "rust": 67,
+    "type": "Desktop",
+    "relations": {
+      "Chrome": "partial"
+    }
+  },
+  "skim": {
+    "website": null,
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "fzf": "direct"
+    }
+  },
+  "sleepytoken": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {}
+  },
+  "slumber": {
+    "website": "https://slumber.lucaspickering.me/",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "Postman": "partial"
+    }
+  },
+  "sniffnet": {
+    "website": "https://sniffnet.app",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Wireshark": "partial"
+    }
+  },
+  "sonora": {
+    "website": "https://sonorahq.org/",
+    "rust": 83,
+    "type": "Desktop",
+    "relations": {
+      "Spotify": "partial"
+    }
+  },
+  "soundcraft": {
+    "website": "https://getartcraft.com/apps/soundcraft",
+    "rust": 96,
+    "type": "Desktop",
+    "relations": {
+      "Digital audio workstation": "partial"
+    }
+  },
+  "sozu": {
+    "website": "https://www.sozu.io/",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "HAProxy": "partial"
+    }
+  },
+  "spotifast": {
+    "website": "https://spotifast.rocks/",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Spotify": "direct"
+    }
+  },
+  "spotify-player": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "Spotify": "partial"
+    }
+  },
+  "stalwart": {
+    "website": "https://stalw.art",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "Postfix": "partial",
+      "Dovecot": "partial"
+    }
+  },
+  "starship": {
+    "website": "https://starship.rs",
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "Oh My Posh": "direct"
+    }
+  },
+  "static-web-server": {
+    "website": "https://static-web-server.net",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "nginx": "partial"
+    }
+  },
+  "systemctl-tui": {
+    "website": null,
+    "rust": 85,
+    "type": "Terminal",
+    "relations": {
+      "systemctl": "partial"
+    }
+  },
+  "tabiew": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "VisiData": "partial"
+    }
+  },
+  "taqueria": {
+    "website": "https://taqueria.fly.dev/",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "Instagram": "partial"
+    }
+  },
+  "tauri": {
+    "website": "https://tauri.app",
+    "rust": 81,
+    "type": "framework",
+    "relations": {
+      "Electron": "partial"
+    }
+  },
+  "tealdeer": {
+    "website": "https://docs.tealdeer.org",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "man pages": "partial"
+    }
+  },
+  "television": {
+    "website": "https://alexpasmantier.github.io/television/",
+    "rust": 90,
+    "type": "Terminal",
+    "relations": {
+      "fzf": "partial"
+    }
+  },
+  "termscp": {
+    "website": "https://termscp.rs",
+    "rust": 96,
+    "type": "Terminal",
+    "relations": {
+      "WinSCP": "partial",
+      "FileZilla": "partial"
+    }
+  },
+  "termusic": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "cmus": "partial"
+    }
+  },
+  "texturecraft": {
+    "website": "https://getartcraft.com/apps/texturecraft",
+    "rust": 94,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Substance 3D Painter": "partial"
+    }
+  },
+  "tokei": {
+    "website": null,
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "cloc": "direct"
+    }
+  },
+  "trippy": {
+    "website": "https://trippy.rs",
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "mtr": "direct",
+      "traceroute": "partial"
+    }
+  },
+  "turso": {
+    "website": null,
+    "rust": 85,
+    "type": "Terminal",
+    "relations": {
+      "SQLite": "partial"
+    }
+  },
+  "twinkle-rs": {
+    "website": null,
+    "rust": 100,
+    "type": "Desktop",
+    "relations": {
+      "Twinkle Tray": "partial"
+    }
+  },
+  "typos": {
+    "website": null,
+    "rust": 99,
+    "type": "Terminal",
+    "relations": {
+      "codespell": "direct"
+    }
+  },
+  "typst": {
+    "website": "https://typst.app",
+    "rust": 84,
+    "type": "Terminal",
+    "relations": {
+      "LaTeX": "partial"
+    }
+  },
+  "uutils-coreutils": {
+    "website": "https://uutils.org",
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "GNU coreutils": "partial"
+    }
+  },
+  "uv": {
+    "website": "https://docs.astral.sh/uv",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "pip": "direct",
+      "Poetry": "partial"
+    }
+  },
+  "uzumaki": {
+    "website": "https://getuzumaki.app",
+    "rust": 89,
+    "type": "Desktop",
+    "relations": {
+      "Apple Music": "partial",
+      "Cider": "partial"
+    }
+  },
+  "vector": {
+    "website": "https://vector.dev",
+    "rust": 73,
+    "type": "Terminal",
+    "relations": {
+      "Logstash": "direct",
+      "Fluentd": "partial"
+    }
+  },
+  "vectorcraft": {
+    "website": "https://getartcraft.com/apps/vectorcraft",
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "Adobe Illustrator": "partial"
+    }
+  },
+  "vivid": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "dircolors": "partial"
+    }
+  },
+  "watchexec": {
+    "website": "https://watchexec.github.io",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "entr": "partial",
+      "nodemon": "partial"
+    }
+  },
+  "websocat": {
+    "website": null,
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "netcat": "partial"
+    }
+  },
+  "wezterm": {
+    "website": "https://wezterm.org/",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "Terminal emulator": "direct",
+      "tmux": "partial"
+    }
+  },
+  "wordcraft": {
+    "website": "https://getartcraft.com/apps/wordcraft",
+    "rust": 97,
+    "type": "Desktop",
+    "relations": {
+      "Microsoft Word": "partial"
+    }
+  },
+  "xcp": {
+    "website": null,
+    "rust": 95,
+    "type": "Terminal",
+    "relations": {
+      "cp": "partial"
+    }
+  },
+  "xh": {
+    "website": null,
+    "rust": 90,
+    "type": "Terminal",
+    "relations": {
+      "HTTPie": "direct",
+      "curl": "partial"
+    }
+  },
+  "xplr": {
+    "website": "https://xplr.dev",
+    "rust": 80,
+    "type": "Terminal",
+    "relations": {
+      "ranger": "partial"
+    }
+  },
+  "yazi": {
+    "website": "https://yazi-rs.github.io",
+    "rust": 93,
+    "type": "Terminal",
+    "relations": {
+      "ranger": "direct"
+    }
+  },
+  "ytm-rs": {
+    "website": "https://grapedjuice.github.io/ytm-rs/",
+    "rust": 100,
+    "type": "Desktop",
+    "relations": {
+      "YouTube Music": "partial"
+    }
+  },
+  "zapfast": {
+    "website": "https://zapfast.rocks/",
+    "rust": 99,
+    "type": "Desktop",
+    "relations": {
+      "WhatsApp": "partial"
+    }
+  },
+  "zed": {
+    "website": "https://zed.dev",
+    "rust": 98,
+    "type": "Desktop",
+    "relations": {
+      "VS Code": "partial"
+    }
+  },
+  "zellij": {
+    "website": "https://zellij.dev",
+    "rust": 98,
+    "type": "Terminal",
+    "relations": {
+      "tmux": "direct",
+      "GNU Screen": "direct"
+    }
+  },
+  "zerobrew": {
+    "website": null,
+    "rust": 92,
+    "type": "Terminal",
+    "relations": {
+      "Homebrew": "partial"
+    }
+  },
+  "zola": {
+    "website": "https://www.getzola.org",
+    "rust": 97,
+    "type": "Terminal",
+    "relations": {
+      "Hugo": "partial",
+      "Jekyll": "partial"
+    }
+  },
+  "zoxide": {
+    "website": null,
+    "rust": 83,
+    "type": "Terminal",
+    "relations": {
+      "cd": "partial"
+    }
+  },
+  "codex": {
+    "type": "Terminal",
+    "relations": {
+      "claude-code": "partial"
+    },
+    "releasePage": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "license": "Apache-2.0"
+  },
+  "meetily": {
+    "type": "Desktop",
+    "relations": {
+      "Otter.ai": "partial"
+    },
+    "releasePage": "https://github.com/Zackriya-Solutions/meetily/releases/tag/v0.5.1",
+    "license": "MIT",
+    "website": "https://meetily.ai"
+  },
+  "turborepo": {
+    "type": "Terminal",
+    "relations": {
+      "Nx": "partial"
+    },
+    "releasePage": "https://github.com/vercel/turborepo/releases/tag/v2.11.17",
+    "license": "MIT",
+    "website": "https://turborepo.dev"
+  },
+  "sonic": {
+    "type": null,
+    "relations": {
+      "elasticsearch": "partial"
+    },
+    "releasePage": "https://github.com/valeriansaliou/sonic/releases/tag/v1.10.2",
+    "license": "MPL-2.0"
+  },
+  "yaak": {
+    "type": "Desktop",
+    "relations": {
+      "postman": "partial"
+    },
+    "releasePage": "https://github.com/mountain-loop/yaak/releases/tag/v2026.9.1",
+    "license": "MIT",
+    "website": "https://yaak.app"
+  },
+  "seelen-ui": {
+    "type": "Desktop",
+    "relations": {
+      "taskbar": "partial"
+    },
+    "releasePage": "https://github.com/eythaann/Seelen-UI/releases/tag/v2.8.13",
+    "license": "AGPL-3.0"
+  },
+  "harper": {
+    "type": null,
+    "relations": {
+      "Grammarly": "partial",
+      "LanguageTool": "partial"
+    },
+    "releasePage": "https://github.com/Automattic/harper/releases/tag/v3.4.0",
+    "license": "Apache-2.0",
+    "website": "https://writewithharper.com"
+  },
+  "mold": {
+    "type": null,
+    "relations": {
+      "GNU ld": "partial"
+    },
+    "releasePage": "https://github.com/rui314/mold/releases/tag/v3.0.0",
+    "license": "MIT"
+  },
+  "broot": {
+    "type": null,
+    "relations": {
+      "tree": "partial",
+      "ranger": "partial"
+    },
+    "releasePage": "https://github.com/Canop/broot/releases/tag/v1.63.0",
+    "license": "MIT",
+    "website": "https://dystroy.org/broot"
+  },
+  "rapidraw": {
+    "type": "Desktop",
+    "relations": {
+      "Adobe Lightroom": "partial"
+    },
+    "releasePage": "https://github.com/CyberTimon/RapidRAW/releases/tag/v1.7.4",
+    "license": "AGPL-3.0",
+    "website": "https://getrapidraw.com"
+  },
+  "shadowsocks-rust": {
+    "type": null,
+    "relations": {
+      "shadowsocks-libev": "direct"
+    },
+    "releasePage": "https://github.com/shadowsocks/shadowsocks-rust/releases/tag/v1.25.0",
+    "license": "MIT",
+    "website": "https://shadowsocks.org/"
+  },
+  "rustdesk-server": {
+    "type": null,
+    "relations": {
+      "teamviewer": "partial"
+    },
+    "releasePage": "https://github.com/rustdesk/rustdesk-server/releases/tag/1.1.16",
+    "license": "AGPL-3.0",
+    "website": "https://rustdesk.com/server"
+  },
+  "spotifyd": {
+    "type": null,
+    "relations": {
+      "spotify": "partial"
+    },
+    "releasePage": "https://github.com/Spotifyd/spotifyd/releases/tag/v0.4.2",
+    "license": "GPL-3.0",
+    "website": "https://spotifyd.rs"
+  },
+  "foundry": {
+    "type": null,
+    "relations": {
+      "Hardhat": "partial"
+    },
+    "releasePage": "https://github.com/foundry-rs/foundry/releases/tag/v1.11.0",
+    "website": "https://getfoundry.sh/"
+  },
+  "pkgx": {
+    "type": null,
+    "relations": {
+      "homebrew": "partial"
+    },
+    "releasePage": "https://github.com/pkgxdev/pkgx/releases/tag/v2.11.1",
+    "license": "Apache-2.0",
+    "website": "https://pkgx.sh"
+  },
+  "open-video-downloader": {
+    "type": "Desktop",
+    "relations": {
+      "4K Video Downloader": "partial"
+    },
+    "releasePage": "https://github.com/jely2002/youtube-dl-gui/releases/tag/app-v3.2.1",
+    "license": "AGPL-3.0",
+    "website": "https://jely2002.github.io/youtube-dl-gui/"
+  },
+  "risingwave": {
+    "type": null,
+    "relations": {
+      "Apache Flink": "partial"
+    },
+    "releasePage": "https://github.com/risingwavelabs/risingwave/releases/tag/v3.1.2",
+    "license": "Apache-2.0"
+  },
+  "feroxbuster": {
+    "type": null,
+    "relations": {
+      "gobuster": "partial"
+    },
+    "releasePage": "https://github.com/epi052/feroxbuster/releases/tag/v2.14.0",
+    "license": "MIT",
+    "website": "https://epi052.github.io/feroxbuster-docs/overview/"
+  },
+  "kanata": {
+    "type": null,
+    "relations": {
+      "Karabiner-Elements": "partial"
+    },
+    "releasePage": "https://github.com/jtroo/kanata/releases/tag/v1.13.0",
+    "license": "LGPL-3.0"
+  },
+  "forgecode": {
+    "type": "Terminal",
+    "relations": {
+      "claude-code": "partial",
+      "codex-cli": "partial"
+    },
+    "releasePage": "https://github.com/tailcallhq/forgecode/releases/tag/v2.14.0",
+    "license": "Apache-2.0",
+    "website": "https://forgecode.dev"
+  },
+  "pgrust": {
+    "type": null,
+    "relations": {
+      "postgresql": "partial"
+    },
+    "license": "AGPL-3.0",
+    "website": "https://pgrust.com"
+  },
+  "lldap": {
+    "type": null,
+    "relations": {
+      "OpenLDAP": "partial"
+    },
+    "releasePage": "https://github.com/lldap/lldap/releases/tag/v0.6.4",
+    "license": "GPL-3.0"
+  },
+  "jnv": {
+    "type": null,
+    "relations": {
+      "jq": "partial"
+    },
+    "releasePage": "https://github.com/ynqa/jnv/releases/tag/v0.7.1",
+    "license": "MIT"
+  },
+  "trailbase": {
+    "type": null,
+    "relations": {
+      "Firebase": "partial"
+    },
+    "releasePage": "https://github.com/trailbaseio/trailbase/releases/tag/v0.38.0",
+    "license": "OSL-3.0",
+    "website": "https://trailbase.io"
+  },
+  "rustnet": {
+    "type": null,
+    "relations": {
+      "nethogs": "partial",
+      "iftop": "partial"
+    },
+    "releasePage": "https://github.com/domcyrus/rustnet/releases/tag/v1.8.0",
+    "license": "Apache-2.0"
+  },
+  "pgdog": {
+    "type": null,
+    "relations": {
+      "PgBouncer": "partial"
+    },
+    "releasePage": "https://github.com/pgdogdev/pgdog/releases/tag/v0.1.68",
+    "license": "AGPL-3.0",
+    "website": "https://pgdog.dev"
+  },
+  "lan-mouse": {
+    "type": "Desktop",
+    "relations": {
+      "Synergy": "partial"
+    },
+    "releasePage": "https://github.com/feschber/lan-mouse/releases/tag/v0.11.0",
+    "license": "GPL-3.0"
+  },
+  "mirrord": {
+    "type": null,
+    "relations": {
+      "Telepresence": "partial"
+    },
+    "releasePage": "https://github.com/metalbear-co/mirrord/releases/tag/3.299.0",
+    "license": "MIT",
+    "website": "https://metalbear.com/mirrord"
+  },
+  "viddy": {
+    "type": null,
+    "relations": {},
+    "releasePage": "https://github.com/sachaos/viddy/releases/tag/v1.3.1",
+    "license": "MIT"
+  },
+  "whispering": {
+    "type": "Desktop",
+    "relations": {
+      "wispr-flow": "partial"
+    },
+    "releasePage": "https://github.com/EpicenterHQ/epicenter/releases/tag/v7.11.0",
+    "license": "AGPL-3.0",
+    "website": "https://epicenter.so/"
+  },
+  "xan": {
+    "type": null,
+    "relations": {
+      "csvkit": "partial"
+    },
+    "releasePage": "https://github.com/medialab/xan/releases/tag/0.61.0"
+  },
+  "binsider": {
+    "type": null,
+    "relations": {
+      "readelf": "partial"
+    },
+    "releasePage": "https://github.com/orhun/binsider/releases/tag/v0.3.2",
+    "website": "https://binsider.dev/"
+  },
+  "amp": {
+    "type": null,
+    "relations": {
+      "vim": "partial"
+    },
+    "releasePage": "https://github.com/jmacdonald/amp/releases/tag/0.7.1",
+    "website": "https://amp.rs"
+  },
+  "oxicloud": {
+    "type": null,
+    "relations": {
+      "Nextcloud": "partial"
+    },
+    "releasePage": "https://github.com/AtalayaLabs/OxiCloud/releases/tag/v0.10.1",
+    "license": "MIT"
+  },
+  "atac": {
+    "type": null,
+    "relations": {
+      "postman": "partial"
+    },
+    "releasePage": "https://github.com/Julien-cpsn/ATAC/releases/tag/v0.24.0",
+    "license": "MIT",
+    "website": "https://atac.julien-cpsn.com/"
+  },
+  "cargo-nextest": {
+    "type": null,
+    "relations": {
+      "cargo test": "partial"
+    },
+    "releasePage": "https://github.com/nextest-rs/nextest/releases/tag/cargo-nextest-0.9.154",
+    "license": "MIT",
+    "website": "https://nexte.st"
+  },
+  "athas": {
+    "type": "Desktop",
+    "relations": {
+      "vscode": "partial"
+    },
+    "releasePage": "https://github.com/athasdev/athas/releases/tag/v0.21.3",
+    "license": "AGPL-3.0",
+    "website": "https://athas.dev"
+  },
+  "zenith": {
+    "type": null,
+    "relations": {},
+    "releasePage": "https://github.com/bvaisvil/zenith/releases/tag/0.15.1",
+    "license": "MIT"
+  },
+  "probe-rs": {
+    "type": null,
+    "relations": {
+      "OpenOCD": "partial"
+    },
+    "releasePage": "https://github.com/probe-rs/probe-rs/releases/tag/v0.32.0",
+    "website": "https://probe.rs"
+  },
+  "fclones": {
+    "type": null,
+    "relations": {
+      "fdupes": "partial"
+    },
+    "releasePage": "https://github.com/pkolaczk/fclones/releases/tag/v0.35.0",
+    "license": "MIT"
+  },
+  "cargo-make": {
+    "type": null,
+    "relations": {
+      "make": "partial"
+    },
+    "releasePage": "https://github.com/sagiegurari/cargo-make/releases/tag/0.37.24",
+    "license": "Apache-2.0",
+    "website": "https://sagiegurari.github.io/cargo-make/"
+  },
+  "tuwunel": {
+    "type": null,
+    "relations": {
+      "Synapse": "partial"
+    },
+    "releasePage": "https://github.com/matrix-construct/tuwunel/releases/tag/v2.1.1",
+    "license": "Apache-2.0",
+    "website": "https://tuwunel.chat"
+  },
+  "dekit": {
+    "type": null,
+    "relations": {
+      "pm2": "partial"
+    },
+    "releasePage": "https://github.com/pvolok/dekit/releases/tag/v0.12.0",
+    "license": "MIT",
+    "website": "https://dekit.run/"
+  },
+  "rift": {
+    "type": null,
+    "relations": {
+      "yabai": "partial",
+      "i3": "partial"
+    },
+    "releasePage": "https://github.com/acsandmann/rift/releases/tag/v0.9.2",
+    "website": "https://rift.software"
+  },
+  "polaris": {
+    "type": null,
+    "relations": {
+      "plex": "partial",
+      "jellyfin": "partial"
+    },
+    "releasePage": "https://github.com/agersant/polaris/releases/tag/0.16.1",
+    "license": "MIT"
+  },
+  "squirreldisk": {
+    "type": "Desktop",
+    "relations": {
+      "WinDirStat": "partial",
+      "DaisyDisk": "partial",
+      "ncdu": "partial"
+    },
+    "releasePage": "https://github.com/adileo/squirreldisk/releases/tag/v2.7.0",
+    "license": "AGPL-3.0",
+    "website": "https://www.squirreldisk.com"
+  },
+  "parseable": {
+    "type": null,
+    "relations": {
+      "elasticsearch": "partial"
+    },
+    "releasePage": "https://github.com/parseablehq/parseable/releases/tag/v3.2.9",
+    "license": "AGPL-3.0"
+  },
+  "opendeck": {
+    "type": "Desktop",
+    "relations": {
+      "Stream Deck": "partial"
+    },
+    "releasePage": "https://github.com/nekename/OpenDeck/releases/tag/v2.14.3",
+    "license": "GPL-3.0"
+  },
+  "markdown-oxide": {
+    "type": null,
+    "relations": {
+      "obsidian": "partial"
+    },
+    "releasePage": "https://github.com/Feel-ix-343/markdown-oxide/releases/tag/v0.25.12",
+    "license": "Apache-2.0",
+    "website": "https://oxide.md"
+  },
+  "xremap": {
+    "type": null,
+    "relations": {
+      "Karabiner-Elements": "partial"
+    },
+    "releasePage": "https://github.com/xremap/xremap/releases/tag/v0.15.21",
+    "license": "MIT"
+  },
+  "macmon": {
+    "type": null,
+    "relations": {
+      "top": "partial"
+    },
+    "releasePage": "https://github.com/vladkens/macmon/releases/tag/v0.12.3",
+    "license": "MIT"
+  },
+  "spotatui": {
+    "type": "Terminal",
+    "relations": {
+      "spotify": "partial"
+    },
+    "releasePage": "https://github.com/LargeModGames/spotatui/releases/tag/v0.50.0",
+    "license": "MIT",
+    "website": "https://spotatui.com"
+  },
+  "voxtype": {
+    "type": "Terminal",
+    "relations": {
+      "wispr-flow": "partial"
+    },
+    "releasePage": "https://github.com/peteonrails/voxtype/releases/tag/v1.3.2",
+    "license": "MIT"
+  },
+  "robustmq": {
+    "type": null,
+    "relations": {
+      "RabbitMQ": "partial",
+      "Apache Kafka": "partial"
+    },
+    "releasePage": "https://github.com/robustmq/robustmq/releases/tag/v0.4.11",
+    "license": "Apache-2.0",
+    "website": "https://robustmq.com/"
+  },
+  "hk": {
+    "type": null,
+    "relations": {
+      "pre-commit": "partial"
+    },
+    "releasePage": "https://github.com/jdx/hk/releases/tag/v2.17.0",
+    "license": "MIT",
+    "website": "https://hk.jdx.dev"
+  },
+  "asyar": {
+    "type": "Desktop",
+    "relations": {
+      "Raycast": "partial",
+      "Alfred": "partial"
+    },
+    "releasePage": "https://github.com/Xoshbin/asyar/releases/tag/v0.1.2",
+    "license": "GPL-3.0",
+    "website": "https://asyar.org/"
+  },
+  "proxelar": {
+    "type": null,
+    "relations": {
+      "mitmproxy": "partial"
+    },
+    "releasePage": "https://github.com/emanuele-em/proxelar/releases/tag/v0.9.0",
+    "license": "MIT",
+    "website": "https://proxelar.micheletti.io"
+  },
+  "pay-respects": {
+    "type": null,
+    "relations": {
+      "thefuck": "partial"
+    },
+    "releasePage": "https://github.com/iffse/pay-respects/releases/tag/v0.9.0",
+    "license": "AGPL-3.0"
+  },
+  "fastrapi": {
+    "type": null,
+    "relations": {
+      "fastapi": "partial"
+    },
+    "license": "MIT",
+    "website": "https://fastrapi.in/"
+  },
+  "rustify": {
+    "type": "Desktop",
+    "relations": {},
+    "releasePage": "https://github.com/erkamyaman/rustify/releases/tag/v0.2.0",
+    "license": "MIT",
+    "website": "https://rustanything.ai/docs/guides/rustify"
+  },
+  "lumbak": {
+    "type": "Desktop",
+    "relations": {
+      "taskbar": "partial",
+      "startallback": "partial",
+      "start11": "partial"
+    },
+    "releasePage": "https://github.com/Joansitoh/lumbak/releases/tag/v0.3.246",
+    "license": "MIT"
+  }
+}

@@ -1,0 +1,108 @@
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { alternatives, importSeed, openCatalog, readCatalog, root } from './catalog.mjs';
+import { agentsPage, alternativePage, categoryPage, categoryTiles, detail, explore, home, layout, simplePage } from './views.mjs';
+import { restoreSnapshot } from './sync.mjs';
+import details from '../catalog/details.json' with { type: 'json' };
+import { enrich } from './profile.mjs';
+
+const output = new URL('dist/', root);
+mkdirSync(new URL('.work/', root), { recursive: true });
+const db = openCatalog();
+importSeed(db);
+const snapshot = new URL('catalog/updates.json', root);
+if (existsSync(snapshot)) restoreSnapshot(db, JSON.parse(readFileSync(snapshot, 'utf8')));
+const apps = readCatalog(db);
+const githubRefreshURL = new URL('catalog/github-refresh.json', root);
+const githubRefresh = existsSync(githubRefreshURL) ? JSON.parse(readFileSync(githubRefreshURL, 'utf8')) : { entries: {} };
+const refreshedBySlug = githubRefresh.entries || {};
+for (const app of apps) {
+  const id = app.slug;
+  const refreshed = refreshedBySlug[id];
+  if (refreshed?.repository) {
+    if (app.website === app.source && refreshed.repository.homepage) app.website = refreshed.repository.homepage;
+    app.license ||= refreshed.repository.license;
+    app.stars ??= refreshed.repository.stars;
+    app.updatedAt ||= refreshed.repository.pushedAt;
+    app.githubLanguage ||= refreshed.repository.language;
+  }
+  if (refreshed?.release) {
+    app.releaseAssets = refreshed.release.assets || [];
+    app.releaseUrl ||= refreshed.release.htmlUrl;
+    app.version ||= refreshed.release.tag;
+    app.publishedAt ||= refreshed.release.publishedAt;
+  }
+  app.githubLanguages = refreshed?.languages || null;
+  app.funding = refreshed?.funding || [];
+  app.refresh = refreshed ? { status: refreshed.status, checkedAt: refreshed.checkedAt, sourceUrls: refreshed.sourceUrls || {} } : null;
+  if (id === 'rustdesk') app.platforms = [...new Set([...app.platforms, 'Android', 'iOS'])];
+  const avatar = details.organizations[id];
+  if (details.logos[id]) {
+    const extension = details.logos[id].endsWith('.png') ? 'png' : 'svg';
+    app.logo = `/logos/${id}.${extension}`;
+    if (!existsSync(new URL('public' + app.logo, root))) throw new Error('Missing logo for ' + id);
+  }
+  else if (avatar && /^https:\/\/avatars\.githubusercontent\.com\/u\/\d+\?v=4$/.test(avatar)) app.logo = avatar + '&s=96';
+  else {
+    const owner = app.repo.split('/')[0];
+    if (/^[\w.-]+$/.test(owner)) app.logo = `https://avatars.githubusercontent.com/${owner}?size=96`;
+  }
+  const count = details.stars[id];
+  if (app.stars == null && count) {
+    app.approximate = count.endsWith('k');
+    app.stars = Math.round(parseFloat(count) * (app.approximate ? 1000 : 1));
+  }
+  app.replaces = alternatives.filter(([, slug]) => slug === id).map(([name]) => name);
+  app.packages = details.packages[id] ?? {};
+  app.commands = details.commands[id] ?? {};
+  app.guide = details.guides[id] ?? app.source + '#readme';
+  if (new URL(app.guide).protocol !== 'https:') throw new Error('Invalid guide URL');
+  enrich(app);
+}
+const categories = db.prepare(`SELECT c.*, count(a.slug) AS count FROM categories c
+  JOIN apps a ON a.category = c.slug GROUP BY c.slug ORDER BY count DESC, c.name`).all();
+db.close();
+
+function write(path, body) {
+  const file = fileURLToPath(new URL(path, output));
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(file, body);
+}
+
+function page(path, title, active, content) {
+  const route = '/' + path.replace(/\.html$/, '').replace(/index$/, '');
+  write(path, layout(title, active, content, route || '/'));
+}
+
+cpSync(new URL('public/', root), output, { recursive: true });
+page('index.html', 'Discover Better Software', '/', home(apps, categories));
+page('explore.html', 'Explore', '/explore', explore(apps, categories));
+page('saved.html', 'Saved apps', '/saved', explore(apps, categories, true));
+page('categories.html', 'Categories', '/categories', simplePage('Categories', '<p>Browse applications by purpose.</p>') + categoryTiles(categories));
+for (const category of categories) {
+  page(`categories/${category.slug}.html`, category.name, '/categories', categoryPage(category, apps.filter(app => app.category === category.slug)));
+}
+for (const app of apps) {
+  const related = apps.filter(candidate => candidate.category === app.category && candidate.slug !== app.slug).slice(0, 3);
+  const replacements = alternatives.filter(([, slug]) => slug === app.slug);
+  page(`software/${app.slug}.html`, app.name, '/explore', detail(app, related, replacements));
+}
+page('alternatives.html', 'Alternatives', '/alternatives', alternativePage(alternatives, apps));
+page('agents.html', 'For agents', '/agents', agentsPage(apps));
+page('about.html', 'About', '/about', simplePage('About RustySoft', '<p>RustySoft is an independent directory for discovering modern applications, with an emphasis on projects in the Rust ecosystem.</p><p>Listings point to upstream project pages and release notes. Source links and verification dates are available on application pages.</p>'));
+page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft has no user accounts, advertising trackers, analytics scripts, or application cookies. Your theme and saved app identifiers stay in local browser storage. Clearing site data removes them. Some project images load from GitHub, which receives the image request and your IP address.</p><p>Device detection and catalog searches run in your browser. Selecting Find downloads sends a request for the project release to GitHub, which receives your IP address. Search terms and filters appear in the page URL and can be visible to the hosting provider through standard request logs. External sites apply their own privacy policies.</p>'));
+page('terms.html', 'Terms', '/terms', simplePage('Terms', '<p>RustySoft provides software discovery information and links to upstream projects. Software is distributed by its respective publishers and each publisher sets its own license terms.</p><p>Review the upstream documentation for current compatibility, licensing, and download instructions.</p>'));
+page('404.html', 'Page missing', '', simplePage('Page not found', '<p>This address has no matching page.</p><a class="primary" href="/explore">Explore software →</a>'));
+write('api/catalog.json', JSON.stringify({ apps, categories }));
+const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
+  ({ slug, repo, name, description, category, categoryName, mark, tags, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
+write('api/search.json', JSON.stringify(searchRows));
+write('api/health.json', JSON.stringify({ status: 'ok', applications: apps.length }));
+const siteUrl = process.env.SITE_URL?.replace(/\/$/, '');
+write('robots.txt', `User-agent: *\nAllow: /\n${siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml\n` : ''}`);
+if (siteUrl) {
+  const urls = ['/', '/explore', '/categories', '/alternatives', '/agents', ...categories.map(category => `/categories/${category.slug}`), ...apps.map(app => `/software/${app.slug}`)];
+  write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map(url => `<url><loc>${siteUrl + url}</loc></url>`).join('')}</urlset>`);
+}
+console.log(`Built RustySoft with ${apps.length} applications and ${categories.length} categories.`);

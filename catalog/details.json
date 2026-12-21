@@ -1,0 +1,1135 @@
+{
+  "logos": {
+    "alacritty": "simple-icons:alacritty",
+    "asciinema": "simple-icons:asciinema",
+    "bat": "simple-icons:bat",
+    "biome": "simple-icons:biome",
+    "greptimedb": "simple-icons:greptimedb",
+    "helix": "simple-icons:helix",
+    "just": "simple-icons:just",
+    "lapce": "simple-icons:lapce",
+    "mdbook": "simple-icons:mdbook",
+    "meilisearch": "simple-icons:meilisearch",
+    "nushell": "simple-icons:nushell",
+    "polars": "simple-icons:polars",
+    "prek": "simple-icons:prek",
+    "qdrant": "logos:qdrant-icon",
+    "ruff": "simple-icons:ruff",
+    "rustdesk": "simple-icons:rustdesk",
+    "rustfs": "simple-icons:rustfs",
+    "starship": "simple-icons:starship",
+    "turborepo": "logos:turborepo-icon",
+    "turso": "simple-icons:turso",
+    "typst": "simple-icons:typst",
+    "wezterm": "simple-icons:wezterm",
+    "yaak": "simple-icons:yaak",
+    "zola": "simple-icons:zola",
+    "zed": "simple-icons:zedindustries",
+    "fish": "simple-icons:fishshell",
+    "codex": "logos:codex",
+    "deno": "logos:deno",
+    "risingwave": "logos:risingwave-icon",
+    "tauri": "logos:tauri",
+    "uv": "logos:uv",
+    "zoxide": "https://github.com/ajeetdsouza/zoxide/blob/HEAD/contrib/logo-dark.svg",
+    "mise": "https://github.com/jdx/mise/blob/HEAD/docs/public/logo-dark.svg",
+    "glazewm": "https://github.com/glzr-io/glazewm/blob/HEAD/resources/assets/logo.svg",
+    "neovide": "https://github.com/neovide/neovide/blob/HEAD/website/docs/assets/neovide-128x128.png",
+    "gitui": "https://github.com/gitui-org/gitui/blob/HEAD/assets/logo.png",
+    "jj": "https://github.com/jj-vcs/jj/blob/HEAD/docs/images/jj-logo.svg",
+    "argus": "https://github.com/Ray-lea/Argus/blob/HEAD/resources/logo.svg",
+    "edit": "https://github.com/microsoft/edit/blob/HEAD/assets/edit.svg",
+    "kanata": "https://github.com/jtroo/kanata/blob/HEAD/assets/kanata-icon.svg",
+    "hurl": "https://github.com/Orange-OpenSource/hurl/blob/HEAD/docs/assets/img/logo-dark.svg",
+    "anicraft": "https://github.com/storytold/anicraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.anicraft.png",
+    "cadcraft": "https://github.com/storytold/cadcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.cadcraft.png",
+    "craft-anything": "https://github.com/storytold/craft-anything/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.craft-anything.png",
+    "deckcraft": "https://github.com/storytold/deckcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.deckcraft.png",
+    "designcraft": "https://github.com/storytold/designcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.designcraft.png",
+    "effectcraft": "https://github.com/storytold/effectcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png",
+    "figcraft": "https://github.com/storytold/figcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.figcraft.png",
+    "filmcraft": "https://github.com/storytold/filmcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.filmcraft.png",
+    "fontcraft": "https://github.com/storytold/fontcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.fontcraft.png",
+    "gridcraft": "https://github.com/storytold/gridcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.gridcraft.png",
+    "lightcraft": "https://github.com/storytold/lightcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.lightcraft.png",
+    "materialcraft": "https://github.com/storytold/materialcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.materialcraft.png",
+    "pdfcraft": "https://github.com/storytold/pdfcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png",
+    "photocraft": "https://github.com/storytold/photocraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png",
+    "soundcraft": "https://github.com/storytold/soundcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.soundcraft.png",
+    "texturecraft": "https://github.com/storytold/texturecraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.texturecraft.png",
+    "vectorcraft": "https://github.com/storytold/vectorcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.vectorcraft.png",
+    "wordcraft": "https://github.com/storytold/wordcraft/blob/HEAD/assets/app-icon/hicolor/256x256/apps/ai.storyteller.wordcraft.png",
+    "atuin": "https://github.com/atuinsh/atuin/blob/main/docs/docs/assets/atuin-turtle.svg",
+    "altair": "https://raw.githubusercontent.com/dcryptoniun/AltairAppStore/HEAD/assets/icons/altair.png",
+    "alter-zero": "https://raw.githubusercontent.com/linuztx/alter-zero/HEAD/assets/crest.png",
+    "apiferry": "https://raw.githubusercontent.com/saikatnjm/apiferry/HEAD/crates/desktop/icons/128x128@2x.png",
+    "dbdelve": "https://raw.githubusercontent.com/ShayanAbbas1/dbdelve/HEAD/assets/linux/icons/dbdelve-256.png",
+    "kiri": "https://raw.githubusercontent.com/libracoder/kiri/HEAD/brand/icon/png/kiri-app-icon-256.png",
+    "kotora": "https://raw.githubusercontent.com/hanami117/kotora/HEAD/assets/icons/hicolor/512x512/apps/io.github.hanami117.kotora.png",
+    "leanget": "https://raw.githubusercontent.com/rolarocka/LeanGet/HEAD/extension/icons/icon-128.png",
+    "rust-anything": "https://raw.githubusercontent.com/erkamyaman/rust-anything/HEAD/docs/assets/logo.png",
+    "rustyremote": "https://raw.githubusercontent.com/norbertojr/rustyRemote/HEAD/assets/icon.png",
+    "safe-anything": "https://raw.githubusercontent.com/erkamyaman/safe-anything/HEAD/docs/assets/logo.png",
+    "senzo": "https://raw.githubusercontent.com/Sensei002/senzo/HEAD/app/ui/assets/images/app_icon.png",
+    "taqueria": "https://raw.githubusercontent.com/3otxe/taqueria/HEAD/.github/assets/logo.png",
+    "termscp": "https://raw.githubusercontent.com/veeso/termscp/HEAD/assets/images/termscp-512.png",
+    "twinkle-rs": "https://raw.githubusercontent.com/SalihEfeTosunBayraktar/twinkle-rs/HEAD/assets/logo.png",
+    "uzumaki": "https://raw.githubusercontent.com/hanami117/uzumaki/HEAD/assets/icons/hicolor/512x512/apps/io.github.hanami117.uzumaki.png",
+    "zapfast": "https://raw.githubusercontent.com/crmne/zapfast/HEAD/packaging/macos/icon-1024.png"
+  },
+  "organizations": {
+    "ast-grep": "https://avatars.githubusercontent.com/u/114017360?v=4",
+    "athas": "https://avatars.githubusercontent.com/u/217342284?v=4",
+    "cargo-nextest": "https://avatars.githubusercontent.com/u/99227291?v=4",
+    "dprint": "https://avatars.githubusercontent.com/u/64226271?v=4",
+    "easytier": "https://avatars.githubusercontent.com/u/169161851?v=4",
+    "espanso": "https://avatars.githubusercontent.com/u/64536333?v=4",
+    "eza": "https://avatars.githubusercontent.com/u/141388427?v=4",
+    "ferron": "https://avatars.githubusercontent.com/u/201392379?v=4",
+    "forgecode": "https://avatars.githubusercontent.com/u/112062857?v=4",
+    "foundry": "https://avatars.githubusercontent.com/u/99892494?v=4",
+    "frust": "https://avatars.githubusercontent.com/u/313928522?v=4",
+    "gitoxide": "https://avatars.githubusercontent.com/u/92279517?v=4",
+    "gyroflow": "https://avatars.githubusercontent.com/u/94141432?v=4",
+    "jan": "https://avatars.githubusercontent.com/u/102363196?v=4",
+    "kdash": "https://avatars.githubusercontent.com/u/82433141?v=4",
+    "lldap": "https://avatars.githubusercontent.com/u/129409591?v=4",
+    "lsd": "https://avatars.githubusercontent.com/u/77716111?v=4",
+    "lychee": "https://avatars.githubusercontent.com/u/74027027?v=4",
+    "macchina": "https://avatars.githubusercontent.com/u/81122749?v=4",
+    "ouch": "https://avatars.githubusercontent.com/u/88866076?v=4",
+    "oxipng": "https://avatars.githubusercontent.com/u/215013815?v=4",
+    "oxlint": "https://avatars.githubusercontent.com/u/149946238?v=4",
+    "parseable": "https://avatars.githubusercontent.com/u/94332517?v=4",
+    "pgdog": "https://avatars.githubusercontent.com/u/200978917?v=4",
+    "probe-rs": "https://avatars.githubusercontent.com/u/54669567?v=4",
+    "pyrefly": "https://avatars.githubusercontent.com/u/325874003?v=4",
+    "quickwit": "https://avatars.githubusercontent.com/u/98504233?v=4",
+    "rathole": "https://avatars.githubusercontent.com/u/97967683?v=4",
+    "ruffle": "https://avatars.githubusercontent.com/u/50037962?v=4",
+    "rustic": "https://avatars.githubusercontent.com/u/100384149?v=4",
+    "satty": "https://avatars.githubusercontent.com/u/239542352?v=4",
+    "servo": "https://avatars.githubusercontent.com/u/2566135?v=4",
+    "shadowsocks-rust": "https://avatars.githubusercontent.com/u/3006190?v=4",
+    "skim": "https://avatars.githubusercontent.com/u/187454154?v=4",
+    "sonora": "https://avatars.githubusercontent.com/u/325815741?v=4",
+    "spotifyd": "https://avatars.githubusercontent.com/u/13420435?v=4",
+    "stalwart": "https://avatars.githubusercontent.com/u/76623657?v=4",
+    "static-web-server": "https://avatars.githubusercontent.com/u/77627278?v=4",
+    "sozu": "https://avatars.githubusercontent.com/u/25197590?v=4",
+    "tealdeer": "https://avatars.githubusercontent.com/u/178226396?v=4",
+    "trailbase": "https://avatars.githubusercontent.com/u/176172021?v=4",
+    "uutils-coreutils": "https://avatars.githubusercontent.com/u/5148717?v=4",
+    "vector": "https://avatars.githubusercontent.com/u/16866914?v=4",
+    "watchexec": "https://avatars.githubusercontent.com/u/42414029?v=4",
+    "xremap": "https://avatars.githubusercontent.com/u/43316851?v=4",
+    "zellij": "https://avatars.githubusercontent.com/u/73778475?v=4",
+    "zerobrew": "https://avatars.githubusercontent.com/u/336332407?v=4"
+  },
+  "guides": {
+    "zed": "https://zed.dev/docs/installation",
+    "uv": "https://docs.astral.sh/uv/getting-started/installation/",
+    "helix": "https://docs.helix-editor.com/install.html",
+    "codex": "https://developers.openai.com/codex/cli/",
+    "deno": "https://docs.deno.com/runtime/getting_started/installation/",
+    "tauri": "https://v2.tauri.app/start/prerequisites/",
+    "rustdesk": "https://rustdesk.com/docs/en/client/",
+    "alacritty": "https://alacritty.org/",
+    "starship": "https://starship.rs/guide/",
+    "ripgrep": "https://github.com/BurntSushi/ripgrep#installation",
+    "zellij": "https://zellij.dev/documentation/installation",
+    "wezterm": "https://wezterm.org/installation.html",
+    "yazi": "https://yazi-rs.github.io/docs/installation/",
+    "nushell": "https://www.nushell.sh/book/installation.html"
+  },
+  "stars": {
+    "amp": "4.1k",
+    "asyar": "1.2k",
+    "atac": "3.8k",
+    "athas": "3.4k",
+    "binsider": "4.5k",
+    "broot": "13.3k",
+    "cargo-make": "3.0k",
+    "cargo-nextest": "3.5k",
+    "codex": "139.0k",
+    "dekit": "2.9k",
+    "fastrapi": "159",
+    "fclones": "3.0k",
+    "feroxbuster": "8.2k",
+    "forgecode": "7.6k",
+    "foundry": "10.8k",
+    "harper": "18.5k",
+    "hk": "1.4k",
+    "jnv": "6.1k",
+    "kanata": "8.2k",
+    "lan-mouse": "5.6k",
+    "lldap": "6.7k",
+    "macmon": "2.2k",
+    "markdown-oxide": "2.4k",
+    "meetily": "33.6k",
+    "mirrord": "5.5k",
+    "mold": "17.8k",
+    "open-video-downloader": "9.9k",
+    "opendeck": "2.6k",
+    "oxicloud": "3.8k",
+    "parseable": "2.6k",
+    "pay-respects": "764",
+    "pgdog": "5.7k",
+    "pgrust": "6.8k",
+    "pkgx": "9.9k",
+    "polaris": "2.8k",
+    "probe-rs": "3.0k",
+    "proxelar": "1.1k",
+    "rapidraw": "11.6k",
+    "rift": "2.8k",
+    "risingwave": "9.5k",
+    "robustmq": "1.9k",
+    "rustdesk-server": "11.0k",
+    "rustify": "97",
+    "rustnet": "5.8k",
+    "seelen-ui": "19.0k",
+    "shadowsocks-rust": "11.1k",
+    "sonic": "21.4k",
+    "spotatui": "1.9k",
+    "spotifyd": "10.9k",
+    "squirreldisk": "2.6k",
+    "trailbase": "5.8k",
+    "turborepo": "31.5k",
+    "tuwunel": "2.9k",
+    "viddy": "5.5k",
+    "voxtype": "1.9k",
+    "whispering": "4.9k",
+    "xan": "4.6k",
+    "xremap": "2.2k",
+    "yaak": "19.7k",
+    "zenith": "3.1k",
+    "lumbak": "1"
+  },
+  "packages": {
+    "alacritty": {
+      "apt": "alacritty",
+      "cargo": "alacritty",
+      "dnf": "alacritty",
+      "pacman": "alacritty",
+      "winget": "Alacritty.Alacritty"
+    },
+    "amdgpu_top": {
+      "cargo": "amdgpu_top",
+      "pacman": "amdgpu_top"
+    },
+    "asciinema": {
+      "cargo": "asciinema",
+      "dnf": "asciinema",
+      "homebrew": "asciinema",
+      "pacman": "asciinema"
+    },
+    "ast-grep": {
+      "cargo": "ast-grep",
+      "homebrew": "ast-grep",
+      "pacman": "ast-grep",
+      "scoop": "ast-grep",
+      "winget": "ast-grep.ast-grep"
+    },
+    "atuin": {
+      "apt": "atuin",
+      "cargo": "atuin",
+      "dnf": "atuin",
+      "homebrew": "atuin",
+      "pacman": "atuin",
+      "scoop": "atuin",
+      "winget": "Atuinsh.Atuin"
+    },
+    "bandwhich": {
+      "cargo": "bandwhich",
+      "homebrew": "bandwhich",
+      "pacman": "bandwhich",
+      "scoop": "bandwhich"
+    },
+    "bat": {
+      "apt": "bat",
+      "cargo": "bat",
+      "dnf": "bat",
+      "homebrew": "bat",
+      "pacman": "bat",
+      "scoop": "bat",
+      "winget": "sharkdp.bat"
+    },
+    "biome": {
+      "homebrew": "biome",
+      "pacman": "biome",
+      "scoop": "biome",
+      "winget": "BiomeJS.Biome"
+    },
+    "bore": {
+      "cargo": "bore-cli",
+      "homebrew": "bore-cli",
+      "pacman": "bore",
+      "scoop": "bore"
+    },
+    "bottom": {
+      "cargo": "bottom",
+      "homebrew": "bottom",
+      "pacman": "bottom",
+      "scoop": "bottom",
+      "winget": "Clement.bottom"
+    },
+    "brush": {
+      "cargo": "brush",
+      "homebrew": "brush",
+      "pacman": "brush"
+    },
+    "caligula": {
+      "cargo": "caligula",
+      "pacman": "caligula"
+    },
+    "choose": {
+      "cargo": "choose",
+      "homebrew": "choose-rust",
+      "pacman": "choose",
+      "scoop": "choose"
+    },
+    "csvlens": {
+      "cargo": "csvlens",
+      "homebrew": "csvlens",
+      "pacman": "csvlens",
+      "scoop": "csvlens",
+      "winget": "YS-L.csvlens"
+    },
+    "cyme": {
+      "apt": "cyme",
+      "cargo": "cyme",
+      "homebrew": "cyme",
+      "pacman": "cyme",
+      "scoop": "cyme",
+      "winget": "tuna-f1sh.cyme"
+    },
+    "czkawka": {
+      "apt": "czkawka-cli",
+      "cargo": "czkawka_cli",
+      "homebrew": "czkawka",
+      "scoop": "czkawka",
+      "winget": "qarmin.czkawka.cli"
+    },
+    "delta": {
+      "apt": "git-delta",
+      "cargo": "git-delta",
+      "dnf": "git-delta",
+      "homebrew": "git-delta",
+      "pacman": "git-delta",
+      "scoop": "delta",
+      "winget": "dandavison.delta"
+    },
+    "deno": {
+      "cargo": "deno",
+      "homebrew": "deno",
+      "pacman": "deno",
+      "scoop": "deno",
+      "winget": "DenoLand.Deno"
+    },
+    "difftastic": {
+      "cargo": "difftastic",
+      "dnf": "difftastic",
+      "homebrew": "difftastic",
+      "pacman": "difftastic",
+      "scoop": "difftastic",
+      "winget": "Wilfred.difftastic"
+    },
+    "diskus": {
+      "cargo": "diskus",
+      "dnf": "diskus",
+      "homebrew": "diskus",
+      "pacman": "diskus"
+    },
+    "dprint": {
+      "cargo": "dprint",
+      "homebrew": "dprint",
+      "pacman": "dprint",
+      "scoop": "dprint",
+      "winget": "dprint.dprint"
+    },
+    "dua-cli": {
+      "cargo": "dua-cli",
+      "dnf": "dua-cli",
+      "homebrew": "dua-cli",
+      "pacman": "dua-cli",
+      "scoop": "dua",
+      "winget": "Byron.dua-cli"
+    },
+    "dust": {
+      "apt": "du-dust",
+      "cargo": "du-dust",
+      "dnf": "du-dust",
+      "homebrew": "dust",
+      "pacman": "dust",
+      "scoop": "dust",
+      "winget": "bootandy.dust"
+    },
+    "dysk": {
+      "apt": "dysk",
+      "cargo": "dysk",
+      "homebrew": "dysk",
+      "pacman": "dysk",
+      "scoop": "dysk"
+    },
+    "easytier": {
+      "cargo": "easytier",
+      "pacman": "easytier",
+      "winget": "EasyTier.EasyTier"
+    },
+    "edit": {
+      "homebrew": "msedit",
+      "pacman": "msedit",
+      "scoop": "edit",
+      "winget": "Microsoft.Edit"
+    },
+    "espanso": {
+      "homebrew-cask": "espanso",
+      "scoop": "espanso",
+      "winget": "Espanso.Espanso"
+    },
+    "eza": {
+      "apt": "eza",
+      "cargo": "eza",
+      "dnf": "eza",
+      "homebrew": "eza",
+      "pacman": "eza",
+      "scoop": "eza",
+      "winget": "eza-community.eza"
+    },
+    "fd": {
+      "apt": "fd-find",
+      "cargo": "fd-find",
+      "dnf": "fd-find",
+      "homebrew": "fd",
+      "pacman": "fd",
+      "scoop": "fd",
+      "winget": "sharkdp.fd"
+    },
+    "ferrite": {
+      "flatpak": "io.github.olaproeis.Ferrite"
+    },
+    "ferron": {
+      "homebrew": "ferron"
+    },
+    "fish": {
+      "dnf": "fish",
+      "homebrew": "fish",
+      "pacman": "fish"
+    },
+    "fnm": {
+      "cargo": "fnm",
+      "homebrew": "fnm",
+      "pacman": "fnm",
+      "scoop": "fnm",
+      "winget": "Schniz.fnm"
+    },
+    "fresh": {
+      "homebrew": "fresh-editor",
+      "scoop": "fresh",
+      "winget": "sinelaw.fresh-editor"
+    },
+    "fselect": {
+      "cargo": "fselect",
+      "homebrew": "fselect",
+      "scoop": "fselect",
+      "winget": "fselect.fselect"
+    },
+    "git-cliff": {
+      "cargo": "git-cliff",
+      "homebrew": "git-cliff",
+      "pacman": "git-cliff",
+      "scoop": "git-cliff",
+      "winget": "orhun.git-cliff"
+    },
+    "gitoxide": {
+      "cargo": "gitoxide",
+      "homebrew": "gitoxide",
+      "pacman": "gitoxide",
+      "scoop": "gitoxide"
+    },
+    "gitu": {
+      "cargo": "gitu",
+      "homebrew": "gitu",
+      "pacman": "gitu"
+    },
+    "gitui": {
+      "cargo": "gitui",
+      "dnf": "gitui",
+      "homebrew": "gitui",
+      "pacman": "gitui",
+      "scoop": "gitui",
+      "winget": "StephanDilly.gitui"
+    },
+    "glazewm": {
+      "winget": "glzr-io.glazewm"
+    },
+    "gping": {
+      "apt": "gping",
+      "cargo": "gping",
+      "homebrew": "gping",
+      "pacman": "gping",
+      "scoop": "gping",
+      "winget": "orf.gping"
+    },
+    "gyroflow": {
+      "homebrew-cask": "gyroflow",
+      "winget": "Gyroflow.Gyroflow"
+    },
+    "halloy": {
+      "flatpak": "org.squidowl.halloy",
+      "homebrew-cask": "halloy",
+      "pacman": "halloy",
+      "winget": "squidowl.halloy"
+    },
+    "helix": {
+      "apt": "hx",
+      "dnf": "helix",
+      "flatpak": "com.helix_editor.Helix",
+      "homebrew": "helix",
+      "pacman": "helix",
+      "scoop": "helix",
+      "winget": "Helix.Helix"
+    },
+    "hexyl": {
+      "apt": "hexyl",
+      "cargo": "hexyl",
+      "dnf": "hexyl",
+      "homebrew": "hexyl",
+      "pacman": "hexyl",
+      "scoop": "hexyl",
+      "winget": "sharkdp.hexyl"
+    },
+    "himalaya": {
+      "cargo": "himalaya",
+      "homebrew": "himalaya",
+      "pacman": "himalaya",
+      "scoop": "himalaya",
+      "winget": "Pimalaya.Himalaya"
+    },
+    "hurl": {
+      "apt": "hurl",
+      "cargo": "hurl",
+      "homebrew": "hurl",
+      "pacman": "hurl",
+      "scoop": "hurl",
+      "winget": "Orange-OpenSource.Hurl"
+    },
+    "hwatch": {
+      "cargo": "hwatch",
+      "homebrew": "hwatch"
+    },
+    "hyperfine": {
+      "apt": "hyperfine",
+      "cargo": "hyperfine",
+      "dnf": "hyperfine",
+      "homebrew": "hyperfine",
+      "pacman": "hyperfine",
+      "scoop": "hyperfine",
+      "winget": "sharkdp.hyperfine"
+    },
+    "iamb": {
+      "cargo": "iamb",
+      "flatpak": "chat.iamb.iamb",
+      "homebrew": "iamb"
+    },
+    "jan": {
+      "flatpak": "ai.jan.Jan",
+      "homebrew-cask": "jan",
+      "winget": "Jan.Jan"
+    },
+    "jaq": {
+      "cargo": "jaq",
+      "homebrew": "jaq",
+      "pacman": "jaq",
+      "scoop": "jaq"
+    },
+    "jj": {
+      "cargo": "jj-cli",
+      "homebrew": "jj",
+      "pacman": "jujutsu",
+      "scoop": "jj",
+      "winget": "jj-vcs.jj"
+    },
+    "jless": {
+      "cargo": "jless",
+      "homebrew": "jless",
+      "pacman": "jless"
+    },
+    "joshuto": {
+      "cargo": "joshuto",
+      "homebrew": "joshuto"
+    },
+    "just": {
+      "apt": "just",
+      "cargo": "just",
+      "dnf": "just",
+      "homebrew": "just",
+      "pacman": "just",
+      "scoop": "just",
+      "winget": "Casey.Just"
+    },
+    "kdash": {
+      "cargo": "kdash",
+      "homebrew": "kdash"
+    },
+    "kiri": {
+      "homebrew-cask": "kiri"
+    },
+    "kmon": {
+      "apt": "kmon",
+      "cargo": "kmon",
+      "pacman": "kmon"
+    },
+    "kotora": {
+      "homebrew-cask": "hanami117/kotora/kotora"
+    },
+    "lapce": {
+      "flatpak": "dev.lapce.lapce",
+      "homebrew-cask": "lapce",
+      "winget": "Lapce.Lapce"
+    },
+    "lsd": {
+      "apt": "lsd",
+      "cargo": "lsd",
+      "dnf": "lsd",
+      "homebrew": "lsd",
+      "pacman": "lsd",
+      "scoop": "lsd",
+      "winget": "lsd-rs.lsd"
+    },
+    "lurk": {
+      "cargo": "lurk-cli",
+      "pacman": "lurk"
+    },
+    "lychee": {
+      "cargo": "lychee",
+      "homebrew": "lychee",
+      "pacman": "lychee",
+      "scoop": "lychee",
+      "winget": "lycheeverse.lychee"
+    },
+    "macchina": {
+      "cargo": "macchina",
+      "homebrew": "macchina",
+      "pacman": "macchina",
+      "scoop": "macchina"
+    },
+    "magic-wormhole-rs": {
+      "homebrew": "magic-wormhole.rs",
+      "scoop": "magic-wormhole-rs"
+    },
+    "mcfly": {
+      "cargo": "mcfly",
+      "homebrew": "mcfly",
+      "pacman": "mcfly",
+      "scoop": "mcfly",
+      "winget": "AndrewCantino.McFly"
+    },
+    "mdbook": {
+      "apt": "mdbook",
+      "cargo": "mdbook",
+      "dnf": "mdbook",
+      "homebrew": "mdbook",
+      "pacman": "mdbook",
+      "scoop": "mdbook",
+      "winget": "Rustlang.mdBook"
+    },
+    "meilisearch": {
+      "homebrew": "meilisearch",
+      "scoop": "meilisearch"
+    },
+    "miniserve": {
+      "cargo": "miniserve",
+      "homebrew": "miniserve",
+      "pacman": "miniserve",
+      "scoop": "miniserve",
+      "winget": "svenstaro.miniserve"
+    },
+    "mise": {
+      "cargo": "mise",
+      "homebrew": "mise",
+      "pacman": "mise",
+      "scoop": "mise",
+      "winget": "jdx.mise"
+    },
+    "monolith": {
+      "cargo": "monolith",
+      "homebrew": "monolith",
+      "pacman": "monolith",
+      "scoop": "monolith",
+      "winget": "Y2Z.Monolith"
+    },
+    "navi": {
+      "cargo": "navi",
+      "dnf": "navi",
+      "homebrew": "navi",
+      "pacman": "navi",
+      "scoop": "navi"
+    },
+    "ncspot": {
+      "cargo": "ncspot",
+      "flatpak": "io.github.hrkfdn.ncspot",
+      "homebrew": "ncspot",
+      "pacman": "ncspot",
+      "scoop": "ncspot",
+      "winget": "hrkfdn.ncspot"
+    },
+    "neovide": {
+      "cargo": "neovide",
+      "flatpak": "dev.neovide.neovide",
+      "homebrew": "neovide",
+      "homebrew-cask": "neovide-app",
+      "pacman": "neovide",
+      "winget": "Neovide.Neovide"
+    },
+    "nushell": {
+      "cargo": "nu",
+      "dnf": "nushell",
+      "homebrew": "nushell",
+      "pacman": "nushell",
+      "scoop": "nu",
+      "winget": "Nushell.Nushell"
+    },
+    "oculante": {
+      "cargo": "oculante",
+      "flatpak": "io.github.woelper.Oculante",
+      "pacman": "oculante"
+    },
+    "oha": {
+      "cargo": "oha",
+      "homebrew": "oha",
+      "pacman": "oha",
+      "scoop": "oha",
+      "winget": "hatoo.oha"
+    },
+    "onefetch": {
+      "cargo": "onefetch",
+      "dnf": "onefetch",
+      "homebrew": "onefetch",
+      "pacman": "onefetch",
+      "winget": "o2sh.onefetch"
+    },
+    "ouch": {
+      "cargo": "ouch",
+      "homebrew": "ouch",
+      "pacman": "ouch",
+      "scoop": "ouch"
+    },
+    "ox": {
+      "homebrew": "ox",
+      "winget": "curlpipe.ox"
+    },
+    "oxipng": {
+      "cargo": "oxipng",
+      "dnf": "oxipng",
+      "homebrew": "oxipng",
+      "pacman": "oxipng",
+      "winget": "Shssoichiro.Oxipng"
+    },
+    "oxker": {
+      "cargo": "oxker",
+      "homebrew": "oxker"
+    },
+    "oxlint": {
+      "homebrew": "oxlint",
+      "scoop": "oxlint",
+      "winget": "oxc-project.oxlint"
+    },
+    "pixi": {
+      "homebrew": "pixi",
+      "pacman": "pixi",
+      "scoop": "pixi",
+      "winget": "prefix-dev.pixi"
+    },
+    "prek": {
+      "cargo": "prek",
+      "homebrew": "prek",
+      "pacman": "prek",
+      "scoop": "prek",
+      "winget": "j178.Prek"
+    },
+    "presenterm": {
+      "apt": "presenterm",
+      "cargo": "presenterm",
+      "homebrew": "presenterm",
+      "pacman": "presenterm",
+      "scoop": "presenterm",
+      "winget": "mfontanini.presenterm"
+    },
+    "procs": {
+      "apt": "procs",
+      "cargo": "procs",
+      "dnf": "procs",
+      "homebrew": "procs",
+      "pacman": "procs",
+      "scoop": "procs",
+      "winget": "dalance.procs"
+    },
+    "pyrefly": {
+      "homebrew": "pyrefly",
+      "winget": "facebook.pyrefly"
+    },
+    "qsv": {
+      "cargo": "qsv",
+      "homebrew": "qsv",
+      "pacman": "qsv",
+      "scoop": "qsv"
+    },
+    "rage": {
+      "cargo": "rage",
+      "homebrew": "rage",
+      "pacman": "rage-encryption",
+      "scoop": "rage",
+      "winget": "str4d.rage"
+    },
+    "rainfrog": {
+      "cargo": "rainfrog",
+      "homebrew": "rainfrog",
+      "pacman": "rainfrog",
+      "scoop": "rainfrog"
+    },
+    "rathole": {
+      "cargo": "rathole",
+      "homebrew": "rathole"
+    },
+    "rio": {
+      "flatpak": "com.rioterm.Rio",
+      "homebrew-cask": "rio",
+      "pacman": "rio",
+      "winget": "raphamorim.rio"
+    },
+    "rip2": {
+      "cargo": "rip2",
+      "homebrew": "rip2",
+      "scoop": "rip"
+    },
+    "ripgrep": {
+      "apt": "ripgrep",
+      "cargo": "ripgrep",
+      "dnf": "ripgrep",
+      "homebrew": "ripgrep",
+      "pacman": "ripgrep",
+      "scoop": "ripgrep",
+      "winget": "BurntSushi.ripgrep.MSVC"
+    },
+    "ripgrep-all": {
+      "apt": "ripgrep-all",
+      "cargo": "ripgrep_all",
+      "homebrew": "ripgrep-all",
+      "pacman": "ripgrep-all",
+      "scoop": "rga"
+    },
+    "rnote": {
+      "flatpak": "com.github.flxzt.rnote",
+      "homebrew-cask": "rnote",
+      "pacman": "rnote",
+      "winget": "flxzt.rnote"
+    },
+    "rqbit": {
+      "cargo": "rqbit",
+      "homebrew": "rqbit",
+      "pacman": "rqbit"
+    },
+    "ruff": {
+      "cargo": "ruff",
+      "dnf": "ruff",
+      "homebrew": "ruff",
+      "pacman": "ruff",
+      "scoop": "ruff",
+      "winget": "astral-sh.ruff"
+    },
+    "ruffle": {
+      "flatpak": "rs.ruffle.Ruffle",
+      "homebrew-cask": "ruffle",
+      "winget": "Ruffle.Ruffle"
+    },
+    "rust-anything": {
+      "cargo": "rust-anything"
+    },
+    "rustdesk": {
+      "flatpak": "com.rustdesk.RustDesk",
+      "homebrew-cask": "rustdesk",
+      "pacman": "rustdesk"
+    },
+    "rustfs": {
+      "cargo": "rustfs"
+    },
+    "rustic": {
+      "cargo": "rustic-rs",
+      "homebrew": "rustic",
+      "pacman": "rustic",
+      "scoop": "rustic"
+    },
+    "rustscan": {
+      "cargo": "rustscan",
+      "homebrew": "rustscan",
+      "pacman": "rustscan",
+      "winget": "bee-san.RustScan"
+    },
+    "safe-anything": {
+      "cargo": "safe-anything"
+    },
+    "satty": {
+      "cargo": "satty",
+      "pacman": "satty"
+    },
+    "sccache": {
+      "apt": "sccache",
+      "cargo": "sccache",
+      "dnf": "sccache",
+      "homebrew": "sccache",
+      "pacman": "sccache",
+      "scoop": "sccache",
+      "winget": "Mozilla.sccache"
+    },
+    "sd": {
+      "apt": "sd",
+      "cargo": "sd",
+      "homebrew": "sd",
+      "pacman": "sd",
+      "scoop": "sd",
+      "winget": "chmln.sd"
+    },
+    "serie": {
+      "cargo": "serie",
+      "homebrew": "serie",
+      "pacman": "serie"
+    },
+    "servo": {
+      "pacman": "servo",
+      "winget": "Servo.Servo"
+    },
+    "skim": {
+      "cargo": "skim",
+      "homebrew": "sk",
+      "pacman": "skim",
+      "scoop": "skim",
+      "winget": "skim-rs.skim"
+    },
+    "sleepytoken": {
+      "cargo": "sleepytoken",
+      "homebrew": "sleepytoken"
+    },
+    "slumber": {
+      "cargo": "slumber",
+      "homebrew": "slumber",
+      "pacman": "slumber",
+      "scoop": "slumber"
+    },
+    "sniffnet": {
+      "cargo": "sniffnet",
+      "homebrew": "sniffnet",
+      "pacman": "sniffnet"
+    },
+    "sozu": {
+      "cargo": "sozu"
+    },
+    "spotify-player": {
+      "cargo": "spotify_player",
+      "homebrew": "spotify_player",
+      "pacman": "spotify-player",
+      "scoop": "spotify-player",
+      "winget": "aome510.spotify-player"
+    },
+    "stalwart": {
+      "pacman": "stalwart"
+    },
+    "starship": {
+      "apt": "starship",
+      "cargo": "starship",
+      "homebrew": "starship",
+      "pacman": "starship",
+      "scoop": "starship",
+      "winget": "Starship.Starship"
+    },
+    "static-web-server": {
+      "cargo": "static-web-server",
+      "homebrew": "static-web-server",
+      "scoop": "static-web-server"
+    },
+    "systemctl-tui": {
+      "cargo": "systemctl-tui",
+      "pacman": "systemctl-tui"
+    },
+    "tabiew": {
+      "cargo": "tabiew",
+      "homebrew": "tabiew",
+      "pacman": "tabiew",
+      "scoop": "tabiew"
+    },
+    "tealdeer": {
+      "apt": "tealdeer",
+      "cargo": "tealdeer",
+      "dnf": "tealdeer",
+      "homebrew": "tealdeer",
+      "pacman": "tealdeer",
+      "scoop": "tealdeer",
+      "winget": "dbrgn.tealdeer"
+    },
+    "television": {
+      "cargo": "television",
+      "homebrew": "television",
+      "pacman": "television",
+      "winget": "alexpasmantier.television"
+    },
+    "termscp": {
+      "cargo": "termscp",
+      "homebrew": "termscp",
+      "pacman": "termscp",
+      "scoop": "termscp"
+    },
+    "termusic": {
+      "homebrew": "termusic",
+      "pacman": "termusic",
+      "scoop": "termusic"
+    },
+    "tokei": {
+      "apt": "tokei",
+      "dnf": "tokei",
+      "homebrew": "tokei",
+      "pacman": "tokei",
+      "scoop": "tokei"
+    },
+    "trippy": {
+      "apt": "trippy",
+      "cargo": "trippy",
+      "homebrew": "trippy",
+      "scoop": "trippy",
+      "winget": "FujiApple.Trippy"
+    },
+    "turso": {
+      "homebrew": "turso",
+      "scoop": "turso"
+    },
+    "typos": {
+      "cargo": "typos-cli",
+      "homebrew": "typos-cli",
+      "pacman": "typos",
+      "scoop": "typos",
+      "winget": "Crate-CI.Typos"
+    },
+    "typst": {
+      "cargo": "typst-cli",
+      "homebrew": "typst",
+      "pacman": "typst",
+      "scoop": "typst",
+      "winget": "Typst.Typst"
+    },
+    "uutils-coreutils": {
+      "cargo": "coreutils",
+      "homebrew": "uutils-coreutils",
+      "pacman": "uutils-coreutils",
+      "scoop": "uutils-coreutils",
+      "winget": "uutils.coreutils"
+    },
+    "uv": {
+      "cargo": "uv",
+      "dnf": "uv",
+      "homebrew": "uv",
+      "pacman": "uv",
+      "scoop": "uv",
+      "winget": "astral-sh.uv"
+    },
+    "uzumaki": {
+      "homebrew-cask": "hanami117/uzumaki/uzumaki"
+    },
+    "vector": {
+      "pacman": "vector",
+      "scoop": "vector"
+    },
+    "vivid": {
+      "apt": "vivid",
+      "cargo": "vivid",
+      "homebrew": "vivid",
+      "pacman": "vivid",
+      "scoop": "vivid",
+      "winget": "sharkdp.vivid"
+    },
+    "watchexec": {
+      "cargo": "watchexec-cli",
+      "homebrew": "watchexec",
+      "pacman": "watchexec",
+      "scoop": "watchexec",
+      "winget": "watchexec.watchexec"
+    },
+    "websocat": {
+      "cargo": "websocat",
+      "homebrew": "websocat",
+      "pacman": "websocat",
+      "scoop": "websocat"
+    },
+    "wezterm": {
+      "flatpak": "org.wezfurlong.wezterm",
+      "homebrew-cask": "wezterm",
+      "pacman": "wezterm",
+      "winget": "wez.wezterm"
+    },
+    "xcp": {
+      "cargo": "xcp"
+    },
+    "xh": {
+      "apt": "xh",
+      "cargo": "xh",
+      "homebrew": "xh",
+      "pacman": "xh",
+      "scoop": "xh",
+      "winget": "ducaale.xh"
+    },
+    "xplr": {
+      "cargo": "xplr",
+      "homebrew": "xplr",
+      "pacman": "xplr"
+    },
+    "yazi": {
+      "cargo": "yazi-cli",
+      "flatpak": "io.github.sxyazi.yazi",
+      "homebrew": "yazi",
+      "pacman": "yazi",
+      "scoop": "yazi",
+      "winget": "sxyazi.yazi"
+    },
+    "zed": {
+      "flatpak": "dev.zed.Zed",
+      "homebrew-cask": "zed",
+      "pacman": "zed",
+      "winget": "ZedIndustries.Zed"
+    },
+    "zellij": {
+      "cargo": "zellij",
+      "homebrew": "zellij",
+      "pacman": "zellij",
+      "scoop": "zellij",
+      "winget": "Zellij.Zellij"
+    },
+    "zola": {
+      "flatpak": "org.getzola.zola",
+      "homebrew": "zola",
+      "pacman": "zola",
+      "scoop": "zola",
+      "winget": "getzola.zola"
+    },
+    "zoxide": {
+      "apt": "zoxide",
+      "cargo": "zoxide",
+      "dnf": "zoxide",
+      "homebrew": "zoxide",
+      "pacman": "zoxide",
+      "scoop": "zoxide",
+      "winget": "ajeetdsouza.zoxide"
+    }
+  },
+  "commands": {
+    "zed": {
+      "Windows": "winget install -e --id ZedIndustries.Zed",
+      "macOS": "brew install --cask zed"
+    },
+    "uv": {
+      "Windows": "winget install --id=astral-sh.uv -e",
+      "macOS": "brew install uv"
+    },
+    "ripgrep": {
+      "Windows": "winget install BurntSushi.ripgrep.MSVC",
+      "macOS": "brew install ripgrep"
+    }
+  }
+}

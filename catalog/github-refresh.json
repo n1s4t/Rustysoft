@@ -1,0 +1,2006 @@
+{
+  "schema": 1,
+  "entries": {
+    "alacritty": {
+      "slug": "alacritty",
+      "repo": "alacritty/alacritty",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:38.417Z",
+      "error": "fetch failed",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/alacritty/alacritty",
+        "release": "https://api.github.com/repos/alacritty/alacritty/releases/latest",
+        "languages": "https://api.github.com/repos/alacritty/alacritty/languages",
+        "community": "https://api.github.com/repos/alacritty/alacritty/community/profile"
+      },
+      "repository": {
+        "name": "alacritty",
+        "htmlUrl": "https://github.com/alacritty/alacritty",
+        "homepage": "https://alacritty.org",
+        "description": "A cross-platform, OpenGL terminal emulator.",
+        "stars": 66555,
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T22:00:23Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 1151511,
+        "Shell": 32890,
+        "GLSL": 11108,
+        "Makefile": 3399
+      },
+      "release": {
+        "tag": "v0.17.0",
+        "publishedAt": "2026-04-06T19:24:18Z",
+        "htmlUrl": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0",
+        "assets": [
+          {
+            "name": "alacritty-bindings.5.gz",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty-bindings.5.gz",
+            "size": 1926,
+            "digest": "sha256:c250523f290c13a5d6b755cde49c405cd99f016209aa009c27eaf706a845612a"
+          },
+          {
+            "name": "alacritty-escapes.7.gz",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty-escapes.7.gz",
+            "size": 1427,
+            "digest": "sha256:35c45b0613e4ab895b6ded5bd5cb799d42375e5d9c35b947a3561a5c9ed4cfc6"
+          },
+          {
+            "name": "alacritty-msg.1.gz",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty-msg.1.gz",
+            "size": 1156,
+            "digest": "sha256:e4adfbe7bd9f4636999d41de407e33251c66e979e4cfc219491596cd7cf07147"
+          },
+          {
+            "name": "Alacritty-v0.17.0-installer.msi",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-installer.msi",
+            "size": 2396160,
+            "digest": "sha256:acdb4d6e52bd23225497557fc19119ab1a2e6bf3439a7faf47ffe86804301132"
+          },
+          {
+            "name": "Alacritty-v0.17.0-portable.exe",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0-portable.exe",
+            "size": 6003200,
+            "digest": "sha256:5ad70ddc5c2a2bfe84084a2c4c73558e9360914f035a902d7a69277be7249f1f"
+          },
+          {
+            "name": "Alacritty-v0.17.0.dmg",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty-v0.17.0.dmg",
+            "size": 6136240,
+            "digest": "sha256:ad8d7de35fb38e43184776cac6dfee05ca325caa0b6639a06a55e54e4b026620"
+          },
+          {
+            "name": "alacritty.1.gz",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty.1.gz",
+            "size": 1685,
+            "digest": "sha256:987982ad883b19269bac60896326c447b126a4ef82219146675e18bc06f7d024"
+          },
+          {
+            "name": "alacritty.5.gz",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty.5.gz",
+            "size": 9453,
+            "digest": "sha256:b58be5f915614e751d723b50f660663358d00a66474f8616884fb91a54d830fc"
+          },
+          {
+            "name": "alacritty.bash",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty.bash",
+            "size": 17938,
+            "digest": "sha256:19a45e18208206cbdea44e8ed331675b5ce86f789b95b2f567e33a7699c16130"
+          },
+          {
+            "name": "Alacritty.desktop",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty.desktop",
+            "size": 338,
+            "digest": "sha256:5ba9a4d9a6cb1888daf95546509991abc16e63aac0c0e0763d1013f31aeb4b87"
+          },
+          {
+            "name": "alacritty.fish",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty.fish",
+            "size": 8878,
+            "digest": "sha256:5190c6fbbd16f2fdf1f3ffc3ef90b4199c1aedbd4b13c8625324e8a499374810"
+          },
+          {
+            "name": "alacritty.info",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/alacritty.info",
+            "size": 5003,
+            "digest": "sha256:6f2ef62b90b5977f8aaf9f8258e177a5fe3a2b5ef213054b8ebe04ef7a198db1"
+          },
+          {
+            "name": "Alacritty.svg",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/Alacritty.svg",
+            "size": 17196,
+            "digest": "sha256:647f43a9c766f81a4f6805fcebdc2d6a8dcb989abcc50be625abf2b99b9afddb"
+          },
+          {
+            "name": "_alacritty",
+            "url": "https://github.com/alacritty/alacritty/releases/download/v0.17.0/_alacritty",
+            "size": 11267,
+            "digest": "sha256:197119d243b047f85e8718e25d582f547df99f4cbf7599cdc6c37d847a04a7aa"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "alter-zero": {
+      "slug": "alter-zero",
+      "repo": "linuztx/alter-zero",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:40.987Z",
+      "error": "fetch failed",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/linuztx/alter-zero",
+        "release": "https://api.github.com/repos/linuztx/alter-zero/releases/latest",
+        "languages": "https://api.github.com/repos/linuztx/alter-zero/languages",
+        "community": "https://api.github.com/repos/linuztx/alter-zero/community/profile"
+      },
+      "repository": {
+        "name": "alter-zero",
+        "htmlUrl": "https://github.com/linuztx/alter-zero",
+        "homepage": null,
+        "description": "RAM and CPU efficient terminal agent harness for coding, cybersecurity, and automation.",
+        "stars": 204,
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T15:07:17Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 18479330,
+        "Shell": 1938675,
+        "Python": 375524,
+        "JavaScript": 186134,
+        "PowerShell": 27493,
+        "Dockerfile": 13312
+      },
+      "release": {
+        "tag": "v0.24.0",
+        "publishedAt": "2026-12-18T12:51:53Z",
+        "htmlUrl": "https://github.com/linuztx/alter-zero/releases/tag/v0.24.0",
+        "assets": [
+          {
+            "name": "alter-zero-v0.24.0-aarch64-apple-darwin.tar.gz",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-aarch64-apple-darwin.tar.gz",
+            "size": 9298660,
+            "digest": "sha256:e50b3dcd7db8e23a4196adcda9faf434f471df0d6e88d0c4a50a5d9246b3058c"
+          },
+          {
+            "name": "alter-zero-v0.24.0-aarch64-pc-windows-msvc.zip",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-aarch64-pc-windows-msvc.zip",
+            "size": 9115907,
+            "digest": "sha256:d81f456d82927c31d842bca2251bc1f3679528dcab0f07ed3a3140422fdb8aa2"
+          },
+          {
+            "name": "alter-zero-v0.24.0-aarch64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-aarch64-unknown-linux-gnu.tar.gz",
+            "size": 9535287,
+            "digest": "sha256:159b25770550ca90792330a97a5c30bd15119d85d099d0897850fdd700a3f1ad"
+          },
+          {
+            "name": "alter-zero-v0.24.0-x86_64-apple-darwin.tar.gz",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-x86_64-apple-darwin.tar.gz",
+            "size": 9935597,
+            "digest": "sha256:bdaa503412ce4d1b6fb7d09c7bb4e6bd051f0c60deda72df6ddc1f4be13d6d36"
+          },
+          {
+            "name": "alter-zero-v0.24.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-x86_64-pc-windows-msvc.zip",
+            "size": 9709044,
+            "digest": "sha256:ea1adeb08816a2bcbcf679081f724fd012563feec3c107bb0735509ab66080da"
+          },
+          {
+            "name": "alter-zero-v0.24.0-x86_64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/alter-zero-v0.24.0-x86_64-unknown-linux-gnu.tar.gz",
+            "size": 10012934,
+            "digest": "sha256:637eb49b8aaab0b79df1d4e1bb06c302ff6ac3411476897b2fca9bb8757ec7e4"
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/linuztx/alter-zero/releases/download/v0.24.0/SHA256SUMS",
+            "size": 685,
+            "digest": "sha256:5240be902947d00c220bf09d122caedbfd7826fe711199130aaf0c6d244270b0"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "frame-rust": {
+      "slug": "frame-rust",
+      "repo": "aliumutidiz/frame-rust",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:43:29.949Z",
+      "error": "fetch failed",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/aliumutidiz/frame-rust",
+        "release": "https://api.github.com/repos/aliumutidiz/frame-rust/releases/latest",
+        "languages": "https://api.github.com/repos/aliumutidiz/frame-rust/languages",
+        "community": "https://api.github.com/repos/aliumutidiz/frame-rust/community/profile"
+      },
+      "repository": {
+        "name": "frame-rust",
+        "htmlUrl": "https://github.com/aliumutidiz/frame-rust",
+        "homepage": null,
+        "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+        "stars": 747,
+        "license": "NOASSERTION",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T16:03:47Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 2359925,
+        "JavaScript": 131251,
+        "HTML": 69205,
+        "CSS": 50163,
+        "PowerShell": 3818
+      },
+      "release": {
+        "tag": "v2.3.2",
+        "publishedAt": "2026-12-20T16:11:49Z",
+        "htmlUrl": "https://github.com/aliumutidiz/frame-rust/releases/tag/v2.3.2",
+        "assets": [
+          {
+            "name": "frame-rust-v2.3.2-win64-portable.zip",
+            "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v2.3.2/frame-rust-v2.3.2-win64-portable.zip",
+            "size": 52202378,
+            "digest": "sha256:7709cf9befbe99ea7f584d62ad210e0ff5635e0cb6c29aed402d58f35aedd8ee"
+          },
+          {
+            "name": "frame-rust-v2.3.2-win64-setup.msi",
+            "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v2.3.2/frame-rust-v2.3.2-win64-setup.msi",
+            "size": 42774528,
+            "digest": "sha256:4a5674cded92a0bb2f472973b1898820efcd21ed78a69ebfbd52ab5f73c09083"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v2.3.2/SHA256SUMS.txt",
+            "size": 205,
+            "digest": "sha256:2735fc4c6fb1d8dd40a644afc421306a35b224f32fd1abdf1950f53409b88749"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "aasb-corpus": {
+      "slug": "aasb-corpus",
+      "repo": "ryanduguid/aasb-corpus",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:26.023Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/ryanduguid/aasb-corpus",
+        "release": "https://api.github.com/repos/ryanduguid/aasb-corpus/releases/latest",
+        "languages": "https://api.github.com/repos/ryanduguid/aasb-corpus/languages",
+        "community": "https://api.github.com/repos/ryanduguid/aasb-corpus/community/profile"
+      },
+      "repository": {
+        "name": "aasb-corpus",
+        "htmlUrl": "https://github.com/ryanduguid/aasb-corpus",
+        "homepage": "https://duguid.com.au/",
+        "description": "Offline Rust CLI and SQLite FTS5 index for local Australian Accounting Standards (AASB) PDFs, with source hashes.",
+        "stars": 0,
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T06:34:26Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 390010,
+        "Python": 11481,
+        "Shell": 2113
+      },
+      "release": {
+        "tag": "v0.2.1",
+        "publishedAt": "2026-12-17T22:05:07Z",
+        "htmlUrl": "https://github.com/ryanduguid/aasb-corpus/releases/tag/v0.2.1",
+        "assets": [
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-apple-darwin.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-apple-darwin.spdx.json",
+            "size": 90576,
+            "digest": "sha256:28c13c5d1a9e5c2ce0ce7b9568bd0ade61019199fbf752980a4fd0790ad3f2b1"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-apple-darwin.tar.gz",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-apple-darwin.tar.gz",
+            "size": 1665275,
+            "digest": "sha256:2f39b20f0c4a1ff9952b3af81c5f17f143a7434dc792c1d791a20231941a4593"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-pc-windows-msvc.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-pc-windows-msvc.spdx.json",
+            "size": 72538,
+            "digest": "sha256:c41543a90d08590f9fd2beef92513a63d97791e7e66e7814e1ffbd5ae6a3ad7d"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-pc-windows-msvc.zip",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-pc-windows-msvc.zip",
+            "size": 1597904,
+            "digest": "sha256:5b2dd6c6e306644f249a1f3cb53b2df8534cfa0c3c43cab7e1eaf688919f1895"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-unknown-linux-musl.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-unknown-linux-musl.spdx.json",
+            "size": 81689,
+            "digest": "sha256:aa3e09fd208502617fe17120e80efbdbc23fe7e93be98202f27e547f3ab94cf7"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-aarch64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-aarch64-unknown-linux-musl.tar.gz",
+            "size": 4169343,
+            "digest": "sha256:a6311a1b5bd54c9b0ae94625aa66a6d9a2ca774085c010d3656130dbc75deaa1"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-apple-darwin.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-apple-darwin.spdx.json",
+            "size": 90335,
+            "digest": "sha256:1ff17e6f7f5b6eeb01f4cb1e61ac126030696fa4493811c2c2be46335172f162"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-apple-darwin.tar.gz",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-apple-darwin.tar.gz",
+            "size": 1797868,
+            "digest": "sha256:b046d2d0460197f2c54b376071f9aae00c49cc7d99cad875443e2f07ec63c42c"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-pc-windows-msvc.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-pc-windows-msvc.spdx.json",
+            "size": 72489,
+            "digest": "sha256:4b7136093454553acbac6a60f93cf36e5b8d82f43933031e28583da52ad1e7b9"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-pc-windows-msvc.zip",
+            "size": 1807798,
+            "digest": "sha256:e7c2ce7dc8b6dff9087a328d7ec8ee35c935282414c3dce23dab3f3a4a999e5b"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-unknown-linux-musl.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-unknown-linux-musl.spdx.json",
+            "size": 81453,
+            "digest": "sha256:f56b8fc3bbb1e35d020609cd2177db6d8dad5f659d068935e402724d908b64ab"
+          },
+          {
+            "name": "aasb-corpus-0.2.1-x86_64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1-x86_64-unknown-linux-musl.tar.gz",
+            "size": 4026340,
+            "digest": "sha256:f95b24b0361373d0b5c558b2d6e2c3fa4109c897291652814bba15660748dd25"
+          },
+          {
+            "name": "aasb-corpus-0.2.1.intoto.jsonl",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1.intoto.jsonl",
+            "size": 13741,
+            "digest": "sha256:855a3a9bbdd5c3871dd11a0fd8514de5f10b685982058cdef2c96b29a7a45486"
+          },
+          {
+            "name": "aasb-corpus-0.2.1.spdx.json",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1.spdx.json",
+            "size": 812083,
+            "digest": "sha256:e2136cecab294e569e392d104317743774d35e3b4377d0164f3c33e9fb9c4f3e"
+          },
+          {
+            "name": "aasb-corpus-0.2.1.tar.gz",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1.tar.gz",
+            "size": 210149,
+            "digest": "sha256:835c3000a9fbd3369096f2c40fe68014bb4984da582be0c6352af80e8ab305e3"
+          },
+          {
+            "name": "aasb-corpus-0.2.1.zip",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/aasb-corpus-0.2.1.zip",
+            "size": 232150,
+            "digest": "sha256:ed56e594c27c7b0e5f333cce2d85ea2b9b49487bf9e32996fbf08a9737e37c17"
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/ryanduguid/aasb-corpus/releases/download/v0.2.1/SHA256SUMS",
+            "size": 1659,
+            "digest": "sha256:bb22889b7747186acda9d60745db695d84389fe9c6aa9555de901a07753dc566"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "abtop": {
+      "slug": "abtop",
+      "repo": "graykode/abtop",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:28.497Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/graykode/abtop",
+        "release": "https://api.github.com/repos/graykode/abtop/releases/latest",
+        "languages": "https://api.github.com/repos/graykode/abtop/languages",
+        "community": "https://api.github.com/repos/graykode/abtop/community/profile"
+      },
+      "repository": {
+        "name": "abtop",
+        "htmlUrl": "https://github.com/graykode/abtop",
+        "homepage": null,
+        "description": "Like htop, but for AI coding agents. Monitor Claude    Code & Codex CLI sessions, tokens, context window,    rate limits, and ports in real-time.",
+        "stars": 3921,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-09-14T04:45:00Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 751768,
+        "Tape": 3687,
+        "Shell": 1859
+      },
+      "release": {
+        "tag": "v0.5.5",
+        "publishedAt": "2026-09-14T04:23:59Z",
+        "htmlUrl": "https://github.com/graykode/abtop/releases/tag/v0.5.5",
+        "assets": [
+          {
+            "name": "abtop-aarch64-apple-darwin.tar.xz",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-apple-darwin.tar.xz",
+            "size": 666248,
+            "digest": "sha256:9d0b4554d1efcde099d86197edec48d6dc19e2eea3df133a960ad2ecdfe18703"
+          },
+          {
+            "name": "abtop-aarch64-apple-darwin.tar.xz.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-apple-darwin.tar.xz.sha256",
+            "size": 101,
+            "digest": "sha256:b8ac1e3091961c7501cea813bc538ff1d79a0f091c924d11bf43159fc0fbd9ab"
+          },
+          {
+            "name": "abtop-aarch64-pc-windows-msvc.zip",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-pc-windows-msvc.zip",
+            "size": 920122,
+            "digest": "sha256:5858f5c7a2f37f0a31e8150b7fbce0dbbad7468273cb59e64eb788bab8803b76"
+          },
+          {
+            "name": "abtop-aarch64-pc-windows-msvc.zip.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-pc-windows-msvc.zip.sha256",
+            "size": 101,
+            "digest": "sha256:dc840ed421a5aaec8a7d5db64fd3425aca4b4d54a94c8ffd6f46c99fba13ce3b"
+          },
+          {
+            "name": "abtop-aarch64-unknown-linux-gnu.tar.xz",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-unknown-linux-gnu.tar.xz",
+            "size": 700776,
+            "digest": "sha256:4820294003933717ec5e906d9bbc475f2f751c03ed079d25eda1ebcd9e2ab58c"
+          },
+          {
+            "name": "abtop-aarch64-unknown-linux-gnu.tar.xz.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-aarch64-unknown-linux-gnu.tar.xz.sha256",
+            "size": 106,
+            "digest": "sha256:4305c7c923e3ca82a3acd782b5b25f42770bfc45fe54d2722a74fb5c190dc9cb"
+          },
+          {
+            "name": "abtop-installer.ps1",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-installer.ps1",
+            "size": 21801,
+            "digest": "sha256:1352cc0679a99b11d0fe3171623e20a298c6209f49a6bf093ea6711320b52d28"
+          },
+          {
+            "name": "abtop-installer.sh",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-installer.sh",
+            "size": 54936,
+            "digest": "sha256:cf6207af43e78938650b1f60289c76eb3a993c845830a272b4df2eaf31661eac"
+          },
+          {
+            "name": "abtop-x86_64-apple-darwin.tar.xz",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-apple-darwin.tar.xz",
+            "size": 750304,
+            "digest": "sha256:d44923a88b3ec214b496e72a16fdb426e2f7aadc0324515c4c2fbb8e93c68a7b"
+          },
+          {
+            "name": "abtop-x86_64-apple-darwin.tar.xz.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-apple-darwin.tar.xz.sha256",
+            "size": 100,
+            "digest": "sha256:12c2023761fb928d6bfe74e19f033d7ca9f49594c3849665af5ab286de0d442c"
+          },
+          {
+            "name": "abtop-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-pc-windows-msvc.zip",
+            "size": 959954,
+            "digest": "sha256:e065f43522186d7f58d82d503a372df9b033316fc5f9ee08bd7e262c37633da2"
+          },
+          {
+            "name": "abtop-x86_64-pc-windows-msvc.zip.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-pc-windows-msvc.zip.sha256",
+            "size": 100,
+            "digest": "sha256:65b28f7539a505694df58651c01f215ae2d7c41b6fda1dcef566085269928d1a"
+          },
+          {
+            "name": "abtop-x86_64-unknown-linux-gnu.tar.xz",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-unknown-linux-gnu.tar.xz",
+            "size": 788108,
+            "digest": "sha256:ae2f264561c11751748b4a6fb254a1648d5951fb541cf6d8e074f2cf75bdedf8"
+          },
+          {
+            "name": "abtop-x86_64-unknown-linux-gnu.tar.xz.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop-x86_64-unknown-linux-gnu.tar.xz.sha256",
+            "size": 105,
+            "digest": "sha256:4ed8f24bcb32819b0bce531af99f3e7848261e36b7e5f6fdfd8eddfcc82b6fa6"
+          },
+          {
+            "name": "abtop.rb",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/abtop.rb",
+            "size": 2378,
+            "digest": "sha256:5ccaa191cbc2d310903ee4bb8db13a6b91d8ed77dd762cb25e7fa3a307ee5418"
+          },
+          {
+            "name": "dist-manifest.json",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/dist-manifest.json",
+            "size": 24631,
+            "digest": "sha256:6dcb92e98bdd28312f124ceec45319b10c0072c531f6e4d1c8592fb8d4815d12"
+          },
+          {
+            "name": "sha256.sum",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/sha256.sum",
+            "size": 688,
+            "digest": "sha256:f116f7e51a051eb0e1a31a48b708ee9e98a2ee01c7f76231b715aa1fcbfd69dc"
+          },
+          {
+            "name": "source.tar.gz",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/source.tar.gz",
+            "size": 15678677,
+            "digest": "sha256:b1deee662f3ee3b4b511ffab9425b88e998fc44e69bda177e8f21f4de8e31ea1"
+          },
+          {
+            "name": "source.tar.gz.sha256",
+            "url": "https://github.com/graykode/abtop/releases/download/v0.5.5/source.tar.gz.sha256",
+            "size": 81,
+            "digest": "sha256:3bdb8dbb72ac82f756750a7fcbb07b1e091801fd6842217310ff53ebe40f4b25"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "adguardian": {
+      "slug": "adguardian",
+      "repo": "Lissy93/AdGuardian-Term",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:30.279Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/Lissy93/AdGuardian-Term",
+        "release": "https://api.github.com/repos/Lissy93/AdGuardian-Term/releases/latest",
+        "languages": "https://api.github.com/repos/Lissy93/AdGuardian-Term/languages",
+        "community": "https://api.github.com/repos/Lissy93/AdGuardian-Term/community/profile"
+      },
+      "repository": {
+        "name": "AdGuardian-Term",
+        "htmlUrl": "https://github.com/lissy93/AdGuardian-Term",
+        "homepage": "https://adguardian.as93.net",
+        "description": "🛡️ Terminal-based, real-time traffic monitoring and statistics for your AdGuard Home instance",
+        "stars": 1702,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-11-13T17:17:02Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 57211,
+        "Shell": 3461,
+        "Dockerfile": 982,
+        "Makefile": 982
+      },
+      "release": {
+        "tag": "1.8.0",
+        "publishedAt": "2026-10-06T16:54:57Z",
+        "htmlUrl": "https://github.com/lissy93/AdGuardian-Term/releases/tag/1.8.0",
+        "assets": [
+          {
+            "name": "adguardian-linux",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-linux",
+            "size": 8544960,
+            "digest": "sha256:773bb0183287d1bb611e22b1f5ade6abd6c5acaab73ab111e718f3f36123c3ae"
+          },
+          {
+            "name": "adguardian-linux-arm64",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-linux-arm64",
+            "size": 7618608,
+            "digest": "sha256:4837147eb62993c92fe14d81911587af97fa6037e203ee5f2a9d7a9e6bb024fb"
+          },
+          {
+            "name": "adguardian-linux-armv7",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-linux-armv7",
+            "size": 6346208,
+            "digest": "sha256:9f08b621126404a2737781efa75a7d1b7dfcb27235fd4d84c69914cfd8079249"
+          },
+          {
+            "name": "adguardian-macos",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-macos",
+            "size": 6958768,
+            "digest": "sha256:a0419e3e49a327494aca00783cd5b84a567d6e4535107977769bac68fe90304e"
+          },
+          {
+            "name": "adguardian-macos-x86_64",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-macos-x86_64",
+            "size": 7907464,
+            "digest": "sha256:950bfdb8e456978ad21a653c28d9acdfb2892d489329c3e683566cd5bce9b659"
+          },
+          {
+            "name": "adguardian-windows.exe",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/adguardian-windows.exe",
+            "size": 5550080,
+            "digest": "sha256:c61be8a13e5f7f5e9fc4d4eb0a05be9e2676bbda438694662ee1941234830b02"
+          },
+          {
+            "name": "SHA256SUMS",
+            "url": "https://github.com/lissy93/AdGuardian-Term/releases/download/1.8.0/SHA256SUMS",
+            "size": 523,
+            "digest": "sha256:7ba74a12df41eb482b7149786bd8d534ce3ac120e1d480c7d6ac80bf064aee9b"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "aoe": {
+      "slug": "aoe",
+      "repo": "agent-of-empires/agent-of-empires",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:31.918Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/agent-of-empires/agent-of-empires",
+        "release": "https://api.github.com/repos/agent-of-empires/agent-of-empires/releases/latest",
+        "languages": "https://api.github.com/repos/agent-of-empires/agent-of-empires/languages",
+        "community": "https://api.github.com/repos/agent-of-empires/agent-of-empires/community/profile"
+      },
+      "repository": {
+        "name": "agent-of-empires",
+        "htmlUrl": "https://github.com/agent-of-empires/agent-of-empires",
+        "homepage": "http://www.agent-of-empires.com/",
+        "description": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
+        "stars": 5508,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T23:43:38Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 31560778,
+        "TypeScript": 8358517,
+        "JavaScript": 255941,
+        "Python": 78651,
+        "Shell": 65714,
+        "Astro": 60803,
+        "CSS": 54156,
+        "Nix": 8137,
+        "Dockerfile": 5223,
+        "HTML": 1918
+      },
+      "release": {
+        "tag": "v1.30.0",
+        "publishedAt": "2026-12-18T21:10:52Z",
+        "htmlUrl": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.30.0",
+        "assets": [
+          {
+            "name": "aoe-darwin-amd64.tar.gz",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-darwin-amd64.tar.gz",
+            "size": 44368006,
+            "digest": "sha256:f343fad48e709716e4a43de0a5bd5ca268d938865b69e5a0dabaaa6f63d8f57b"
+          },
+          {
+            "name": "aoe-darwin-amd64.tar.gz.sha256",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-darwin-amd64.tar.gz.sha256",
+            "size": 90,
+            "digest": "sha256:6a9ab4f00f3c2ab507c490cd8558d7a1674358bbfe190d743f22a086d8b0612f"
+          },
+          {
+            "name": "aoe-darwin-arm64.tar.gz",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-darwin-arm64.tar.gz",
+            "size": 42104994,
+            "digest": "sha256:2a92937f7e2e4362805c891a4c7eb7df74593fefb84d9b81ee0ec52e2b7c2f01"
+          },
+          {
+            "name": "aoe-darwin-arm64.tar.gz.sha256",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-darwin-arm64.tar.gz.sha256",
+            "size": 90,
+            "digest": "sha256:04ffb58c4ae9e27ba6fc859b7fe0b8e172ca0d86cc3e597e493931ddbd55aca3"
+          },
+          {
+            "name": "aoe-linux-amd64.tar.gz",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-linux-amd64.tar.gz",
+            "size": 45846218,
+            "digest": "sha256:b2cc831c25da954bd5ed3328aff923a3b311010159012d86aa987dfc3cc5e566"
+          },
+          {
+            "name": "aoe-linux-amd64.tar.gz.sha256",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-linux-amd64.tar.gz.sha256",
+            "size": 89,
+            "digest": "sha256:98c2399b20a526660cc30a5b2931e680300df253e633b29ed8de93dd8dcc430f"
+          },
+          {
+            "name": "aoe-linux-arm64.tar.gz",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-linux-arm64.tar.gz",
+            "size": 43522604,
+            "digest": "sha256:6dfc7d5cd7cd0a8c950deec638cdebbd09c2cab071ac0defc0a15d65fbab13d6"
+          },
+          {
+            "name": "aoe-linux-arm64.tar.gz.sha256",
+            "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.30.0/aoe-linux-arm64.tar.gz.sha256",
+            "size": 89,
+            "digest": "sha256:675addd37cfcde26e2fde37cc988e1364cbd65572160f9654a04d6485f9c8dc2"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "ai-memory": {
+      "slug": "ai-memory",
+      "repo": "akitaonrails/ai-memory",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:33.975Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/akitaonrails/ai-memory",
+        "release": "https://api.github.com/repos/akitaonrails/ai-memory/releases/latest",
+        "languages": "https://api.github.com/repos/akitaonrails/ai-memory/languages",
+        "community": "https://api.github.com/repos/akitaonrails/ai-memory/community/profile"
+      },
+      "repository": {
+        "name": "ai-memory",
+        "htmlUrl": "https://github.com/akitaonrails/ai-memory",
+        "homepage": null,
+        "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
+        "stars": 17200,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T22:41:26Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 30191181,
+        "Fluent": 777938,
+        "Shell": 664621,
+        "TypeScript": 377011,
+        "PowerShell": 192763,
+        "HTML": 188756,
+        "Swift": 125367,
+        "Python": 113229,
+        "JavaScript": 77883,
+        "Nix": 36597,
+        "Dockerfile": 4870,
+        "CSS": 588,
+        "Batchfile": 120
+      },
+      "release": {
+        "tag": "v3.7.5",
+        "publishedAt": "2026-12-12T16:35:52Z",
+        "htmlUrl": "https://github.com/akitaonrails/ai-memory/releases/tag/v3.7.5",
+        "assets": [
+          {
+            "name": "ai-memory-3.7.5-1.aarch64.rpm",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-3.7.5-1.aarch64.rpm",
+            "size": 25081546,
+            "digest": "sha256:63bad39c7672a6ab718c1205290843fd3699933ee746bdef1a9194bc697a7fc1"
+          },
+          {
+            "name": "ai-memory-3.7.5-1.aarch64.rpm.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-3.7.5-1.aarch64.rpm.sha256",
+            "size": 96,
+            "digest": "sha256:6f9478689bf311a2cb00b85c5ed1268a5f8409e98e41345fc75b8a74e505785b"
+          },
+          {
+            "name": "ai-memory-3.7.5-1.x86_64.rpm",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-3.7.5-1.x86_64.rpm",
+            "size": 26665599,
+            "digest": "sha256:add382e0e588862903f85d7b7233183f151b55f3e77fcb8b8b6d0b4c5ff4fbd1"
+          },
+          {
+            "name": "ai-memory-3.7.5-1.x86_64.rpm.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-3.7.5-1.x86_64.rpm.sha256",
+            "size": 95,
+            "digest": "sha256:2fac41d1ebe472ec68729d8d5e13a75ec04cfdf27a5c8ed4a5ee600a5120becf"
+          },
+          {
+            "name": "ai-memory-claude-plugin.zip",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-claude-plugin.zip",
+            "size": 29073,
+            "digest": "sha256:e9bc841c5bca4e80523917579dbbf4ee0784c5f1ec7f4f46e2ce89308c0114a8"
+          },
+          {
+            "name": "ai-memory-claude-plugin.zip.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-claude-plugin.zip.sha256",
+            "size": 94,
+            "digest": "sha256:42adc9581ae02267d6948eb8c5fdd3fd2d988970e6910801d6b1e349aff23e20"
+          },
+          {
+            "name": "ai-memory-hooks.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-hooks.tar.gz",
+            "size": 59001,
+            "digest": "sha256:29dbad3dd566a636eca03d770ec679eb6ecf1639f91c61432e4003235393ed5b"
+          },
+          {
+            "name": "ai-memory-hooks.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-hooks.tar.gz.sha256",
+            "size": 89,
+            "digest": "sha256:0247736c519e585a8da9efd920354b40ab73f2df43b9f6913a6cfaf087bfad03"
+          },
+          {
+            "name": "ai-memory-install-hooks",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-install-hooks",
+            "size": 8118,
+            "digest": "sha256:5b8b9030c247b091ac2bacbf181f52f8fdba9d4ed47cdef23faab874d4c94d9f"
+          },
+          {
+            "name": "ai-memory-install-hooks.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-install-hooks.sha256",
+            "size": 90,
+            "digest": "sha256:de7b5861445cf0c2149ab5514d3523e873fb3621701f89df16852af0f465e6d5"
+          },
+          {
+            "name": "ai-memory-linux-aarch64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-aarch64.tar.gz",
+            "size": 25107230,
+            "digest": "sha256:5e934d18dcabdb996cca7b9f98315fff97656522d7ee297b00af0a0287294b97"
+          },
+          {
+            "name": "ai-memory-linux-aarch64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-aarch64.tar.gz.sha256",
+            "size": 97,
+            "digest": "sha256:a9abe80734961f168d2d3fdeae29110474be47b4ab0306e8508649438fcdfef2"
+          },
+          {
+            "name": "ai-memory-linux-x86_64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-x86_64.tar.gz",
+            "size": 26851781,
+            "digest": "sha256:e9579b045c90376efa853b06ee4619894d428e2bde7f09e83af898651356d77a"
+          },
+          {
+            "name": "ai-memory-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-linux-x86_64.tar.gz.sha256",
+            "size": 96,
+            "digest": "sha256:aa3baec64f3e1b9efa516b2f82e1876af00196b4a5b29dbaf9b4e6f2f2a7a009"
+          },
+          {
+            "name": "ai-memory-macos-aarch64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-macos-aarch64.tar.gz",
+            "size": 24328681,
+            "digest": "sha256:0778983ea1e072d7d0e8deced591827d0287658009250713e1da8f756122d5d0"
+          },
+          {
+            "name": "ai-memory-macos-aarch64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-macos-aarch64.tar.gz.sha256",
+            "size": 97,
+            "digest": "sha256:94e8ec56b17a849f758d20c7dde97c1fe9fe7936a669bec588e5842ab0b14882"
+          },
+          {
+            "name": "ai-memory-macos-x86_64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-macos-x86_64.tar.gz",
+            "size": 26216786,
+            "digest": "sha256:5d18d51222fbd286e8fba189c3e9c6900632351059c9fa5ec9cf988f5774ffc2"
+          },
+          {
+            "name": "ai-memory-macos-x86_64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-macos-x86_64.tar.gz.sha256",
+            "size": 96,
+            "digest": "sha256:7429aaeda5f45f9eeb06813b3e07923d06730b686a5793a689aebfcbc3deb50e"
+          },
+          {
+            "name": "ai-memory-windows-x86_64.zip",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-windows-x86_64.zip",
+            "size": 30041099,
+            "digest": "sha256:993a35603df975c4e7bcde4d197a2ebff5b2acf598227c258b81f523e2b66b74"
+          },
+          {
+            "name": "ai-memory-windows-x86_64.zip.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-windows-x86_64.zip.sha256",
+            "size": 95,
+            "digest": "sha256:7638c4a706903669d706d9156eb86b19fad6537e9b522adca11e2bdc68171400"
+          },
+          {
+            "name": "ai-memory-wrapper",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper",
+            "size": 62463,
+            "digest": "sha256:a26e8326b3899e3503506d059c7d257dcfb10f830041bde3b5b020b8f7592c47"
+          },
+          {
+            "name": "ai-memory-wrapper.cmd",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper.cmd",
+            "size": 120,
+            "digest": "sha256:6a91c44ffa2e85d3b5a6ce26a4ccff0286b91d08d276d2bb4d47c346b036ee8b"
+          },
+          {
+            "name": "ai-memory-wrapper.cmd.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper.cmd.sha256",
+            "size": 88,
+            "digest": "sha256:8586b6e92b83e07ab27ae419d4a0a8b480eff961301879df6c727aa0d0f6810c"
+          },
+          {
+            "name": "ai-memory-wrapper.ps1",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper.ps1",
+            "size": 34257,
+            "digest": "sha256:fdf8df9cc2d31cbd27e62ed69b115d8f2ca21caefcd86750b4bdf4114101c17c"
+          },
+          {
+            "name": "ai-memory-wrapper.ps1.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper.ps1.sha256",
+            "size": 88,
+            "digest": "sha256:1d0983cf5db4dbb295a1bbf9b9d336b4b0acd9951f306c9122e24b7a0d999834"
+          },
+          {
+            "name": "ai-memory-wrapper.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/ai-memory-wrapper.sha256",
+            "size": 84,
+            "digest": "sha256:9450f508891e90501a0995502f7eb745abc8d3dcc3ca837c70a977660b988821"
+          },
+          {
+            "name": "install.ps1",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/install.ps1",
+            "size": 11420,
+            "digest": "sha256:c05aedd9a572d5807986910d5099adac132ae558d677bc2d0f64a6d53eaf0d3b"
+          },
+          {
+            "name": "install.ps1.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/install.ps1.sha256",
+            "size": 78,
+            "digest": "sha256:c11865ceb5112967b2635e12a736efb01f733bfa7132ae0ca924bef25fbce83c"
+          },
+          {
+            "name": "install.sh",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/install.sh",
+            "size": 13265,
+            "digest": "sha256:bac95bc26ed8ab5751117283a3568fa52c341b38294440cd1bb808056d0f0395"
+          },
+          {
+            "name": "install.sh.sha256",
+            "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.7.5/install.sh.sha256",
+            "size": 77,
+            "digest": "sha256:0a2a87c13b9291428ade1f3e62bf64289c33e7131ecb08647104ef13614df785"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "ai-usagebar": {
+      "slug": "ai-usagebar",
+      "repo": "akitaonrails/ai-usagebar",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:35.432Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/akitaonrails/ai-usagebar",
+        "release": "https://api.github.com/repos/akitaonrails/ai-usagebar/releases/latest",
+        "languages": "https://api.github.com/repos/akitaonrails/ai-usagebar/languages",
+        "community": "https://api.github.com/repos/akitaonrails/ai-usagebar/community/profile"
+      },
+      "repository": {
+        "name": "ai-usagebar",
+        "htmlUrl": "https://github.com/akitaonrails/ai-usagebar",
+        "homepage": null,
+        "description": "Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar",
+        "stars": 841,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T23:44:30Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 6640162,
+        "JavaScript": 982491,
+        "TypeScript": 287147,
+        "QML": 259102,
+        "Swift": 258625,
+        "Python": 96022,
+        "CSS": 64168,
+        "Shell": 27366,
+        "Makefile": 11490,
+        "Nix": 5611,
+        "HTML": 4610
+      },
+      "release": {
+        "tag": "v1.61.0",
+        "publishedAt": "2026-12-19T14:49:34Z",
+        "htmlUrl": "https://github.com/akitaonrails/ai-usagebar/releases/tag/v1.61.0",
+        "assets": [
+          {
+            "name": "ai-usagebar-linux-aarch64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-aarch64.tar.gz",
+            "size": 11036432,
+            "digest": "sha256:417da480efc49256ca45c9e205aac4d320ac790558b2ef340c39faad28bab3ae"
+          },
+          {
+            "name": "ai-usagebar-linux-aarch64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-aarch64.tar.gz.sha256",
+            "size": 99,
+            "digest": "sha256:73e01934b17401dec49962f94d5ccdca6918aaae257980d362827ad0e07a82e6"
+          },
+          {
+            "name": "ai-usagebar-linux-aarch64.tar.gz.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-aarch64.tar.gz.sig",
+            "size": 228,
+            "digest": "sha256:1f2e812076010955d5d55c12b3abb2f10c5cf12a1e5a1da06d63f51c1be542c7"
+          },
+          {
+            "name": "ai-usagebar-linux-x86_64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-x86_64.tar.gz",
+            "size": 12177708,
+            "digest": "sha256:634def22569682ea93ce78de72bc2e20fa9545e50ddfcf1cd6213943d4869516"
+          },
+          {
+            "name": "ai-usagebar-linux-x86_64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-x86_64.tar.gz.sha256",
+            "size": 98,
+            "digest": "sha256:272759d44cc2377f5b0dd55693219339a4ac752dba455a4281fbf0a159f0e2a2"
+          },
+          {
+            "name": "ai-usagebar-linux-x86_64.tar.gz.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-linux-x86_64.tar.gz.sig",
+            "size": 228,
+            "digest": "sha256:afaf5baa47cae2982cfbab8e2e7f0b6e81338dd493be0984e0590e1c10ddd9bd"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64",
+            "size": 13604224,
+            "digest": "sha256:4b85213d5ebe2e8550d23efeca687e7a58e072e426fa11cefd6b3fe71d9d5688"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64.sha256",
+            "size": 92,
+            "digest": "sha256:8fa031b62ad0e093f0bb736a19b015740b6f567bd9a62022714749888abbf685"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64.sig",
+            "size": 228,
+            "digest": "sha256:757387f31a532d6f7af0c9f6780548a306ad94e57663212619e4103189c6a0a3"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64.tar.gz",
+            "size": 33176472,
+            "digest": "sha256:ed30b9dad5590fc2a6970db93bf8cd84fe698d36a3bd50e87348eccebc91fd43"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64.tar.gz.sha256",
+            "size": 99,
+            "digest": "sha256:ac2bb34118d3ad96ab5d84e10e8fd4e63734189ee356030332acb97c901ed256"
+          },
+          {
+            "name": "ai-usagebar-macos-aarch64.tar.gz.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-aarch64.tar.gz.sig",
+            "size": 228,
+            "digest": "sha256:08d980fed8abc5f5314583fb1adb2e3d4d93010ad6fd076544771757897ac03e"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64",
+            "size": 15182696,
+            "digest": "sha256:eff2140a8e030afd40d76d45dca6173b2a47584ce33aff71da5c526e1da8f2e4"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64.sha256",
+            "size": 91,
+            "digest": "sha256:f97aec2a5c806429c22645534d3c721072978c566df6ca076af9c0b84cc3dfb6"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64.sig",
+            "size": 228,
+            "digest": "sha256:51fa3ef987666bfb08b721c58875f9b197621eb358088958ec7586adf6ecbae7"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64.tar.gz",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64.tar.gz",
+            "size": 35718140,
+            "digest": "sha256:171da9a39583e4ed4bfeb6bc7a3e6f45eb0788fcd9d309a77fbf859e1ecfefb3"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64.tar.gz.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64.tar.gz.sha256",
+            "size": 98,
+            "digest": "sha256:a7e590a66784ab827121d687b85fc2c2ea5a9d7fb8d9ec80532c104916a5d185"
+          },
+          {
+            "name": "ai-usagebar-macos-x86_64.tar.gz.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-macos-x86_64.tar.gz.sig",
+            "size": 228,
+            "digest": "sha256:ffaba4639f97c4b41e788fb8b7ff9c5dfb4d14ad20728cf41902fd6fdc9dadbb"
+          },
+          {
+            "name": "ai-usagebar-signing-key.asc",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-signing-key.asc",
+            "size": 441,
+            "digest": "sha256:9342e83210dc52dd51d3f7a1ad0d49b10e75f99748c6e3429dfd5080995e753d"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-aarch64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-aarch64",
+            "size": 11801040,
+            "digest": "sha256:8d1feef4f1d606aad442780268d785f5dace22bfab050b6f2be10582d1675c7f"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-aarch64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-aarch64.sha256",
+            "size": 97,
+            "digest": "sha256:aba95b4f7ba8670b175beb74829c76680e7620a832d1136f918ec4e6f5f68bd8"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-aarch64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-aarch64.sig",
+            "size": 228,
+            "digest": "sha256:fccb3833d00d8f8a63ec64fa30e3875a47fb4590ba60233d76e4f0e694c2c408"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-x86_64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-x86_64",
+            "size": 12942928,
+            "digest": "sha256:068df7618f49b1d6e7d11aa5244718e52f32b6503ceac76ea657f301b80a1af2"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-x86_64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-x86_64.sha256",
+            "size": 96,
+            "digest": "sha256:96077c1cb06df4a5402ecd46fd0484b3b7fcde042c3db9a9243cce3ce32e803b"
+          },
+          {
+            "name": "ai-usagebar-tray-macos-x86_64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-macos-x86_64.sig",
+            "size": 228,
+            "digest": "sha256:328eb478f11d6693297418856037324fe4855d6aef251195ff11c65ae232fa49"
+          },
+          {
+            "name": "ai-usagebar-tray-windows-x86_64.exe",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-windows-x86_64.exe",
+            "size": 13740032,
+            "digest": "sha256:9b959bb2ed978a55513a3a73dd202ab803d642bb65de49223881c5b18e91374d"
+          },
+          {
+            "name": "ai-usagebar-tray-windows-x86_64.exe.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-windows-x86_64.exe.sha256",
+            "size": 102,
+            "digest": "sha256:abd099ce5d41b20efb0dbb152db8cafd5ae42bc39dd54fbdcefec5f1e45fb7df"
+          },
+          {
+            "name": "ai-usagebar-tray-windows-x86_64.exe.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tray-windows-x86_64.exe.sig",
+            "size": 228,
+            "digest": "sha256:855c9b58bffbcafee27d1541cd819c3d2c43f9051e9334a001a5ed673284a98f"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-aarch64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-aarch64",
+            "size": 9186176,
+            "digest": "sha256:d9650a0dc81d5c79cda0e507b5e5578f934518886882d238dc92634aa192989c"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-aarch64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-aarch64.sha256",
+            "size": 96,
+            "digest": "sha256:29df1587277ccbe878333c89ea2c4936293b4d5a5a6a7b2343010c77a31d31d8"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-aarch64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-aarch64.sig",
+            "size": 228,
+            "digest": "sha256:4ab44b24725907f3a995327f16d42fce7b878ceb8296dd3660ff0b3f21de93ac"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-x86_64",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-x86_64",
+            "size": 10090472,
+            "digest": "sha256:3fbd5962ddc22cb82743940cf3d45f289f7ec557b9758ec987b5b342a9ae1c0e"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-x86_64.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-x86_64.sha256",
+            "size": 95,
+            "digest": "sha256:e74bc1d0e792e85e4923df976b1f521ecc6eb3c0f04fb586d50791a392041843"
+          },
+          {
+            "name": "ai-usagebar-tui-macos-x86_64.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-macos-x86_64.sig",
+            "size": 228,
+            "digest": "sha256:3ed25db504c0b127bd6f509f8711d4e031054149199792a5eb20223c341d8060"
+          },
+          {
+            "name": "ai-usagebar-tui-windows-x86_64.exe",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-windows-x86_64.exe",
+            "size": 12110336,
+            "digest": "sha256:1de02661442e863515f0032339a87d90400aea8635f8a1c287a3fa903881f86b"
+          },
+          {
+            "name": "ai-usagebar-tui-windows-x86_64.exe.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-windows-x86_64.exe.sha256",
+            "size": 101,
+            "digest": "sha256:70cc67c010223f60de3ac73dd24605b077354d0a6dd42af69111f2e4030f64dc"
+          },
+          {
+            "name": "ai-usagebar-tui-windows-x86_64.exe.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-tui-windows-x86_64.exe.sig",
+            "size": 228,
+            "digest": "sha256:06442ab8c08d7e49d90d8bb2b0657c7df9e2ed899bcb44330f349ecbd1dd90a6"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.exe",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.exe",
+            "size": 19210752,
+            "digest": "sha256:31f35b40a362476b6d94690395ab144dade43f9d3b58a4c32e2941a741c8ce3c"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.exe.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.exe.sha256",
+            "size": 97,
+            "digest": "sha256:2a118a6364daa149b8a10a8c4490e93c209c4f6792d0d82df68d683157334041"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.exe.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.exe.sig",
+            "size": 228,
+            "digest": "sha256:e948205820acfac3d27981bf9febbcb065fa8c287390b6a269df2866fc5f19c3"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.zip",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.zip",
+            "size": 18391585,
+            "digest": "sha256:c40dd8e2208272659d3ebf844cb3008313a72121bea21df60516ac8d1e10537e"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.zip.sha256",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.zip.sha256",
+            "size": 97,
+            "digest": "sha256:168dec7b0d7861822a0ccc34d2623bf996a7b3f241d0743b3013fb116f98b628"
+          },
+          {
+            "name": "ai-usagebar-windows-x86_64.zip.sig",
+            "url": "https://github.com/akitaonrails/ai-usagebar/releases/download/v1.61.0/ai-usagebar-windows-x86_64.zip.sig",
+            "size": 228,
+            "digest": "sha256:4cfbf67ba6b0304b94dbb6437ca180224356f61a702d4728ecd1e29e60f250d8"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "aichat": {
+      "slug": "aichat",
+      "repo": "sigoden/aichat",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:36.922Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/sigoden/aichat",
+        "release": "https://api.github.com/repos/sigoden/aichat/releases/latest",
+        "languages": "https://api.github.com/repos/sigoden/aichat/languages",
+        "community": "https://api.github.com/repos/sigoden/aichat/community/profile"
+      },
+      "repository": {
+        "name": "aichat",
+        "htmlUrl": "https://github.com/sigoden/aichat",
+        "homepage": null,
+        "description": "All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, and more.",
+        "stars": 10663,
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-02-23T11:16:42Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 543221,
+        "HTML": 88358,
+        "Shell": 21002,
+        "PowerShell": 7116,
+        "Nushell": 3542
+      },
+      "release": {
+        "tag": "v0.30.0",
+        "publishedAt": "2025-07-06T23:48:31Z",
+        "htmlUrl": "https://github.com/sigoden/aichat/releases/tag/v0.30.0",
+        "assets": [
+          {
+            "name": "aichat-v0.30.0-aarch64-apple-darwin.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-aarch64-apple-darwin.tar.gz",
+            "size": 5044993,
+            "digest": "sha256:680d36ed7f7ba8a2c2490a099df26c9da54495903c27956109a89c87eeb9edb3"
+          },
+          {
+            "name": "aichat-v0.30.0-aarch64-pc-windows-msvc.zip",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-aarch64-pc-windows-msvc.zip",
+            "size": 5087866,
+            "digest": "sha256:2f381e70ddaf0831df7e0181a1d25d700bb0d7e53287393a47fd435c253d6091"
+          },
+          {
+            "name": "aichat-v0.30.0-aarch64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-aarch64-unknown-linux-musl.tar.gz",
+            "size": 5464580,
+            "digest": "sha256:eb1cd0948569404c5d9d01c10b32b902e11f8231073315456454dec246bdf26e"
+          },
+          {
+            "name": "aichat-v0.30.0-arm-unknown-linux-musleabihf.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-arm-unknown-linux-musleabihf.tar.gz",
+            "size": 5158772,
+            "digest": "sha256:30676a28a3e32f7a682bb98c44963d872d37f21db275b74282d3774668537bef"
+          },
+          {
+            "name": "aichat-v0.30.0-armv7-unknown-linux-musleabihf.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-armv7-unknown-linux-musleabihf.tar.gz",
+            "size": 5097936,
+            "digest": "sha256:e79f0f245a990b27fd7456e658991c4131951d786864349594e4f8299c3e3f43"
+          },
+          {
+            "name": "aichat-v0.30.0-i686-pc-windows-msvc.zip",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-i686-pc-windows-msvc.zip",
+            "size": 4815660,
+            "digest": "sha256:d5b019fc65cff50f1e97cdd2687f9e4a2af94768c47e0cdd738b9685cfc5ccdc"
+          },
+          {
+            "name": "aichat-v0.30.0-i686-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-i686-unknown-linux-musl.tar.gz",
+            "size": 5441627,
+            "digest": "sha256:e843cdc0603ffc97679a0a51a9eaa81fe59e44d8f57e9e9ca9f8f4132c0dcb90"
+          },
+          {
+            "name": "aichat-v0.30.0-x86_64-apple-darwin.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-apple-darwin.tar.gz",
+            "size": 5195911,
+            "digest": "sha256:94aa09315773929e027bcb399f78661c2ddffd887b65348bae446601989d9ddd"
+          },
+          {
+            "name": "aichat-v0.30.0-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-pc-windows-msvc.zip",
+            "size": 5252563,
+            "digest": "sha256:89df8c4ccd6dad310ac713eb5d550494ae7fa14722cde346588fab38ff4afd8f"
+          },
+          {
+            "name": "aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/sigoden/aichat/releases/download/v0.30.0/aichat-v0.30.0-x86_64-unknown-linux-musl.tar.gz",
+            "size": 5759120,
+            "digest": "sha256:6b0cc08c5ceb551dc52bfac2221752f82215be5908c70605d655e9b91ab1557c"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "altair": {
+      "slug": "altair",
+      "repo": "dcryptoniun/AltairAppStore",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:39.426Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/dcryptoniun/AltairAppStore",
+        "release": "https://api.github.com/repos/dcryptoniun/AltairAppStore/releases/latest",
+        "languages": "https://api.github.com/repos/dcryptoniun/AltairAppStore/languages",
+        "community": "https://api.github.com/repos/dcryptoniun/AltairAppStore/community/profile"
+      },
+      "repository": {
+        "name": "AltairAppStore",
+        "htmlUrl": "https://github.com/dcryptoniun/AltairAppStore",
+        "homepage": "https://altair.gerstudio.com/",
+        "description": "Fast, GPU-accelerated, 100% open-source Windows App Store built in pure Rust with GPUI + gpui-kit.",
+        "stars": 100,
+        "license": "NOASSERTION",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T06:19:21Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 3215129,
+        "Fluent": 186229,
+        "Inno Setup": 7444,
+        "PowerShell": 6006
+      },
+      "release": {
+        "tag": "v0.6.3",
+        "publishedAt": "2026-12-20T05:48:41Z",
+        "htmlUrl": "https://github.com/dcryptoniun/AltairAppStore/releases/tag/v0.6.3",
+        "assets": [
+          {
+            "name": "altair-v0.6.3-windows-x64-portable.zip",
+            "url": "https://github.com/dcryptoniun/AltairAppStore/releases/download/v0.6.3/altair-v0.6.3-windows-x64-portable.zip",
+            "size": 18875249,
+            "digest": "sha256:5346f065e4dc4a512f33adad31f1cfd958af77783f82e07db0bf882004cc8704"
+          },
+          {
+            "name": "altair-v0.6.3-windows-x64-setup.exe",
+            "url": "https://github.com/dcryptoniun/AltairAppStore/releases/download/v0.6.3/altair-v0.6.3-windows-x64-setup.exe",
+            "size": 15537627,
+            "digest": "sha256:46088a3aa46b0523a138004dfeab4362659c25de0bd329ad1a64cabb88c444be"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/dcryptoniun/AltairAppStore/releases/download/v0.6.3/SHA256SUMS.txt",
+            "size": 209,
+            "digest": "sha256:899005719051fc64320fbd89817910ff9245e2042aa0ac09c63aa373b6e6bf66"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "amdgpu_top": {
+      "slug": "amdgpu_top",
+      "repo": "Umio-Yasuno/amdgpu_top",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:41.997Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/Umio-Yasuno/amdgpu_top",
+        "release": "https://api.github.com/repos/Umio-Yasuno/amdgpu_top/releases/latest",
+        "languages": "https://api.github.com/repos/Umio-Yasuno/amdgpu_top/languages",
+        "community": "https://api.github.com/repos/Umio-Yasuno/amdgpu_top/community/profile"
+      },
+      "repository": {
+        "name": "amdgpu_top",
+        "htmlUrl": "https://github.com/Umio-Yasuno/amdgpu_top",
+        "homepage": null,
+        "description": "Tool to display AMDGPU usage",
+        "stars": 1778,
+        "license": "MIT",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T19:12:55Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 507003,
+        "Fluent": 13379
+      },
+      "release": {
+        "tag": "v0.11.5",
+        "publishedAt": "2026-05-18T15:55:08Z",
+        "htmlUrl": "https://github.com/Umio-Yasuno/amdgpu_top/releases/tag/v0.11.5",
+        "assets": [
+          {
+            "name": "amdgpu-top_0.11.5-1_amd64.deb",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu-top_0.11.5-1_amd64.deb",
+            "size": 6714880,
+            "digest": "sha256:8c1e2533d70c4fabdc56a3d289822d5911c92034bb63fa6ef83c9b6dce7c82d5"
+          },
+          {
+            "name": "amdgpu-top_0.11.5-1_arm64.deb",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu-top_0.11.5-1_arm64.deb",
+            "size": 6280004,
+            "digest": "sha256:3330d75d67ea28239516a1c1e4b69ab7cef7d3137c0582b551820e157d71116b"
+          },
+          {
+            "name": "amdgpu-top_without_gui_0.11.5-1_amd64.deb",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu-top_without_gui_0.11.5-1_amd64.deb",
+            "size": 600224,
+            "digest": "sha256:4c35d39d6ce6e60cdd453a84d2c494b23bae6a2bd4d1ca99f33b82f778e46d82"
+          },
+          {
+            "name": "amdgpu-top_without_gui_0.11.5-1_arm64.deb",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu-top_without_gui_0.11.5-1_arm64.deb",
+            "size": 526812,
+            "digest": "sha256:189e19b811cf84f061adc68c8f429ffce7a99cb19340b8a4d03b95631eb52673"
+          },
+          {
+            "name": "amdgpu_top-0.11.5-1.aarch64.rpm",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-0.11.5-1.aarch64.rpm",
+            "size": 6981174,
+            "digest": "sha256:107ee21af08c3101d3768ebdbad9d64ed56bebd2be0de81a673c58a74021c0d5"
+          },
+          {
+            "name": "amdgpu_top-0.11.5-1.x86_64.rpm",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-0.11.5-1.x86_64.rpm",
+            "size": 7172698,
+            "digest": "sha256:ef224f5d1c8e7621a2f309c3d465d05a18c4c660d48da5edc215c7c4e6d53e71"
+          },
+          {
+            "name": "amdgpu_top-0.11.5-aarch64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-0.11.5-aarch64-unknown-linux-gnu.tar.gz",
+            "size": 8453884,
+            "digest": "sha256:77a12c91da6c521f422a393d37538b18cbd1a33f027b6c0b593e9cb09eb14cdb"
+          },
+          {
+            "name": "amdgpu_top-0.11.5-x86_64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-0.11.5-x86_64-unknown-linux-gnu.tar.gz",
+            "size": 8743806,
+            "digest": "sha256:5efd0b981d045096530d71536c02373d579f438e8bc7fa525fd7f031be326b54"
+          },
+          {
+            "name": "amdgpu_top-0.11.5-x86_64-unknown-linux-musl.tar.gz",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-0.11.5-x86_64-unknown-linux-musl.tar.gz",
+            "size": 773882,
+            "digest": "sha256:3500b0ea38c13d6640a5777d8c35442ee4010d8acfad5ac716910c65dc555e1e"
+          },
+          {
+            "name": "amdgpu_top-aarch64.AppImage",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-aarch64.AppImage",
+            "size": 8705216,
+            "digest": "sha256:2c9e83fbc094e1c65f6a072c1dc78e529a203c74fcdae6284b072e9294c5b00c"
+          },
+          {
+            "name": "amdgpu_top-x86_64.AppImage",
+            "url": "https://github.com/Umio-Yasuno/amdgpu_top/releases/download/v0.11.5/amdgpu_top-x86_64.AppImage",
+            "size": 8991936,
+            "digest": "sha256:b291a194f530d49c7fc19d2b1897e278d9ae1ad0a23d828409ba779c86600f77"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "amp": {
+      "slug": "amp",
+      "repo": "jmacdonald/amp",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:43.458Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/jmacdonald/amp",
+        "release": "https://api.github.com/repos/jmacdonald/amp/releases/latest",
+        "languages": "https://api.github.com/repos/jmacdonald/amp/languages",
+        "community": "https://api.github.com/repos/jmacdonald/amp/community/profile"
+      },
+      "repository": {
+        "name": "amp",
+        "htmlUrl": "https://github.com/jmacdonald/amp",
+        "homepage": "https://amp.rs",
+        "description": "A complete text editor for your terminal.",
+        "stars": 4148,
+        "license": "NOASSERTION",
+        "language": "Rust",
+        "pushedAt": "2026-12-05T03:50:32Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 504766,
+        "Nix": 2766,
+        "Just": 845,
+        "Shell": 10
+      },
+      "release": {
+        "tag": "0.7.1",
+        "publishedAt": "2024-09-27T03:48:21Z",
+        "htmlUrl": "https://github.com/jmacdonald/amp/releases/tag/0.7.1",
+        "assets": [
+          {
+            "name": "amp-aarch64-apple-darwin",
+            "url": "https://github.com/jmacdonald/amp/releases/download/0.7.1/amp-aarch64-apple-darwin",
+            "size": 5985976,
+            "digest": null
+          },
+          {
+            "name": "amp-x86_64-unknown-linux-musl",
+            "url": "https://github.com/jmacdonald/amp/releases/download/0.7.1/amp-x86_64-unknown-linux-musl",
+            "size": 8373152,
+            "digest": null
+          }
+        ]
+      },
+      "funding": []
+    },
+    "andromeda": {
+      "slug": "andromeda",
+      "repo": "tryandromeda/andromeda",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:44.921Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/tryandromeda/andromeda",
+        "release": "https://api.github.com/repos/tryandromeda/andromeda/releases/latest",
+        "languages": "https://api.github.com/repos/tryandromeda/andromeda/languages",
+        "community": "https://api.github.com/repos/tryandromeda/andromeda/community/profile"
+      },
+      "repository": {
+        "name": "andromeda",
+        "htmlUrl": "https://github.com/tryandromeda/andromeda",
+        "homepage": "https://tryandromeda.dev/",
+        "description": "JS runtime lolz",
+        "stars": 862,
+        "license": "MPL-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-12-13T03:10:50Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 2260709,
+        "TypeScript": 922519,
+        "JavaScript": 31615,
+        "WGSL": 575
+      },
+      "release": {
+        "tag": "0.2.2",
+        "publishedAt": "2026-12-08T02:29:58Z",
+        "htmlUrl": "https://github.com/tryandromeda/andromeda/releases/tag/0.2.2",
+        "assets": [
+          {
+            "name": "andromeda-installer-linux-amd64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-installer-linux-amd64",
+            "size": 3180200,
+            "digest": "sha256:a9b47f2d03024355720461d8520c224921b85353a80e5f84e43f7414b6181a8d"
+          },
+          {
+            "name": "andromeda-installer-linux-arm64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-installer-linux-arm64",
+            "size": 2995048,
+            "digest": "sha256:aa0ca0a4c031ff7b2219bf439a1b80d651eb96bcf0f84687224f348e09d06e37"
+          },
+          {
+            "name": "andromeda-installer-macos-amd64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-installer-macos-amd64",
+            "size": 2893912,
+            "digest": "sha256:cefa00d4ece6034c3fa9eb0482d03770bc66f82fc83cbd49a65d345d43662fad"
+          },
+          {
+            "name": "andromeda-installer-macos-arm64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-installer-macos-arm64",
+            "size": 2660400,
+            "digest": "sha256:c2689ebce2367a8c16390bb33486ac566321ff095d96f94c57305082701ce5ff"
+          },
+          {
+            "name": "andromeda-installer-windows-amd64.exe",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-installer-windows-amd64.exe",
+            "size": 2760704,
+            "digest": "sha256:a9764f4f359b83e0c3b21ab7ae25eb04ad09ef109cdd27c876af07d86af688b1"
+          },
+          {
+            "name": "andromeda-linux-amd64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-linux-amd64",
+            "size": 50465600,
+            "digest": "sha256:d36bb0f5a8d2df8f72e8b0d2ff353aeb7707ce83725896491cbfd0f6f29bd346"
+          },
+          {
+            "name": "andromeda-linux-arm64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-linux-arm64",
+            "size": 47878120,
+            "digest": "sha256:9dd2c8b449a5df84d51be24237e2f6e0502f50a48a6de560b639631400ecee70"
+          },
+          {
+            "name": "andromeda-macos-amd64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-macos-amd64",
+            "size": 43517168,
+            "digest": "sha256:fa675035c50b15caf6c839a96d5f0138f52bb14f1de34adea0d35375b576089a"
+          },
+          {
+            "name": "andromeda-macos-arm64",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-macos-arm64",
+            "size": 40565088,
+            "digest": "sha256:75ab00e5723ad7edd33ae1aee2116d170784f89bc86f858d30c34f88138cf555"
+          },
+          {
+            "name": "andromeda-windows-amd64.exe",
+            "url": "https://github.com/tryandromeda/andromeda/releases/download/0.2.2/andromeda-windows-amd64.exe",
+            "size": 43749888,
+            "digest": "sha256:f1a7a883f15fd9062c26fcc97b7542a0ae6aa28e83b42beed7d912a7e0f1039a"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "anicraft": {
+      "slug": "anicraft",
+      "repo": "storytold/anicraft",
+      "status": "verified",
+      "checkedAt": "2026-12-20T23:45:46.507Z",
+      "sourceUrls": {
+        "repository": "https://api.github.com/repos/storytold/anicraft",
+        "release": "https://api.github.com/repos/storytold/anicraft/releases/latest",
+        "languages": "https://api.github.com/repos/storytold/anicraft/languages",
+        "community": "https://api.github.com/repos/storytold/anicraft/community/profile"
+      },
+      "repository": {
+        "name": "anicraft",
+        "htmlUrl": "https://github.com/storytold/anicraft",
+        "homepage": null,
+        "description": "AniCraft: An open-source 2D animation editor written from scratch in pure Rust.",
+        "stars": 699,
+        "license": "Apache-2.0",
+        "language": "Rust",
+        "pushedAt": "2026-12-20T01:14:01Z",
+        "archived": false
+      },
+      "languages": {
+        "Rust": 12758159,
+        "JavaScript": 179565,
+        "Python": 152719,
+        "Shell": 111084,
+        "PowerShell": 87867,
+        "WGSL": 48506,
+        "CSS": 5223,
+        "HTML": 1527
+      },
+      "release": {
+        "tag": "v0.3.0",
+        "publishedAt": "2026-11-28T08:56:06Z",
+        "htmlUrl": "https://github.com/storytold/anicraft/releases/tag/v0.3.0",
+        "assets": [
+          {
+            "name": "anicraft-0.3.0-freebsd-aarch64.tar.gz",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-freebsd-aarch64.tar.gz",
+            "size": 38916002,
+            "digest": "sha256:55581d018f077b5d3ec4acb763ca83a78ca0974e3189c27182f7c3df242c769e"
+          },
+          {
+            "name": "anicraft-0.3.0-freebsd-x86_64.tar.gz",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-freebsd-x86_64.tar.gz",
+            "size": 40689636,
+            "digest": "sha256:56ea3362ab5dc7d9a4424e4a8245777e60dcbee6bf4a4f573c4ec974b1c29cb9"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.AppImage",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage",
+            "size": 31947272,
+            "digest": "sha256:d682ef5eb46651c2d9aa6c3416e4b6f78a23090d6732c5e26a1a1c38e6de46c3"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.AppImage.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.asc",
+            "size": 228,
+            "digest": "sha256:92d1c7c6dbb71ef0a2f5a2748b4cd50559a6ba3e3943d52df4d94fe5817c31bb"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.AppImage.zsync",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.zsync",
+            "size": 109445,
+            "digest": "sha256:e24df9cff5d78c92c871b4df994748150c23691c6a31cef9798599bcc44ce97e"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.AppImage.zsync.asc",
+            "size": 228,
+            "digest": "sha256:3796f8441aaf1ae31f4f11ccadba2ea4e35ad4718452c138c959e4c881378102"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.deb",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.deb",
+            "size": 35191256,
+            "digest": "sha256:13d621cac4cf37fcf96159d3f27f0e77314fba208e6e80c2ee398d0c9f53f842"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.deb.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.deb.asc",
+            "size": 228,
+            "digest": "sha256:3116dac9b4ffee288c4c7f7904f6c95967b573f23913a4fa58a8a773780b6093"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.flatpak",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.flatpak",
+            "size": 23157184,
+            "digest": "sha256:18bb4a515cf443d171a0df02578f71a152ecae744224b1971988ddea38d32c82"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.flatpak.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.flatpak.asc",
+            "size": 228,
+            "digest": "sha256:d82df572d5dee21163bd9c138fdf876a3d7a71b812a28cccf383e97ffc72af63"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.oci-manifest.json",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.oci-manifest.json",
+            "size": 493,
+            "digest": "sha256:dd6dd6ce6c11eed2710ebfd5a82c9373084f9a009df7211a48fcec0ea7d21e53"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.oci.sig",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.oci.sig",
+            "size": 384,
+            "digest": "sha256:03f176d6079cbb38291e1e0128feba2ecc6858b9f716ac6b64ccf4bd7d86d864"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.pkg.tar.zst",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.pkg.tar.zst",
+            "size": 23462828,
+            "digest": "sha256:9655cf8f619a6c6ff44b85266ef4e261450ffe149301717b82fc8364feb60bd2"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.pkg.tar.zst.sig",
+            "size": 119,
+            "digest": "sha256:8dcb0c8d1da73b2a3a2d8676c66b9e57694414e14169ad30459c61d90f8df643"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.rpm",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.rpm",
+            "size": 34818368,
+            "digest": "sha256:993f78727649769ff9570b18b467c46c64bcae92a4be404d01d15c7c1913c1de"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.rpm.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.rpm.asc",
+            "size": 228,
+            "digest": "sha256:80e2cdf334045b2ab56b00fa0690bab6e4a92c7a5caaca57a8f025fac9eb2bb1"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.tar.gz",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.tar.gz",
+            "size": 33669950,
+            "digest": "sha256:3244bd8b26ffd96602559524a9f3a068777a0f421ce870d5c57dd578a6d30e82"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-aarch64.tar.gz.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-aarch64.tar.gz.asc",
+            "size": 228,
+            "digest": "sha256:c153b71e47e34c0e14db8fdabaa0626ea37b37633f26f4da101176af17d06480"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.deb",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.deb",
+            "size": 35779236,
+            "digest": "sha256:043ba91f8498093994052220f0e1b572e87de134074408514d8f27c8300bc8f7"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.deb.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.deb.asc",
+            "size": 228,
+            "digest": "sha256:85318c21c1f0dd848c4c6f3f0389c455fd6d0069195bf450995ecbe74333d733"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.rpm",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.rpm",
+            "size": 35676045,
+            "digest": "sha256:b264694ecb601de92107b74f94ecdec8485a7d67b370e7accde8565a52c1ebea"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.rpm.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.rpm.asc",
+            "size": 228,
+            "digest": "sha256:5a363384f0a7d634f8584433b3d18995bdbb3cb06fe99a91e10442c4220ac05f"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.tar.gz",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.tar.gz",
+            "size": 35083956,
+            "digest": "sha256:bab07767901f7f01765783367ac57a74d064bbd27858fd9297f1a126710c6f3a"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-riscv64.tar.gz.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-riscv64.tar.gz.asc",
+            "size": 228,
+            "digest": "sha256:eff2771210ebfe486bd7261087ede3869bbc0bf258fa2ddb8ec8452773067497"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.AppImage",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.AppImage",
+            "size": 33978872,
+            "digest": "sha256:2f6ed01e0e4ffa17c5d771227836113e0323a806ee0a7d8be3530a000322c911"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.AppImage.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.AppImage.asc",
+            "size": 228,
+            "digest": "sha256:ab6f8ca5fd026fef6e917cfe96c709325ccee8f7ff0390904b52940200fcc382"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.AppImage.zsync",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.AppImage.zsync",
+            "size": 116387,
+            "digest": "sha256:96ba43cf9a0fb3d86dd15122e0d6b08ad6583161c16e4fbf35893974397f018d"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.AppImage.zsync.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.AppImage.zsync.asc",
+            "size": 228,
+            "digest": "sha256:7a88d8844d78060249dcb7afbdeb3c0c27b5204b34482eb998ea6b6f998d4d8a"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.deb",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.deb",
+            "size": 36592790,
+            "digest": "sha256:764c5950435a77f84322456edebbba76dd93e274bfce1e05e90a9ce247a28d08"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.deb.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.deb.asc",
+            "size": 228,
+            "digest": "sha256:4a021fa85f2ce2a4b9a28608e2dfc9baccaf22d0a52618bdf793edc989cca15c"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.flatpak",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.flatpak",
+            "size": 25843560,
+            "digest": "sha256:0666ac13a2f147163065abff2b73dcbc590b8b22d70152d72f7d83fd3d0060ba"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.flatpak.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.flatpak.asc",
+            "size": 228,
+            "digest": "sha256:b76b24193779a4f949c3cfbf817f80ef94bd0da6319c33f32b6f18a4fe554c16"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.oci-manifest.json",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.oci-manifest.json",
+            "size": 493,
+            "digest": "sha256:2e0fea53112271234c8cc7b40d19d63746b611e587bc0877463376df8d1e4958"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.oci.sig",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.oci.sig",
+            "size": 384,
+            "digest": "sha256:edb91d35a3a9ece4082a4d50de5955c85253fa50de86aee8ec753e84627e3ef2"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.pkg.tar.zst",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.pkg.tar.zst",
+            "size": 27033632,
+            "digest": "sha256:98dfe153c41ab69d6605722c19c2eca17e754480a74642e59dde816ff33b0c0d"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.pkg.tar.zst.sig",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.pkg.tar.zst.sig",
+            "size": 119,
+            "digest": "sha256:8e7975ab46f471d9ba8b2c75d258183e72fdd64f8220f044f09a3f4a2b534d9d"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.rpm",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.rpm",
+            "size": 36345513,
+            "digest": "sha256:39fe2631876baabf0ddf9bdbf659c734f2483d1ad445dd5ef1e3cebf6535dafd"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.rpm.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.rpm.asc",
+            "size": 228,
+            "digest": "sha256:8ec168ce181293736a53e38250da841c2b7329e97d5fb65ec434ee6935fbfb4b"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.tar.gz",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.tar.gz",
+            "size": 35773176,
+            "digest": "sha256:c83b78c1293bf37920aefe8bdca4443cf1d53fec450499872fc7fe5243eb114d"
+          },
+          {
+            "name": "anicraft-0.3.0-linux-x86_64.tar.gz.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.tar.gz.asc",
+            "size": 228,
+            "digest": "sha256:4473d2e0a101e05cac41e3eb64ec2cb3a620da7d8b3a43cfc88ec51b5e41d9e9"
+          },
+          {
+            "name": "anicraft-0.3.0-macos-universal.dmg",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-macos-universal.dmg",
+            "size": 68429994,
+            "digest": "sha256:4f49f9a2a19d7ef870c6d18f3043fee90801322207e199094deb91d74825824e"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-arm64-portable.zip",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64-portable.zip",
+            "size": 33644175,
+            "digest": "sha256:f9c511eea4843f8cf02f4d65b59181d5bb4df925477d75f94fb4b6409550ae1e"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-arm64-symbols.zip",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64-symbols.zip",
+            "size": 4729073,
+            "digest": "sha256:70e2f6ef5a5a5813ab8c1c2c52ac347608bbbf9137564d6652120118bd5f3538"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-arm64.msi",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-arm64.msi",
+            "size": 26714112,
+            "digest": "sha256:358f2dbaae34f4ef8abff5638eb426f91b4365ac07dae92f9b22aa0fea80c1d3"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-x64-portable.zip",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64-portable.zip",
+            "size": 35927992,
+            "digest": "sha256:0517bb09cd3ba8a053b7f8d44d3c34b5cda834f27501fcb8279b1ae2b6828514"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-x64-symbols.zip",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64-symbols.zip",
+            "size": 5017371,
+            "digest": "sha256:5a0f8539ef1675afc978fec28dc37fb0232b7b93c919eb28f153b11259b67433"
+          },
+          {
+            "name": "anicraft-0.3.0-windows-x64.msi",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-windows-x64.msi",
+            "size": 29470720,
+            "digest": "sha256:b5aeef74c989811159bef331faac80fb4508307c56b74a139573bb03b1e4cbcb"
+          },
+          {
+            "name": "anicraft-cli-0.3.0-macos-universal.zip",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-cli-0.3.0-macos-universal.zip",
+            "size": 24326370,
+            "digest": "sha256:98cad0029ea455448c737bcefa0abac257dd8728fb25147d349a2af52e688607"
+          },
+          {
+            "name": "release-signing-key.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/release-signing-key.asc",
+            "size": 803,
+            "digest": "sha256:8e6925a173d6a7134118da099948de4d9eeec7c1c0770998aec33c9d3f484740"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/SHA256SUMS.txt",
+            "size": 5105,
+            "digest": "sha256:a878cc7e039e5c23c185ab1321ea89eb05105fcf34015c21e79eed3a64563d5d"
+          },
+          {
+            "name": "SHA256SUMS.txt.asc",
+            "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/SHA256SUMS.txt.asc",
+            "size": 228,
+            "digest": "sha256:ec40abefcee22044755ef197f1dee0cc4a8623cdd06b6e5c4ab054599ab3c8e1"
+          }
+        ]
+      },
+      "funding": []
+    },
+    "anora": {
+      "slug": "anora",
+      "repo": "skidium/Anora",
+      "status": "stale",
+      "checkedAt": "2026-12-20T23:45:48.092Z",
+      "error": "GitHub rate limit reached"
+    }
+  }
+}

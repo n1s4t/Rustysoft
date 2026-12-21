@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="admin-token" content="TOKEN_VALUE"><title>RustySoft manager</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/studio.css"><script type="module" src="/admin.js"></script></head>
+<body><main class="wrap"><section class="page-intro"><h1>Add your next tool.</h1><p>Local catalog manager. Import facts from GitHub, review the listing, then build your site.</p></section>
+<form id="import" class="panel"><label for="url">GitHub repository URL</label><div class="hero-search"><div class="searchbox"><input id="url" name="url" type="url" placeholder="https://github.com/owner/project" required></div><button class="primary">Import</button></div></form>
+<p id="status" role="status" aria-live="polite"></p>
+<form id="editor" class="panel" hidden><h2>Review your listing</h2><p>Platform support is not inferred. Select only platforms confirmed by the publisher.</p>
+<div class="filter-row"><label>Name<input name="name" required maxlength="100"></label><label>Category<select name="category"><option>development</option><option>productivity</option><option>terminal</option><option>system</option><option>server</option><option>data</option><option>social</option><option>games</option></select></label></div>
+<p><label>Description<br><textarea name="description" rows="4" cols="35" maxlength="500" required></textarea></label></p>
+<fieldset><legend>Confirmed platforms (optional)</legend><label><input type="checkbox" name="platform" value="windows">Windows</label> <label><input type="checkbox" name="platform" value="macos">macOS</label> <label><input type="checkbox" name="platform" value="linux">Linux</label></fieldset>
+<p id="facts"></p><h3>Preview</h3><article class="panel"><h3 id="preview-name"></h3><p id="preview-description"></p></article>
+<p><button class="primary">Publish to local build</button></p><p>This updates the local site only. Upload the rebuilt dist contents to deploy.</p></form></main></body></html>

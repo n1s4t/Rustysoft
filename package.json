@@ -1,0 +1,22 @@
+{
+  "name": "rustysoft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "devDependencies": {
+    "playwright-core": "1.64.1"
+  },
+  "scripts": {
+    "admin": "node --env-file-if-exists=.env src/admin.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs",
+    "start:rust": "cargo run --manifest-path rust/Cargo.toml",
+    "start": "node src/serve.mjs",
+    "build": "node src/build.mjs",
+    "test": "node --test tests/catalog.test.mjs",
+    "test:browser": "node --test tests/browser.test.mjs",
+    "sync": "node --env-file-if-exists=.env src/sync.mjs",
+    "import:rustyard": "node scripts/import-rustyard.mjs",
+    "refresh:github": "node scripts/refresh-github.mjs"
+  }
+}

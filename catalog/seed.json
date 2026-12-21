@@ -1,0 +1,400 @@
+[
+  {
+    "slug": "ripgrep",
+    "name": "ripgrep",
+    "repo": "BurntSushi/ripgrep",
+    "category": "Search & files",
+    "description": "Recursively search project files for regular expressions with sensible ignore rules.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT OR Unlicense",
+    "tags": [
+      "regex",
+      "grep",
+      "search"
+    ],
+    "website": "https://github.com/BurntSushi/ripgrep",
+    "source": "https://github.com/BurntSushi/ripgrep",
+    "verifiedAt": "2026-12-18",
+    "version": "16.0.0",
+    "releaseUrl": "https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0",
+    "publishedAt": null,
+    "stars": 71088,
+    "updatedAt": "2026-11-24T14:57:01Z",
+    "githubLanguage": "Rust",
+    "mark": ">_",
+    "featured": true
+  },
+  {
+    "slug": "zoxide",
+    "name": "zoxide",
+    "repo": "ajeetdsouza/zoxide",
+    "category": "Shell tools",
+    "description": "Jump to frequently visited directories with a shell command that learns from your history.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT",
+    "tags": [
+      "navigation",
+      "cd",
+      "productivity"
+    ],
+    "website": "https://github.com/ajeetdsouza/zoxide",
+    "source": "https://github.com/ajeetdsouza/zoxide",
+    "verifiedAt": "2026-12-18",
+    "version": "v0.11.0",
+    "releaseUrl": "https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "z",
+    "featured": false
+  },
+  {
+    "slug": "fd",
+    "name": "fd",
+    "repo": "sharkdp/fd",
+    "category": "Search & files",
+    "description": "Find files and directories with a concise command and intuitive defaults.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "tags": [
+      "find",
+      "filesystem",
+      "search"
+    ],
+    "website": "https://github.com/sharkdp/fd",
+    "source": "https://github.com/sharkdp/fd",
+    "verifiedAt": "2026-12-18",
+    "version": "v10.5.2",
+    "releaseUrl": "https://github.com/sharkdp/fd/releases/tag/v10.5.2",
+    "publishedAt": null,
+    "stars": 45413,
+    "updatedAt": "2026-12-13T06:34:55Z",
+    "githubLanguage": "Rust",
+    "mark": "fd",
+    "featured": false
+  },
+  {
+    "slug": "bat",
+    "name": "bat",
+    "repo": "sharkdp/bat",
+    "category": "Search & files",
+    "description": "Read files in the terminal with syntax highlighting and Git integration.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "tags": [
+      "cat",
+      "syntax",
+      "filesystem"
+    ],
+    "website": "https://github.com/sharkdp/bat",
+    "source": "https://github.com/sharkdp/bat",
+    "verifiedAt": "2026-12-18",
+    "version": "v0.27.0",
+    "releaseUrl": "https://github.com/sharkdp/bat/releases/tag/v0.27.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "bat",
+    "featured": false
+  },
+  {
+    "slug": "helix",
+    "name": "Helix",
+    "repo": "helix-editor/helix",
+    "category": "Editors",
+    "description": "A modal editor with a selection-first workflow, Tree-sitter and language server support.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MPL-2.0",
+    "tags": [
+      "modal",
+      "editor",
+      "code"
+    ],
+    "website": "https://helix-editor.com",
+    "source": "https://github.com/helix-editor/helix",
+    "verifiedAt": "2026-12-18",
+    "version": "25.07.1",
+    "releaseUrl": "https://github.com/helix-editor/helix/releases/tag/25.07.1",
+    "publishedAt": null,
+    "stars": 47305,
+    "updatedAt": "2026-11-30T06:30:31Z",
+    "githubLanguage": "Rust",
+    "mark": "H",
+    "featured": true
+  },
+  {
+    "slug": "zed",
+    "name": "Zed",
+    "repo": "zed-industries/zed",
+    "category": "Editors",
+    "description": "A fast code editor with real-time collaboration and a responsive editing experience.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": null,
+    "tags": [
+      "editor",
+      "collaboration",
+      "code"
+    ],
+    "website": "https://zed.dev",
+    "source": "https://github.com/zed-industries/zed",
+    "verifiedAt": "2026-12-18",
+    "version": "v1.33.0",
+    "releaseUrl": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+    "publishedAt": null,
+    "stars": 97159,
+    "updatedAt": "2026-12-18T09:26:55Z",
+    "githubLanguage": "Rust",
+    "mark": "Z",
+    "featured": true
+  },
+  {
+    "slug": "starship",
+    "name": "Starship",
+    "repo": "starship/starship",
+    "category": "Shell tools",
+    "description": "Customize your shell prompt with concise context about your project and environment.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "ISC",
+    "tags": [
+      "prompt",
+      "shell",
+      "terminal"
+    ],
+    "website": "https://starship.rs",
+    "source": "https://github.com/starship/starship",
+    "verifiedAt": "2026-12-18",
+    "version": "v1.28.0",
+    "releaseUrl": "https://github.com/starship/starship/releases/tag/v1.28.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "✦",
+    "featured": true
+  },
+  {
+    "slug": "atuin",
+    "name": "Atuin",
+    "repo": "atuinsh/atuin",
+    "category": "Shell tools",
+    "description": "Search and organize your shell history with optional synchronization across machines.",
+    "platforms": [],
+    "license": "MIT",
+    "tags": [
+      "history",
+      "shell",
+      "search"
+    ],
+    "website": "https://atuin.sh",
+    "source": "https://github.com/atuinsh/atuin",
+    "verifiedAt": "2026-12-18",
+    "version": "18.29.0",
+    "releaseUrl": "https://github.com/atuinsh/atuin/releases/tag/18.29.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "A",
+    "featured": false
+  },
+  {
+    "slug": "uv",
+    "name": "uv",
+    "repo": "astral-sh/uv",
+    "category": "Developer tools",
+    "description": "Manage Python dependencies, virtual environments and projects with one fast tool.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "tags": [
+      "python",
+      "packages",
+      "dependencies"
+    ],
+    "website": "https://docs.astral.sh/uv/",
+    "source": "https://github.com/astral-sh/uv",
+    "verifiedAt": "2026-12-18",
+    "version": "0.14.0",
+    "releaseUrl": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "uv",
+    "featured": true
+  },
+  {
+    "slug": "alacritty",
+    "name": "Alacritty",
+    "repo": "alacritty/alacritty",
+    "category": "Terminals",
+    "description": "A cross-platform OpenGL terminal emulator with a focused feature set.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT OR Apache-2.0",
+    "tags": [
+      "gpu",
+      "terminal",
+      "emulator"
+    ],
+    "website": "https://alacritty.org",
+    "source": "https://github.com/alacritty/alacritty",
+    "verifiedAt": "2026-12-18",
+    "version": "v0.17.0",
+    "releaseUrl": "https://github.com/alacritty/alacritty/releases/tag/v0.17.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "▲",
+    "featured": true
+  },
+  {
+    "slug": "zellij",
+    "name": "Zellij",
+    "repo": "zellij-org/zellij",
+    "category": "Terminals",
+    "description": "Organize terminal work in tabs and panes with configurable layouts.",
+    "platforms": [],
+    "license": "MIT",
+    "tags": [
+      "workspace",
+      "multiplexer",
+      "terminal"
+    ],
+    "website": "https://zellij.dev",
+    "source": "https://github.com/zellij-org/zellij",
+    "verifiedAt": "2026-12-18",
+    "version": "v0.46.1",
+    "releaseUrl": "https://github.com/zellij-org/zellij/releases/tag/v0.46.1",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "▦",
+    "featured": false
+  },
+  {
+    "slug": "wezterm",
+    "name": "WezTerm",
+    "repo": "wezterm/wezterm",
+    "category": "Terminals",
+    "description": "A GPU-accelerated terminal emulator and multiplexer with Lua configuration.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT",
+    "tags": [
+      "gpu",
+      "multiplexer",
+      "terminal"
+    ],
+    "website": "https://wezterm.org",
+    "source": "https://github.com/wezterm/wezterm",
+    "verifiedAt": "2026-12-18",
+    "version": "20240203-110809-5046fc22",
+    "releaseUrl": "https://github.com/wezterm/wezterm/releases/tag/20240203-110809-5046fc22",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "W",
+    "featured": false
+  },
+  {
+    "slug": "rustdesk",
+    "name": "RustDesk",
+    "repo": "rustdesk/rustdesk",
+    "category": "Remote access",
+    "description": "Control a remote desktop using an open-source application with a self-hosting option.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "AGPL-3.0",
+    "tags": [
+      "remote",
+      "desktop",
+      "self-hosting"
+    ],
+    "website": "https://rustdesk.com",
+    "source": "https://github.com/rustdesk/rustdesk",
+    "verifiedAt": "2026-12-18",
+    "version": "1.5.5",
+    "releaseUrl": "https://github.com/rustdesk/rustdesk/releases/tag/1.5.5",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "R",
+    "featured": false
+  },
+  {
+    "slug": "nushell",
+    "name": "Nushell",
+    "repo": "nushell/nushell",
+    "category": "Shell tools",
+    "description": "Work with structured data pipelines and tables directly from the shell.",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "license": "MIT",
+    "tags": [
+      "pipeline",
+      "shell",
+      "structured data"
+    ],
+    "website": "https://www.nushell.sh",
+    "source": "https://github.com/nushell/nushell",
+    "verifiedAt": "2026-12-18",
+    "version": "0.117.0",
+    "releaseUrl": "https://github.com/nushell/nushell/releases/tag/0.117.0",
+    "publishedAt": null,
+    "stars": null,
+    "updatedAt": null,
+    "githubLanguage": null,
+    "mark": "Nu",
+    "featured": false
+  }
+]
