@@ -1,4 +1,6 @@
-﻿# RustySoft
+![RustySoft — find your next Rust alternative](docs/rustysoft-banner.png)
+
+# RustySoft
 
 RustySoft helps you discover Rust-powered software, compare alternatives, and find official downloads.
 
