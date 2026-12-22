@@ -371,16 +371,17 @@ button, a, select { touch-action: manipulation; }
 .catalog-toolbar .searchbox input:focus-visible { outline: none; }
 .home-search-form input { flex: 1; min-width: 0; padding: 8px 0; border: 0; background: transparent; color: var(--text); font: inherit; }
 .home-search-form .key { width: 28px; height: 28px; border-radius: 6px; background: var(--bg); }
-.home-search-submit { width: 36px; height: 40px; border: 0; background: transparent; color: var(--muted); }
+.home-search-submit { width: 36px; height: 40px; border: 0; border-radius: 9px; background: transparent; color: var(--muted); }
+.home-search-submit:is(:hover, :focus-visible) { background-color: var(--bg); color: var(--accent); }
 .home-search-links { display: flex; flex-wrap: wrap; gap: 10px 20px; font-size: 14px; }
 .home-search-links a:first-child { color: var(--accent); font-weight: 650; }
 .home-picks {
   overflow: hidden;
   border: 1px solid var(--line);
-  border-top: 5px solid var(--accent);
-  border-radius: 16px;
+  border-top: 3px solid var(--accent);
+  border-radius: 20px;
   background: var(--surface);
-  box-shadow: 0 18px 36px #3024131c;
+  box-shadow: 0 3px 8px #30241309, 0 16px 32px #30241314;
 }
 .home-picks-head, .home-picks-foot { padding: 15px 18px; font-size: 14px; }
 .home-picks-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
@@ -388,9 +389,17 @@ button, a, select { touch-action: manipulation; }
 .home-picks-head a, .home-picks-foot a { color: var(--accent); font-weight: 650; }
 .home-picks ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; padding: 0 10px 10px; margin: 0; list-style: none; }
 .home-picks li a { display: grid; justify-items: center; gap: 4px; height: 100%; padding: 9px 3px; border-radius: 8px; text-align: center; font-size: 13px; overflow-wrap: anywhere; }
-.home-picks li a:hover { background: var(--bg); }
+.home-picks li a:is(:hover, :focus-visible) { background-color: var(--bg); }
+.home-picks :is(.home-picks-head, .home-picks-foot) a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .home-picks small { color: var(--muted); }
 .home-picks-foot { border-top: 1px solid var(--line); background: var(--bg); }
+@media (prefers-reduced-motion: no-preference) {
+  :is(.primary, .secondary, .home-search-submit, .home-picks li a) {
+    transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 160ms ease-out;
+  }
+  :is(.primary, .secondary, .home-search-submit):not(:disabled):active,
+  .home-picks li a:active { transform: scale(.985); }
+}
 .home-rankings {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
