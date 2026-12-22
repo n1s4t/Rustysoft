@@ -7,9 +7,10 @@ const wordmark = brandMark + '<span>Rusty<span class="brand-soft">Soft</span></s
 
 export function layout(title, active, content, route = active || '/') {
   const link = (url, label) => `<a href="${url}" ${active === url ? 'aria-current="page"' : ''}>${label}</a>`;
-  const siteUrl = process.env.SITE_URL?.replace(/\/$/, '');
+  const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');
   const canonical = siteUrl ? `${siteUrl}${route === '/' ? '/' : route}` : '';
-  const description = `Discover ${title} on RustySoft, an independent directory for modern software.`;
+  const description = route === '/' ? 'Discover Rust-powered apps and alternatives to everyday software. Compare features, explore supported platforms, and find official downloads on RustySoft.' : `Explore ${title} on RustySoft. Discover Rust-powered software, compare alternatives, and find official project links and downloads.`;
+  const seoTitle = route === '/' ? 'RustySoft: Discover Rust Apps & Software Alternatives' : `${title} ? RustySoft`;
   return `<!doctype html>
 <html lang="en" data-theme="light">
 <head>
@@ -17,11 +18,23 @@ export function layout(title, active, content, route = active || '/') {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f6ef">
   <meta name="description" content="${escape(description)}">
-  <meta property="og:title" content="${escape(title)} · RustySoft">
+  <meta property="og:title" content="${escape(seoTitle)}">
   <meta property="og:description" content="${escape(description)}">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RustySoft">
+  <meta property="og:url" content="${escape(canonical)}">
+  <meta property="og:image" content="${escape(siteUrl)}/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="RustySoft ? Discover your next Rust-powered app. Explore apps, compare alternatives, find official downloads.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${escape(seoTitle)}">
+  <meta name="twitter:description" content="${escape(description)}">
+  <meta name="twitter:image" content="${escape(siteUrl)}/social-preview.png">
+  <meta name="twitter:image:alt" content="RustySoft ? Discover your next Rust-powered app.">
   ${canonical ? `<link rel="canonical" href="${escape(canonical)}">` : ''}
-  <title>${escape(title)} · RustySoft</title>
+  <title>${escape(seoTitle)}</title>
   <link rel="icon" type="image/svg+xml" href="/brand.svg">
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/studio.css">

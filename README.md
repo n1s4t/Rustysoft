@@ -4,6 +4,8 @@
 
 RustySoft helps you discover Rust-powered software, compare alternatives, and find official downloads.
 
+**Live website:** [rustysoft.vercel.app](https://rustysoft.vercel.app)
+
 ## What you can do
 
 - Browse software by category or search by name, description, and keywords.
@@ -15,7 +17,7 @@ RustySoft helps you discover Rust-powered software, compare alternatives, and fi
 
 ## Current status
 
-The catalog and browsing features are implemented. The latest local audit covered 569 applications across 14 categories. A public production deployment has not yet been confirmed.
+The catalog and browsing features are live at [rustysoft.vercel.app](https://rustysoft.vercel.app). The latest local audit covered 569 applications across 14 categories.
 
 Catalog information is still being reviewed. Some apps have incomplete platform, license, installer, or release details, and upstream information can change.
 

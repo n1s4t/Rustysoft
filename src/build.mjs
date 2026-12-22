@@ -100,7 +100,7 @@ const searchRows = apps.map(({ slug, repo, name, description, category, category
   ({ slug, repo, name, description, category, categoryName, mark, tags, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
 write('api/search.json', JSON.stringify(searchRows));
 write('api/health.json', JSON.stringify({ status: 'ok', applications: apps.length }));
-const siteUrl = process.env.SITE_URL?.replace(/\/$/, '');
+const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');
 write('robots.txt', `User-agent: *\nAllow: /\n${siteUrl ? `Sitemap: ${siteUrl}/sitemap.xml\n` : ''}`);
 if (siteUrl) {
   const urls = ['/', '/explore', '/categories', '/alternatives', '/agents', ...categories.map(category => `/categories/${category.slug}`), ...apps.map(app => `/software/${app.slug}`)];
