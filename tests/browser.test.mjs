@@ -50,6 +50,11 @@ test('sticky navigation, GitHub count, picker, suggestions and app metadata', as
       route.fulfill({ json: { stargazers_count: 123 } }));
     await page.goto(base);
     await page.locator('#repo-stars').getByText('123').waitFor();
+    assert.equal(await page.locator('#support-count').innerText(), '★ 123');
+    assert.ok(await page.locator('#catalog + #community').isVisible());
+    assert.ok(await page.locator('#community .star-chart svg').isVisible());
+    assert.ok(await page.locator('#community').evaluate(element =>
+      element.getBoundingClientRect().bottom <= document.querySelector('footer').getBoundingClientRect().top));
     assert.equal(await page.locator('#play-demo').innerText(), 'Play');
     await page.getByRole('button', { name: 'TeamViewer' }).click();
     assert.equal(await page.locator('.match:visible strong').innerText(), 'RustDesk');

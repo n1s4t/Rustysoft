@@ -11,7 +11,7 @@ const glass = '<span aria-hidden="true" class="glass"></span>';
 const brandMark = '<span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>';
 const wordmark = brandMark + '<span>Rusty<span class="brand-soft">Soft</span></span>';
 
-export function layout(title, active, content, route = active || '/', app) {
+export function layout(title, active, content, route = active || '/', app, history) {
   const link = (url, label) => `<a href="${url}" ${active === url ? 'aria-current="page"' : ''}>${label}</a>`;
   const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');
   const canonical = siteUrl ? `${siteUrl}${route === '/' ? '/' : route}` : '';
@@ -61,7 +61,7 @@ export function layout(title, active, content, route = active || '/', app) {
     <nav aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
     <div class="header-actions">
       <a href="/explore#catalog-search" class="nav-search" aria-label="Search software">${glass}<span>Search</span></a>
-      <a class="repo" href="https://github.com/n1s4t/Rustysoft" target="_blank" rel="noopener noreferrer" aria-label="RustySoft on GitHub (opens a new tab)">${icon(faGithub)}<span>GitHub</span><b aria-hidden="true">★</b><strong id="repo-stars"></strong></a>
+      <a class="repo" href="https://github.com/n1s4t/Rustysoft" target="_blank" rel="noopener noreferrer" aria-label="RustySoft on GitHub (opens a new tab)">${icon(faGithub)}<span>GitHub</span><b aria-hidden="true">★</b><strong id="repo-stars">${history?.total ?? ''}</strong></a>
       <button class="theme" type="button" aria-label="Switch to light theme">&#x263C;</button></div>
   </div></header>
   <main id="main" class="wrap"><div id="save-error" role="alert"></div>${content}</main>
@@ -72,7 +72,7 @@ export function layout(title, active, content, route = active || '/', app) {
         <div class="station-info">
           <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
           <p>Discover Rust apps for Windows, macOS and Linux.</p>
-          <a class="station-repo" href="https://github.com/n1s4t/Rustysoft">${icon(faGithub)} RustySoft on GitHub <span id="footer-stars"></span></a>
+          <a class="station-repo" href="https://github.com/n1s4t/Rustysoft">${icon(faGithub)} RustySoft on GitHub <span id="footer-stars">${history ? '★ ' + history.total : ''}</span></a>
         </div>
         <nav aria-label="Browse software">
           <strong>Discover</strong>
@@ -127,7 +127,37 @@ function homeRanking(title, entries, description, sort) {
   </section>`;
 }
 
-export function home(apps, categories) {
+function starChart(history) {
+  if (!history) return '<p>Star history will appear after the first GitHub update.</p>';
+  const start = Date.parse(history.created);
+  const end = Math.max(start, Date.parse(new Date().toISOString().slice(0, 10)));
+  const dayCount = (end - start) / 86400000 + 1;
+  const date = time => new Date(time).toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric', timeZone:'UTC' });
+  let count = 0, path = 'M8 100';
+  const points = Object.entries(history.days).sort(([a], [b]) => a.localeCompare(b)).map(([day, value]) => {
+    count += value;
+    const x = 8 + Math.round(484 * ((Date.parse(day) - start) / 86400000 + 0.5) / dayCount);
+    const y = 100 - Math.round(84 * count / Math.max(history.total, 1));
+    path += `H${x}V${y}`;
+    return `<circle cx="${x}" cy="${y}" r="4"><title>${date(day)} · ${count}</title></circle>`;
+  });
+  path += 'H492';
+  return `<div class="star-heading"><h3>Star history</h3><strong>★ ${history.total.toLocaleString('en-US')}</strong></div>
+    <svg viewBox="0 0 500 110" role="img" aria-label="${history.total} current GitHub stars since ${date(start)}">
+      <defs>
+        <linearGradient id="sunset-fill" x2="0" y2="1"><stop stop-color="#ffc082" stop-opacity=".44"/><stop offset="1" stop-color="#ffc082" stop-opacity=".02"/></linearGradient>
+        <pattern id="plot-grid" width="22" height="21" patternUnits="userSpaceOnUse" x="8" y="16"><path d="M22 0H0V21" fill="none" stroke="#a6d8c9" opacity=".26"/></pattern>
+      </defs>
+      <rect x="8" y="8" width="484" height="93" fill="url(#plot-grid)"/>
+      <path fill="url(#sunset-fill)" d="${path}V101H8Z"/>
+      <path d="${path}" stroke="#ffb879" stroke-width="3" fill="none" stroke-linejoin="round"/>
+      <g fill="#ffda99" stroke="#173b3c" stroke-width="1.5">${points.join('')}</g>
+    </svg>
+    <div class="star-dates"><time>${date(start)}</time><time>${date(end)}</time></div>
+    <small>${history.total === 1 ? 'First star on ' + date(Date.parse(Object.keys(history.days)[0])) : 'Current stars by date added'} · Updated daily</small>`;
+}
+
+export function home(apps, categories, history) {
   const picks = ['zed', 'rustdesk', 'typst', 'uv', 'tauri', 'ruff']
     .map(slug => apps.find(app => app.slug === slug)).filter(Boolean);
   const mostStarred = apps.filter(app => app.stars != null).sort((a, b) => b.stars - a.stars);
@@ -170,7 +200,16 @@ export function home(apps, categories) {
     ${homeRanking('Most starred tools', mostStarred, app => app.categoryName, 'stars')}
     ${homeRanking('New releases', newest, app => `${app.stable} · ${dateFormat.format(new Date(app.releaseDate))}`, 'releases')}
   </div>
-  <section id="catalog">${catalogPage(apps, categories, false, true)}</section>`;
+  <section id="catalog">${catalogPage(apps, categories, false, true)}</section>
+  <section id="community" aria-labelledby="community-title">
+    <div class="support-copy">
+      <h2 id="community-title">Help others find RustySoft.</h2>
+      <p>Found a useful tool? Give RustySoft a star or suggest an app for the catalog.</p>
+      <a class="support-star" href="https://github.com/n1s4t/Rustysoft">${icon(faGithub)} Star on GitHub <span id="support-count">${history ? '★ ' + history.total : ''}</span></a>
+      <div class="support-links"><a href="https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml">Suggest an app ↗</a><a href="/api/catalog.json">Catalog API</a><a href="/llms.txt">AI guide</a></div>
+    </div>
+    <div class="star-chart">${starChart(history)}</div>
+  </section>`;
 }
 
 export function agentsPage(apps) {

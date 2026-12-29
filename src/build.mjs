@@ -94,13 +94,15 @@ function write(path, body) {
 
 function page(path, title, active, content, app) {
   const route = '/' + path.replace(/\.html$/, '').replace(/index$/, '');
-  write(path, layout(title, active, content, route || '/', app));
+  write(path, layout(title, active, content, route || '/', app, history));
 }
 
 cpSync(new URL('public/', root), output, { recursive: true });
 write('valley.svg', landscape());
 cpSync(new URL('../node_modules/@vercel/analytics/dist/index.mjs', import.meta.url), new URL('vercel-analytics.js', output));
-page('index.html', 'Discover Better Software', '/', home(apps, categories));
+const historyFile = new URL('catalog/star-history.json', root);
+const history = existsSync(historyFile) ? JSON.parse(readFileSync(historyFile, 'utf8')) : null;
+page('index.html', 'Discover Better Software', '/', home(apps, categories, history));
 page('explore.html', 'Explore', '/explore', explore(apps, categories));
 page('saved.html', 'Saved apps', '/saved', explore(apps, categories, true));
 page('categories.html', 'Categories', '/categories', simplePage('Categories', '<p>Browse applications by purpose.</p>') + categoryTiles(categories));

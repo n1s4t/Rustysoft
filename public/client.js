@@ -150,6 +150,8 @@ async function showStars() {
     const label = document.querySelector('#repo-stars');
     label.textContent = new Intl.NumberFormat('en', { notation: 'compact' }).format(count);
     document.querySelector('#footer-stars').textContent = '★ ' + label.textContent;
+    const supportCount = document.querySelector('#support-count');
+    if (supportCount) supportCount.textContent = '★ ' + label.textContent;
     label.parentElement.setAttribute('aria-label', 'RustySoft on GitHub, ' + count + ' stars (opens a new tab)');
   } catch { /* The repository link remains usable offline. */ }
 }

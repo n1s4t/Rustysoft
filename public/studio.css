@@ -274,6 +274,30 @@ button, a, select { touch-action: manipulation; }
 @media (max-width: 680px) {
   .category-card { padding: 10px; }
 }
+#community {
+  margin-top:64px; display:grid; grid-template-columns: .9fr 1.1fr; align-items:stretch;
+  border:1px solid var(--line); border-radius:24px; background:var(--surface); padding:10px;
+}
+.support-copy { padding:clamp(18px,2.5vw,38px); align-self:center; }
+.support-copy h2 { margin:0; font-size:clamp(28px,2.7vw,40px); line-height:1.07; letter-spacing:-.05em; }
+.support-copy p { color:var(--muted); margin:14px 0 20px; line-height:1.55; max-width:41ch; }
+.support-star { display:inline-flex; align-items:center; gap:10px; background:var(--button); color:white; padding:12px 17px; border-radius:12px; font-weight:700; }
+#support-count { color:#ffd298; border-left:1px solid #ffffff4d; padding-left:12px; }
+.support-star:hover { box-shadow:0 3px 0 var(--accent); }
+.support-links { display:flex; gap:12px 18px; flex-wrap:wrap; margin-top:20px; font-size:14px; font-weight:600; color:var(--accent); }
+.support-links a:hover { text-decoration:underline; }
+.star-chart { background:linear-gradient(135deg,#153d40,#0d252e); padding:clamp(16px,2.4vw,36px); border-radius:17px; color:#fff4d7; display:flex; flex-direction:column; justify-content:center; min-width:0; }
+.star-heading, .star-dates { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.star-heading h3 { font-size:20px; margin:0; letter-spacing:-.03em; }
+.star-heading strong { color:#ffc184; font-size:26px; font-variant-numeric:tabular-nums; }
+.star-chart svg { display:block; width:100%; margin:18px 0 6px; }
+.star-dates, .star-chart small { font-size:13px; color:#c5ded9; }
+.star-chart small { display:block; margin-top:18px; }
+@media(max-width:760px) {
+  #community { grid-template-columns:minmax(0,1fr); margin-top:34px; }
+  .support-copy { padding:14px 10px 24px; }
+  .star-dates, .star-chart small { font-size:12px; }
+}
 .footer {
   margin-top:64px; border:0; background:#0d252e; color:#fff4d7;
   --text:#fff4d7; --muted:#c2d4d4; --accent:#ffae77;
