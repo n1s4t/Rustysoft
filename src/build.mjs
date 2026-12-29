@@ -17,6 +17,8 @@ const apps = readCatalog(db);
 const githubRefreshURL = new URL('catalog/github-refresh.json', root);
 const githubRefresh = existsSync(githubRefreshURL) ? JSON.parse(readFileSync(githubRefreshURL, 'utf8')) : { entries: {} };
 const refreshedBySlug = githubRefresh.entries || {};
+const statsFile = new URL('catalog/stats.json', root);
+const stats = existsSync(statsFile) ? JSON.parse(readFileSync(statsFile, 'utf8')) : {};
 for (const app of apps) {
   const id = app.slug;
   const refreshed = refreshedBySlug[id];
@@ -58,6 +60,19 @@ for (const app of apps) {
   app.commands = details.commands[id] ?? {};
   app.guide = details.guides[id] ?? app.source + '#readme';
   if (new URL(app.guide).protocol !== 'https:') throw new Error('Invalid guide URL');
+  const latest = stats[app.repo];
+  if (latest) {
+    app.stars = latest.stars;
+    app.approximate = false;
+    app.updatedAt = latest.pushedAt || app.updatedAt;
+    const release = latest.release;
+    if (release && Date.parse(release.date) > Date.parse(app.publishedAt || app.registryDate || app.catalogReleaseDate || '1970-01-01')) {
+      if (app.version !== release.tag) app.releaseAssets = undefined;
+      app.version = release.tag;
+      app.releaseUrl = release.url;
+      app.publishedAt = release.date;
+    }
+  }
   enrich(app);
 }
 const categories = db.prepare(`SELECT c.*, count(a.slug) AS count FROM categories c

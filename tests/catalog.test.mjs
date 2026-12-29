@@ -6,6 +6,21 @@ import { searchCatalog } from '../public/search.js';
 import { card } from '../src/views.mjs';
 import registry from '../catalog/registry.json' with { type: 'json' };
 import custom from '../catalog/custom.json' with { type: 'json' };
+import { statsFor } from '../scripts/catalog-stats.mjs';
+
+test('GitHub snapshots accept zero stars and only matching stable releases', () => {
+  const latestRelease = { tagName: 'v2', publishedAt: '2026-02-15T10:00:00Z', url: 'https://github.com/example/app/releases/tag/v2' };
+  const row = { nameWithOwner: 'example/app', stargazerCount: 0, latestRelease };
+  const stats = statsFor('example/app', row);
+  assert.equal(stats.stars, 0);
+  assert.equal(stats.release.tag, 'v2');
+  assert.equal(statsFor('other/app', row), null);
+  assert.equal(statsFor('example/app', null), null);
+  assert.equal(statsFor('example/app', { ...row, isPrivate: true }), null);
+  latestRelease.isPrerelease = true;
+  assert.equal(statsFor('example/app', row).release, undefined);
+  assert.deepEqual(statsFor('example/app', row, stats), stats);
+});
 
 test('all public registry and manifest records resolve to unique local pages', () => {
   const db = openCatalog();

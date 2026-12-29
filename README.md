@@ -30,7 +30,7 @@ Select a familiar program to see matching alternatives, or open a Rust app to ch
 
 ## How current are GitHub stars?
 
-The header checks the RustySoft repository on page load and caches a successful count for 15 minutes in the current tab. Individual app counts and the star ranking use saved catalog data. They can lag behind GitHub. Open the linked repository for its current count.
+The header checks the RustySoft repository on page load and caches a successful count for 15 minutes in the current tab. [Refresh catalog stats](https://github.com/n1s4t/Rustysoft/actions/workflows/catalog-stats.yml) is scheduled daily at 04:17 UTC. It checks public repository stars, push dates, and stable releases in batches. Unavailable repositories keep their last known data. Changes go through a build and tests before publication. Open the upstream repository for live counts.
 
 ## Before you install
 
