@@ -212,9 +212,9 @@ if (filters) {
   const more = document.querySelector('#more-results');
   const cards = new Map([...grid.children].map(card => [card.querySelector('a').pathname.split('/').pop(), card]));
   const fields = new FormData(filters);
-  let visible = 24;
-  let timer;
   const pageSize = 24;
+  let visible = pageSize;
+  let timer;
   function syncControlsFromURL() {
     for (const [key, fallback] of fields) {
       const field = filters.elements.namedItem(key);
@@ -300,6 +300,7 @@ if (filters) {
       updateBookmarks();
       status.textContent = matched.length ? `Showing ${Math.min(visible, matched.length)} of ${matched.length} ${matched.length === 1 ? 'application' : 'applications'}` : 'No applications match. Try another search or clear your filters.';
       more.hidden = matched.length <= visible;
+      if (!more.hidden) more.textContent = `Load more ↓ · ${visible} of ${matched.length} shown`;
       if (findApps) {
         findApps.hidden = pool.length > 0;
         if (!pool.length) status.textContent = 'No saved apps yet. Use the bookmark button on any app to add it here.';
@@ -342,14 +343,6 @@ if (filters) {
     refreshList = render;
     render();
     window.addEventListener('popstate', () => { syncControlsFromURL(); resetPage(); });
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(entries => {
-        if (!entries.some(entry => entry.isIntersecting) || more.hidden) return;
-        visible += pageSize;
-        render();
-      }, { rootMargin: '0px 0px 250px 0px' });
-      observer.observe(more);
-    }
     document.querySelector("#fallback").hidden = true;
   } catch {
     status.textContent = 'Interactive filters are temporarily unavailable. Browse by category to see all applications.';

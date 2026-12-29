@@ -104,10 +104,16 @@ test('live filters, sorting, query initialization, pagination and API fallback',
     const rows = await (await page.request.get(base + '/api/search.json')).json();
     const popular = rows.sort((a,b) => b.stars - a.stars)[0];
     assert.equal(await page.locator('.card h3').first().innerText(), popular.name);
-    await page.getByRole('button', { name: 'Load more' }).click();
-    assert.ok(await page.locator('.card').count() >= 48);
+    const more = page.getByRole('button', { name: /Load more/ });
+    for (const count of [24, 48]) {
+      await page.locator('footer').scrollIntoViewIfNeeded();
+      await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
+      assert.equal(await page.locator('.card').count(), count);
+      if (count === 24) await more.click();
+    }
     await page.getByRole('searchbox').fill('meetily');
     await page.getByText('Showing 1 of 1 application', { exact: true }).waitFor();
+    assert.ok(await page.locator('#more-results').isHidden());
     await page.locator('.card-link[href="/software/meetily"]').click();
     assert.equal(await page.locator('h1').innerText(), 'Meetily');
     await page.route('**/api/search.json', route => route.fulfill({ status: 503 }));
