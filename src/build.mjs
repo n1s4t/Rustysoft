@@ -62,6 +62,12 @@ for (const app of apps) {
   app.guide = details.guides[id] ?? app.source + '#readme';
   if (new URL(app.guide).protocol !== 'https:') throw new Error('Invalid guide URL');
   const latest = stats[app.repo];
+  if (app.repositoryUnavailable && latest) app.repositoryUnavailable = false;
+  if (app.repositoryUnavailable) {
+    app.stars = null;
+    app.status = 'stale';
+    app.logo = null;
+  }
   if (latest) {
     app.stars = latest.stars;
     app.approximate = false;
@@ -113,8 +119,8 @@ page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft 
 page('terms.html', 'Terms', '/terms', simplePage('Terms', '<p>RustySoft provides software discovery information and links to upstream projects. Software is distributed by its respective publishers and each publisher sets its own license terms.</p><p>Review the upstream documentation for current compatibility, licensing, and download instructions.</p>'));
 page('404.html', 'Page missing', '', simplePage('Page not found', '<p>This address has no matching page.</p><a class="primary" href="/explore">Explore software â†’</a>'));
 write('api/catalog.json', JSON.stringify({ apps, categories }));
-const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
-  ({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
+const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, repositoryUnavailable, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
+  ({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, repositoryUnavailable, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
 write('api/search.json', JSON.stringify(searchRows));
 write('api/health.json', JSON.stringify({ status: 'ok', applications: apps.length }));
 const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');

@@ -14334,7 +14334,7 @@
   {
     "id": "monthly-close-control-plane",
     "name": "monthly-close-control-plane",
-    "repo": "ryanduguid/accounting-review-pipeline",
+    "repo": "ryanduguid/MonthEndgame",
     "description": "Deterministic month-end close checks on Xero trial-balance exports, exception packs for human sign-off, MCP server and verified installers.",
     "category": "productivity",
     "platforms": [
@@ -14872,6 +14872,7 @@
     "id": "opennow",
     "name": "OpenNOW",
     "repo": "OpenCloudGaming/OpenNOW",
+    "repositoryUnavailable": true,
     "description": "An open-source desktop client for streaming games through GeForce NOW.",
     "category": "games",
     "platforms": [
@@ -15183,7 +15184,7 @@
   {
     "id": "proto",
     "name": "proto",
-    "repo": "moonrepo/proto",
+    "repo": "titon/proto",
     "description": "A pluggable multi-language version manager.",
     "category": "development",
     "platforms": [

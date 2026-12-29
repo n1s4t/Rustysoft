@@ -44,7 +44,7 @@ export function layout(title, active, content, route = active || '/', app) {
     '@context': 'https://schema.org', url: canonical,
     ...(app ? { '@type': 'SoftwareApplication', name: app.name, description: app.description,
       operatingSystem: app.platforms, applicationCategory: app.categoryName,
-      sameAs: app.repo ? 'https://github.com/' + app.repo : undefined }
+      sameAs: app.repo && !app.repositoryUnavailable ? 'https://github.com/' + app.repo : undefined }
       : { '@type': 'WebSite', name: 'RustySoft', description })
   }).replaceAll('<', '\\u003c')}</script>` : ''}
   <title>${escape(seoTitle)}</title>
@@ -316,6 +316,15 @@ function comparison(app, [original,,use,notes]) {
 }
 
 export function detail(app, related, replacements) {
+  if (app.repositoryUnavailable) {
+    return `<section class="page-intro"><a href="/explore">← Explore apps</a>
+      <h1>${escape(app.name)}</h1><p>${escape(app.description)}</p>
+      <h2>Repository unavailable</h2>
+      <p>The listed repository at ${escape(app.source)} is no longer publicly accessible. We can’t confirm an official download.</p>
+      <a class="text-link" href="${escape(app.registrySource)}">Catalog source ↗</a>
+      <a class="text-link" href="https://github.com/n1s4t/Rustysoft/issues/new">Report an updated link ↗</a>
+    </section>`;
+  }
   const systems = app.platforms.join(', ');
   const terminal = app.kind === 'Terminal';
   const downloadSource = app.releaseUrl || (app.website !== app.source ? app.website : app.source);

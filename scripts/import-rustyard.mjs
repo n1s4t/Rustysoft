@@ -3,6 +3,8 @@ import { pathToFileURL } from 'node:url';
 
 const endpoint = 'https://rustyard.store/api/v1/apps.json';
 const aliases = new Map([
+  ['ryanduguid/accounting-review-pipeline', 'ryanduguid/MonthEndgame'],
+  ['moonrepo/proto', 'titon/proto'],
   ['ncholis/oxcage', 'oxcorp-id/oxcage'],
   ['ncholis/oxmap-mcp', 'oxcorp-id/oxmap-mcp'],
   ['ncholis/oxsweep', 'oxcorp-id/oxsweep'],

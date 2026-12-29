@@ -37,6 +37,6 @@ export function card(app) {
     ${app.replaces?.length ? `<div class="replacement">Alternative to <strong>${escape(app.replaces[0])}</strong></div>` : ''}
     <div class="card-meta">${app.stars == null ? '' : `<span class="stars" title="${starCount(app,true)} GitHub stars"><b aria-hidden="true">★</b> ${starCount(app)}</span>`}${app.githubLanguage ? `<span class="tech" title="GitHub repository primary language"><i></i>${escape(app.githubLanguage)}</span>` : ''}
     <span class="platforms">${app.platforms.map(escape).join(' · ')}</span></div>
-  </a>${app.repo ? `<a class="github-star" href="https://github.com/${escape(app.repo)}" target="_blank" rel="noopener noreferrer" aria-label="Star ${escape(app.name)} on GitHub (opens a new tab)"><span aria-hidden="true">☆</span> Star on GitHub <span aria-hidden="true">↗</span></a>` : ''}${saveButton(app)}</article>`;
+  </a>${app.repositoryUnavailable ? '<span class="github-star">Repository unavailable</span>' : app.repo ? `<a class="github-star" href="https://github.com/${escape(app.repo)}" target="_blank" rel="noopener noreferrer" aria-label="Star ${escape(app.name)} on GitHub (opens a new tab)"><span aria-hidden="true">☆</span> Star on GitHub <span aria-hidden="true">↗</span></a>` : ''}${saveButton(app)}</article>`;
 }
 
