@@ -32,6 +32,7 @@ export function starCount(app, full = false) {
 export function card(app) {
   return `<article class="card" data-tone="${['blue','pink','green','violet'][app.slug.charCodeAt(0) % 4]}"><a class="card-link" href="/software/${escape(app.slug)}">
     <div class="card-top">${logo(app)}<div><h3>${escape(app.name)}</h3><small>${escape(app.categoryName)}</small></div></div>
+    ${app.stable && Number.isFinite(Date.parse(app.releaseDate)) ? `<small class="release-stamp">${escape(app.stable)} · ${escape(new Date(app.releaseDate).toISOString().slice(0,10))}</small>` : ''}
     <p>${escape(app.description)}</p>
     ${app.replaces?.length ? `<div class="replacement">Alternative to <strong>${escape(app.replaces[0])}</strong></div>` : ''}
     <div class="card-meta">${app.stars == null ? '' : `<span class="stars" title="${starCount(app,true)} GitHub stars"><b aria-hidden="true">★</b> ${starCount(app)}</span>`}${app.githubLanguage ? `<span class="tech" title="GitHub repository primary language"><i></i>${escape(app.githubLanguage)}</span>` : ''}

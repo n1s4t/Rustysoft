@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 12" shape-rendering="crispEdges">
+  <defs>
+    <g id="coach">
+      <path fill="#102833" d="M0 3h2V2h29v1h2v7H0zM3 10h6v2H3zm20 0h6v2h-6z"/>
+      <path fill="#ff8950" d="M1 4h31v5H1z"/>
+      <path fill="#ffda92" d="M2 2h29v1H2zM3 5h4v2H3zm6 0h4v2H9zm6 0h4v2h-4zm6 0h4v2h-4zm6 0h3v2h-3z"/>
+    </g>
+  </defs>
+  <use href="#coach"/><use href="#coach" x="34"/>
+  <path fill="#102833" d="M68 2h8V0h9v2h12v2h3v2h3v2h4v3h-7v1h-8v-1H80v1h-7v-2h-5z"/>
+  <path fill="#ff8950" d="M69 3h27v1H84v3h18v1h3v2H69z"/>
+  <path fill="#ffedac" d="M70 5h4v2h-4zm6 0h4v2h-4zm10-1h9v2h-9zm16 4h5v1h-5z"/>
+</svg>

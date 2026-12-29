@@ -76,11 +76,13 @@ function scoreQuery(app, compactQuery, queryTokens) {
   return score;
 }
 
-export function searchCatalog(apps, { q = '', category = '', platform = '', license = '', feature = '', sort = 'suggested' } = {}) {
+export function searchCatalog(apps, { q = '', kind = '', category = '', platform = '', license = '', feature = '', sort = 'suggested' } = {}) {
   const query = q.slice(0, 100).trim();
   const terms = tokens(query), joined = compact(query);
   const features = feature.toLowerCase();
   const ranked = apps.flatMap((app, index) => {
+    if (kind && app.kind !== kind) return [];
+    if (sort === 'releases' && (!app.stable || !Number.isFinite(Date.parse(app.releaseDate)))) return [];
     if ((category && app.category !== category) || (platform && !(app.platforms || []).includes(platform)) ||
         (license && app.license !== license)) return [];
     if (features && ![...(app.tags || []), ...(app.catalogKeywords || [])].some(tag => tag.toLowerCase() === features)) return [];
@@ -89,6 +91,7 @@ export function searchCatalog(apps, { q = '', category = '', platform = '', lice
     return [{ app, relevance, index }];
   });
   ranked.sort((left, right) => {
+    if (sort === 'releases') return Date.parse(right.app.releaseDate) - Date.parse(left.app.releaseDate) || byName(left.app, right.app);
     if (sort === 'stars') return ((right.app.stars ?? -1) - (left.app.stars ?? -1)) || byName(left.app, right.app);
     if (sort === 'recent') return (right.app.updatedAt || '').localeCompare(left.app.updatedAt || '') || byName(left.app, right.app);
     if (sort === 'az') return byName(left.app, right.app);

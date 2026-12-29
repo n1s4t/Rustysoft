@@ -6,6 +6,7 @@ import { agentsPage, alternativePage, categoryPage, categoryTiles, detail, explo
 import { restoreSnapshot } from './sync.mjs';
 import details from '../catalog/details.json' with { type: 'json' };
 import { enrich } from './profile.mjs';
+import { landscape } from './landscape.mjs';
 
 const output = new URL('dist/', root);
 mkdirSync(new URL('.work/', root), { recursive: true });
@@ -67,7 +68,7 @@ for (const app of apps) {
     app.updatedAt = latest.pushedAt || app.updatedAt;
     const release = latest.release;
     if (release && Date.parse(release.date) > Date.parse(app.publishedAt || app.registryDate || app.catalogReleaseDate || '1970-01-01')) {
-      if (app.version !== release.tag) app.releaseAssets = undefined;
+      if (app.version !== release.tag) app.releaseAssets = release.files?.length ? release.files : undefined;
       app.version = release.tag;
       app.releaseUrl = release.url;
       app.publishedAt = release.date;
@@ -91,6 +92,7 @@ function page(path, title, active, content, app) {
 }
 
 cpSync(new URL('public/', root), output, { recursive: true });
+write('valley.svg', landscape());
 cpSync(new URL('../node_modules/@vercel/analytics/dist/index.mjs', import.meta.url), new URL('vercel-analytics.js', output));
 page('index.html', 'Discover Better Software', '/', home(apps, categories));
 page('explore.html', 'Explore', '/explore', explore(apps, categories));
@@ -111,8 +113,8 @@ page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft 
 page('terms.html', 'Terms', '/terms', simplePage('Terms', '<p>RustySoft provides software discovery information and links to upstream projects. Software is distributed by its respective publishers and each publisher sets its own license terms.</p><p>Review the upstream documentation for current compatibility, licensing, and download instructions.</p>'));
 page('404.html', 'Page missing', '', simplePage('Page not found', '<p>This address has no matching page.</p><a class="primary" href="/explore">Explore software â†’</a>'));
 write('api/catalog.json', JSON.stringify({ apps, categories }));
-const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
-  ({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
+const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
+  ({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, kind, stable, releaseDate, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
 write('api/search.json', JSON.stringify(searchRows));
 write('api/health.json', JSON.stringify({ status: 'ok', applications: apps.length }));
 const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');

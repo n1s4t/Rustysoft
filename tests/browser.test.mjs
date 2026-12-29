@@ -8,6 +8,40 @@ const browser = await chromium.launch(process.env.BROWSER_PATH
   : { channel: 'msedge' });
 test.after(() => browser.close());
 
+test('catalog types, release order, shareable filters and footer controls', async () => {
+  const { context, page, errors } = await pageWithChecks();
+  try {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(base + '/explore');
+    await page.locator('#results[aria-busy=false] .card').first().waitFor();
+    assert.ok((await page.locator('.header').boundingBox()).height <= 60);
+    await page.locator('[data-kind="Desktop"]').click();
+    await page.locator('[data-order="releases"]').click();
+    const rows = await (await page.request.get(base + '/api/search.json')).json();
+    const desktop = rows.filter(app => app.kind === 'Desktop' && app.stable && Number.isFinite(Date.parse(app.releaseDate)));
+    assert.ok(desktop.length > 0);
+    assert.equal(await page.locator('[data-category-choice=""] span').textContent(), String(desktop.length));
+    const newest = Math.max(...desktop.map(app => Date.parse(app.releaseDate)));
+    const first = await page.locator('#results .card-link').first().getAttribute('href');
+    assert.ok(desktop.some(app => '/software/' + app.slug === first && Date.parse(app.releaseDate) === newest));
+    assert.ok(await page.locator('.release-stamp').first().isVisible());
+    await page.reload();
+    await page.locator('[data-kind="Desktop"][aria-pressed=true]').waitFor();
+    assert.equal(await page.locator('select[name=sort]').inputValue(), 'releases');
+    await page.getByRole('button', { name: 'Clear', exact: true }).click();
+    assert.equal(await page.locator('[data-kind=""]').getAttribute('aria-pressed'), 'true');
+    await page.getByRole('button', { name: 'Play train' }).click();
+    await page.locator('.express.moving').waitFor();
+    await page.getByRole('button', { name: 'Pause train' }).click();
+    assert.equal(await page.locator('.express.moving').count(), 0);
+    await page.getByRole('link', { name: 'Terminal tools', exact: true }).click();
+    await page.locator('[data-kind="Terminal"][aria-pressed=true]').waitFor();
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});
+
 test('sticky navigation, GitHub count, picker, suggestions and app metadata', async () => {
   const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
   try {
@@ -100,7 +134,7 @@ test('live filters, sorting, query initialization, pagination and API fallback',
     await page.getByRole('button', { name: 'Clear' }).click();
     const total = (await page.request.get(base + '/api/catalog.json')).ok ? (await (await page.request.get(base + '/api/catalog.json')).json()).apps.length : 0;
     await page.getByText(new RegExp(`Showing 24 of ${total} applications`)).waitFor();
-    await page.getByLabel('Sort').selectOption('stars');
+    await page.getByRole('combobox', { name: 'Sort', exact: true }).selectOption('stars');
     const rows = await (await page.request.get(base + '/api/search.json')).json();
     const popular = rows.sort((a,b) => b.stars - a.stars)[0];
     assert.equal(await page.locator('.card h3').first().innerText(), popular.name);

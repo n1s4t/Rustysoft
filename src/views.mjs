@@ -65,11 +65,33 @@ export function layout(title, active, content, route = active || '/', app) {
       <button class="theme" type="button" aria-label="Switch to light theme">&#x263C;</button></div>
   </div></header>
   <main id="main" class="wrap"><div id="save-error" role="alert"></div>${content}</main>
-  <footer class="footer"><div class="wrap footer-inner">
-    <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
-    <span>Independent software discovery. <a href="https://fontawesome.com/license/free">Icons by Font Awesome (CC BY 4.0)</a></span>
-    <nav aria-label="Site information"><a href="https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml">Suggest a tool</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
-  </div></footer>
+  <footer class="footer" id="footer">
+    <div class="valley" aria-hidden="true"><div class="panorama"><div class="express"></div></div></div>
+    <div class="wrap">
+      <div class="station">
+        <div class="station-info">
+          <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
+          <p>Discover Rust apps for Windows, macOS and Linux.</p>
+          <a class="station-repo" href="https://github.com/n1s4t/Rustysoft">${icon(faGithub)} RustySoft on GitHub <span id="footer-stars"></span></a>
+        </div>
+        <nav aria-label="Browse software">
+          <strong>Discover</strong>
+          <a href="/explore?kind=Desktop">Desktop apps</a><a href="/explore?kind=Terminal">Terminal tools</a>
+          <a href="/explore?sort=releases">New releases</a><a href="/explore?sort=stars">Most starred</a>
+        </nav>
+        <nav aria-label="Contribute">
+          <strong>Contribute</strong>
+          <a href="https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml">Suggest a tool</a>
+          <a href="https://github.com/n1s4t/Rustysoft/issues">Report an issue</a>
+          <a href="/api/catalog.json">Catalog JSON</a><a href="/llms.txt">AI guide</a>
+        </nav>
+      </div>
+      <div class="station-base">
+        <nav aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://fontawesome.com/license/free">Font Awesome (CC BY 4.0)</a></nav>
+        <button type="button" id="train-motion" hidden>Pause train</button><a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>`;
 }
@@ -91,9 +113,9 @@ export function categoryTiles(categories) {
   }).join('')}</div>`;
 }
 
-function homeRanking(title, entries, description) {
+function homeRanking(title, entries, description, sort) {
   return `<section class="home-ranking">
-    <h2>${title}</h2>
+    <div class="rank-title"><h2>${title}</h2><a href="/explore?sort=${sort}" aria-label="View all ${escape(title.toLowerCase())}">View all →</a></div>
     <ol role="list">${entries.slice(0, 5).map((app, index) => `<li>
       <a href="/software/${escape(app.slug)}">
         <span class="home-rank-number" aria-hidden="true">${index + 1}</span>
@@ -145,8 +167,8 @@ export function home(apps, categories) {
     <p>Open-source discovery with direct links to the publishers.</p>
   </section>
   <div class="home-rankings">
-    ${homeRanking('Most starred tools', mostStarred, app => app.categoryName)}
-    ${homeRanking('New releases', newest, app => `${app.stable} · ${dateFormat.format(new Date(app.releaseDate))}`)}
+    ${homeRanking('Most starred tools', mostStarred, app => app.categoryName, 'stars')}
+    ${homeRanking('New releases', newest, app => `${app.stable} · ${dateFormat.format(new Date(app.releaseDate))}`, 'releases')}
   </div>
   <section id="catalog">${catalogPage(apps, categories, false, true)}</section>`;
 }
@@ -193,17 +215,30 @@ function catalogPage(apps, categories, saved = false, homepage = false) {
   const features = [...new Set(apps.flatMap(app => [...(app.tags || []), ...(app.catalogKeywords || [])]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const platforms = [['', 'All platforms', '⊙'], ['Windows', 'Windows', icon(faWindows)], ['macOS', 'macOS', icon(faApple)], ['Linux', 'Linux', icon(faLinux)]];
   const title = saved ? escape('Saved apps') : 'Explore Rust software';
-  const intro = saved ? 'Your saved tools, kept in this browser.' : 'Find software by the workflow you have, the platform you use, or the stars it has earned.';
+  const intro = saved ? 'Your saved tools, kept in this browser.' : 'Choose an app type, then narrow the results by platform or category.';
   const headingTag = homepage ? 'h2' : 'h1';
   return `<section class="catalog-intro"><${headingTag}>${title}</${headingTag}><p>${escape(intro)}</p></section>
-  <form id="filters" class="catalog-filters" role="search" action="${saved ? '/saved' : '/explore'}"><div class="catalog-toolbar">${searchBox()}
+  <form id="filters" class="catalog-filters" role="search" action="${saved ? '/saved' : '/explore'}">
+    <div class="browse-row">
+      <div class="browse-group" role="group" aria-label="App type">
+        <input type="hidden" name="kind" value="">
+        <button type="button" data-kind="" aria-pressed="true"><span aria-hidden="true">▦</span>All apps</button>
+        <button type="button" data-kind="Desktop" aria-pressed="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M7 21h10"/></svg>Desktop apps</button>
+        <button type="button" data-kind="Terminal" aria-pressed="false"><span aria-hidden="true">›_</span>Terminal tools</button>
+      </div>
+      <div class="browse-group" role="group" aria-label="Quick sorting">
+        <button type="button" data-order="releases" aria-pressed="false"><span aria-hidden="true">✦</span>New releases</button>
+        <button type="button" data-order="stars" aria-pressed="false"><span aria-hidden="true">★</span>Most starred</button>
+      </div>
+    </div>
+    <div class="catalog-toolbar">${searchBox()}
     <div class="platform-segment" role="group" aria-label="Platform">${platforms.map(([value, label, icon]) => `<button type="button" class="platform-choice" data-platform-choice="${value}" aria-pressed="${!value}"><span aria-hidden="true">${icon}</span>${label}</button>`).join('')}</div>
     <input class="state-input" type="hidden" name="platform" value="">
     <label class="compact-filter">Feature<select name="feature"><option value="">All features</option>${options(features)}</select></label>
-    <label class="compact-filter">Sort<select name="sort"><option value="suggested">Suggested</option><option value="az">Name</option><option value="stars">Stars</option><option value="recent">Recently updated</option></select></label>
+    <label class="compact-filter">Sort<select name="sort"><option value="suggested">Suggested</option><option value="releases">New releases</option><option value="az">Name</option><option value="stars">Stars</option><option value="recent">Recently updated</option></select></label>
     <button type="button" class="secondary clear-filter" id="clear-filters">Clear</button></div>
     <input class="state-input" type="hidden" name="category" value=""><input class="state-input" type="hidden" name="license" value="">
-    <div class="catalog-categories" aria-label="Filter by category"><button type="button" class="category-choice" data-category-choice="" aria-pressed="true">All apps <span>${apps.length}</span></button>${categories.map(c => `<button type="button" class="category-choice" data-category-choice="${escape(c.slug)}" data-tone="${categoryArt[c.slug]?.[1] || 'blue'}" aria-pressed="false">${escape(c.name)} <span>${c.count}</span></button>`).join('')}</div>
+    <div class="catalog-categories" aria-label="Filter by category"><button type="button" class="category-choice" data-category-choice="" aria-pressed="true">All categories <span>${apps.length}</span></button>${categories.map(c => `<button type="button" class="category-choice" data-category-choice="${escape(c.slug)}" data-tone="${categoryArt[c.slug]?.[1] || 'blue'}" aria-pressed="false">${escape(c.name)} <span>${c.count}</span></button>`).join('')}</div>
   </form><p id="result-status" class="result-status" aria-live="polite">${saved ? 'Loading saved apps…' : `Showing ${Math.min(24, apps.length)} of ${apps.length} applications`}</p>
   <div id="results" aria-busy="false">${cards(saved ? [] : apps.slice(0, 24))}</div>${saved ? '<a hidden id="find-apps" class="primary" href="/explore">Explore software →</a><noscript>Enable JavaScript to view saved apps.</noscript>' : ''}
   <a id="fallback" class="text-link" href="/categories">Browse the full catalog by category →</a><button id="more-results" class="secondary more" type="button" hidden>Load more</button>`;

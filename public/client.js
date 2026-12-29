@@ -149,10 +149,32 @@ async function showStars() {
     if (!Number.isInteger(count)) return;
     const label = document.querySelector('#repo-stars');
     label.textContent = new Intl.NumberFormat('en', { notation: 'compact' }).format(count);
+    document.querySelector('#footer-stars').textContent = '★ ' + label.textContent;
     label.parentElement.setAttribute('aria-label', 'RustySoft on GitHub, ' + count + ' stars (opens a new tab)');
   } catch { /* The repository link remains usable offline. */ }
 }
 showStars();
+
+const train = document.querySelector('.express');
+const trainButton = document.querySelector('#train-motion');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let trainInView = !('IntersectionObserver' in window);
+let trainEnabled = !reducedMotion.matches;
+function setTrain(moving) {
+  trainEnabled = moving;
+  train.classList.toggle('moving', moving && trainInView);
+  trainButton.textContent = moving ? 'Pause train' : 'Play train';
+}
+trainButton.hidden = false;
+trainButton.onclick = () => setTrain(!trainEnabled);
+setTrain(trainEnabled);
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(([entry]) => {
+    trainInView = entry.isIntersecting;
+    setTrain(trainEnabled);
+  }).observe(document.querySelector('.valley'));
+}
+reducedMotion.addEventListener('change', () => setTrain(!reducedMotion.matches));
 
 const finder = document.querySelector('.finder');
 if (finder) {
@@ -289,8 +311,18 @@ if (filters) {
     }
     function render() {
       const criteria = Object.fromEntries(new FormData(filters));
+      for (const button of filters.querySelectorAll('[data-kind]')) button.setAttribute('aria-pressed', String(button.dataset.kind === criteria.kind));
+      for (const button of filters.querySelectorAll('[data-order]')) button.setAttribute('aria-pressed', String(button.dataset.order === criteria.sort));
+      grid.classList.toggle('by-release', criteria.sort === 'releases');
       const pool = findApps ? apps.filter(app => isSaved(app.slug)) : apps;
-      const matched = searchCatalog(pool, criteria);
+      const candidates = searchCatalog(pool, { ...criteria, category: '' });
+      const matched = criteria.category ? candidates.filter(app => app.category === criteria.category) : candidates;
+      const counts = new Map();
+      for (const app of candidates) counts.set(app.category, (counts.get(app.category) || 0) + 1);
+      for (const button of filters.querySelectorAll('[data-category-choice]')) {
+        const category = button.dataset.categoryChoice;
+        button.querySelector('span').textContent = category ? counts.get(category) || 0 : candidates.length;
+      }
       const query = new URLSearchParams();
       for (const [key, value] of Object.entries(criteria)) {
         if (value && !(key === 'sort' && value === 'suggested')) query.set(key, value);
@@ -317,6 +349,15 @@ if (filters) {
       timer = setTimeout(resetPage, 170);
     });
     filters.querySelectorAll('select').forEach(select => select.addEventListener('change', resetPage));
+    filters.querySelectorAll('[data-kind]').forEach(button => button.addEventListener('click', () => {
+      filters.elements.namedItem('kind').value = button.dataset.kind;
+      resetPage();
+    }));
+    const sort = filters.elements.namedItem('sort');
+    filters.querySelectorAll('[data-order]').forEach(button => button.addEventListener('click', () => {
+      sort.value = sort.value === button.dataset.order ? 'suggested' : button.dataset.order;
+      resetPage();
+    }));
     filters.querySelectorAll('[data-platform-choice]').forEach(button => button.addEventListener('click', () => {
       filters.elements.namedItem('platform').value = button.dataset.platformChoice;
       for (const item of filters.querySelectorAll('[data-platform-choice]')) item.setAttribute('aria-pressed', String(item === button));
