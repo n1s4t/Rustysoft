@@ -4,7 +4,7 @@
 
 Find Rust-powered desktop apps, developer tools, and command-line utilities for **Windows, macOS, and Linux**. Search for a program you already use, compare alternatives, and go straight to the project's official installation instructions.
 
-**[Explore 500+ apps](https://rustysoft.vercel.app/explore)** · [Browse categories](https://rustysoft.vercel.app/categories) · [Compare alternatives](https://rustysoft.vercel.app/alternatives) · [Saved apps](https://rustysoft.vercel.app/saved) · **[Suggest a tool](https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml)**
+**[Explore 765 apps](https://rustysoft.vercel.app/explore)** · [Browse categories](https://rustysoft.vercel.app/categories) · [Compare alternatives](https://rustysoft.vercel.app/alternatives) · [Saved apps](https://rustysoft.vercel.app/saved) · **[Suggest a tool](https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml)**
 
 ## What do you use today?
 

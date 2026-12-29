@@ -7,6 +7,23 @@ import { card } from '../src/views.mjs';
 import registry from '../catalog/registry.json' with { type: 'json' };
 import custom from '../catalog/custom.json' with { type: 'json' };
 import { statsFor } from '../scripts/catalog-stats.mjs';
+import { missingApps } from '../scripts/import-rustyard.mjs';
+
+test('catalog imports preserve existing projects, resolve aliases and accept structured alternatives', () => {
+  const existing = [{ id: 'oxcage', repo: 'oxcorp-id/oxcage' }];
+  const remote = { items: [
+    { id: 'oxcage', repository: 'https://github.com/ncholis/oxcage' },
+    { id: 'sample', name: 'Sample', repository: 'https://github.com/owner/sample', description: 'A utility.',
+      gui: true, kind: 'application', replaces: ['Original', { name: 'Another' }, { name: 'Original' }] }
+  ] };
+  const added = missingApps(remote, existing);
+  assert.equal(added.length, 1);
+  assert.equal(added[0].kind, 'Desktop');
+  assert.deepEqual(added[0].platforms, []);
+  assert.deepEqual(added[0].replaces, ['Original', 'Another']);
+  assert.deepEqual(missingApps(remote, [...existing, ...added]), []);
+  assert.equal(existing.length, 1);
+});
 
 test('GitHub snapshots accept zero stars and only matching stable releases', () => {
   const latestRelease = { tagName: 'v2', publishedAt: '2026-02-15T10:00:00Z', url: 'https://github.com/example/app/releases/tag/v2' };

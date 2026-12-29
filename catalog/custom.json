@@ -1,4 +1,4 @@
-[ 
+[
   {
     "id": "frame-rust",
     "name": "frame-rust",
@@ -11632,5 +11632,5963 @@
     "install": "rustyard install zizmor",
     "source": "https://rustyard.store/api/v1/apps.json",
     "retrievedAt": "2026-12-20T19:11:02Z"
+  },
+  {
+    "id": "aetherdrop",
+    "name": "AetherDrop",
+    "repo": "xyris-co/aetherdrop",
+    "description": "Convert, edit, and manage files in Windows without opening an app using a native radial menu (Rust + Win32/Direct2D and .NET).",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "OrbitDrop"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "AetherDrop-v1.0.6",
+    "releasedAt": "2026-12-21T01:32:20Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "radial-menu",
+      "file-converter",
+      "windows",
+      "yt-dlp",
+      "exif",
+      "context-menu",
+      "workflow"
+    ],
+    "source": "https://rustyard.store/apps/aetherdrop/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "aisw",
+    "name": "aisw",
+    "repo": "burakdede/aisw",
+    "description": "Switches between accounts for Claude Code, Codex CLI and other coding agents.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 178,
+    "latestVersion": "v0.3.14",
+    "releasedAt": "2026-12-18T13:35:56Z",
+    "kind": "Terminal",
+    "rustPercent": 81,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/aisw/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "anything",
+    "name": "Anything",
+    "repo": "HrshD1eux/anything",
+    "description": "Fast desktop file search ($MFT/USN, notify), GUI + --du ncdu-JSON disk analyzer, BLAKE3/dHash/audio-tag duplicate finder, trigram content index, ETP/HTTP, and batch rename.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "dupeGuru",
+      "ncdu",
+      "Everything"
+    ],
+    "license": "GPL-3.0",
+    "stars": 24,
+    "latestVersion": "v0.8.3",
+    "releasedAt": "2026-12-26T08:20:23Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [
+      "file search",
+      "mft",
+      "usn",
+      "disk usage",
+      "ncdu",
+      "duplicate finder",
+      "dhash",
+      "audio tags",
+      "etp",
+      "efu",
+      "batch rename",
+      "blake3"
+    ],
+    "source": "https://rustyard.store/apps/anything/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "api-lab",
+    "name": "API Lab",
+    "repo": "RobbyAJM/api-lab",
+    "description": "Native desktop API client for HTTP, gRPC and FIX, with OpenAPI sync, pm.* scripting, API workflows and self-hosted collaboration.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Postman",
+      "Hoppscotch",
+      "Bruno"
+    ],
+    "license": null,
+    "stars": 7,
+    "latestVersion": "v0.1.298",
+    "releasedAt": "2026-12-23T08:25:21Z",
+    "kind": "Desktop",
+    "rustPercent": 35,
+    "features": [],
+    "keywords": [
+      "rest client",
+      "swagger",
+      "protobuf",
+      "grpc reflection",
+      "api testing",
+      "request chaining"
+    ],
+    "source": "https://rustyard.store/apps/api-lab/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "aquilum",
+    "name": "Aquilum",
+    "repo": "Freaction/Aquilum",
+    "description": "Local Markdown notes with live preview, full-text search, backlinks, a knowledge graph and a built-in book reader.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Obsidian"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 438,
+    "latestVersion": "v0.4.10",
+    "releasedAt": "2026-12-24T05:19:17Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/aquilum/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "assetlens",
+    "name": "AssetLens",
+    "repo": "darktanz/assetlens",
+    "description": "Local Windows image search for Telegram channels, 3D models, and PBR textures using CLIP, DINOv2, and Rust.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v1.0.1",
+    "releasedAt": "2026-12-21T10:20:28Z",
+    "kind": "Desktop",
+    "rustPercent": 74,
+    "features": [
+      {
+        "id": "themes",
+        "name": "Themes",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "local-models",
+        "name": "Local AI models",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "vector-search",
+        "name": "Vector search",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "works-offline",
+        "name": "Works offline",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-telemetry",
+        "name": "Telemetry-free",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "3d",
+      "models",
+      "pbr",
+      "textures",
+      "telegram",
+      "clip",
+      "dinov2",
+      "birefnet",
+      "visual-search",
+      "image-search"
+    ],
+    "source": "https://rustyard.store/apps/assetlens/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "atonacht",
+    "name": "Atonacht",
+    "repo": "pham-noah/atonacht-revival",
+    "description": "Atonacht rebuilt on the quiet-md engine: plain .md vaults, task layer, no accounts, no cloud service",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Obsidian"
+    ],
+    "license": "MIT",
+    "stars": 7,
+    "latestVersion": "v0.1.8",
+    "releasedAt": "2026-12-28T17:51:49Z",
+    "kind": "Desktop",
+    "rustPercent": 94,
+    "features": [],
+    "keywords": [
+      "notes",
+      "markdown",
+      "whiteboard",
+      "tasks",
+      "local-first",
+      "obsidian"
+    ],
+    "source": "https://rustyard.store/apps/atonacht/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "repo": "mollie2999/Aurora",
+    "description": "A native Steam client for Linux and Windows with a library, store, downloads, chat, Steam Cloud and Big Picture, drawn with egui instead of Chromium.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Steam"
+    ],
+    "license": null,
+    "stars": 299,
+    "latestVersion": "v1.0.0-rc8",
+    "releasedAt": "2026-12-24T23:08:25Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "game launcher",
+      "proton",
+      "steam deck",
+      "valve"
+    ],
+    "unofficial": "Steam",
+    "source": "https://rustyard.store/apps/aurora/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "aus-accounting-mcp",
+    "name": "aus-accounting-mcp",
+    "repo": "ryanduguid/australian-accounting",
+    "description": "Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted connector. Synthetic data only.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "AGPL-3.0",
+    "stars": 27,
+    "latestVersion": "aus-accounting-mcp/v1.0.2",
+    "releasedAt": "2026-12-26T15:00:37Z",
+    "kind": "application",
+    "rustPercent": 91,
+    "features": [],
+    "keywords": [
+      "ato",
+      "gst",
+      "bas",
+      "superannuation",
+      "payday-super",
+      "division-7a",
+      "lodgment",
+      "accounting",
+      "australia",
+      "tax-prep",
+      "ato-benchmarks"
+    ],
+    "source": "https://rustyard.store/apps/aus-accounting-mcp/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "barograph",
+    "name": "Barograph",
+    "repo": "Tsprnay/barograph",
+    "description": "Lightweight CPU, memory, disk, network and GPU graphs right on the Windows 11 taskbar",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Windows Task Manager",
+      "TrafficMonitor"
+    ],
+    "license": "GPL-3.0",
+    "stars": 4,
+    "latestVersion": "v0.4.4",
+    "releasedAt": "2026-12-24T18:26:11Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "ram",
+      "performance",
+      "network speed",
+      "bandwidth",
+      "resource monitor"
+    ],
+    "source": "https://rustyard.store/apps/barograph/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "battery-pack-estimator",
+    "name": "battery-pack-estimator",
+    "repo": "boyanpp-sudo/battery-pack-estimator",
+    "description": "2D battery pack layout and wiring visualizer built with Rust and egui.",
+    "category": "utilities",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-23T20:51:41Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/battery-pack-estimator/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "batteryhub",
+    "name": "BatteryHub",
+    "repo": "BigTiger12688/BatteryHub",
+    "description": "Windows battery monitor for Bluetooth and 2.4 GHz devices. Track keyboards, mice, headsets, gamepads and wireless mics from one tray icon. 500+ models and variants, custom USB HID profiles and low battery alerts. | Windows 蓝牙与 2.4G 无线外设电量监控，支持自定义设备、托盘显示和低电提醒。",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Bluetooth Battery Monitor"
+    ],
+    "license": "GPL-3.0",
+    "stars": 111,
+    "latestVersion": "V1.3.0",
+    "releasedAt": "2026-12-28T05:04:46Z",
+    "kind": "Desktop",
+    "rustPercent": 68,
+    "features": [],
+    "keywords": [
+      "battery",
+      "bluetooth",
+      "wireless",
+      "mouse",
+      "keyboard",
+      "headset",
+      "tray"
+    ],
+    "source": "https://rustyard.store/apps/batteryhub/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "bichon",
+    "name": "Bichon",
+    "repo": "rustmailer/bichon",
+    "description": "Bichon – A lightweight, high-performance Rust email archiver with WebUI",
+    "category": "server",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "MailStore"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 2179,
+    "latestVersion": "2.4.10",
+    "releasedAt": "2026-12-21T15:21:46Z",
+    "kind": "application",
+    "rustPercent": 57,
+    "features": [],
+    "keywords": [
+      "email archiving",
+      "mail archive",
+      "email backup",
+      "imap",
+      "mail search",
+      "mailbox backup"
+    ],
+    "source": "https://rustyard.store/apps/bichon/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "buffrs",
+    "name": "Buffrs",
+    "repo": "helsing-ai/buffrs",
+    "description": "A package manager for Protocol Buffers.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 386,
+    "latestVersion": "v0.13.3",
+    "releasedAt": "2026-06-03T15:31:43Z",
+    "kind": "application",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/buffrs/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "bulochka-h5",
+    "name": "Bulochka-h5",
+    "repo": "Atatapupu/bulochka-h5",
+    "description": "Open-source local offline poker analytics & popups engine — fast Rust core + native Windows UI",
+    "category": "data",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Hand2Note"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 13,
+    "latestVersion": "v5.0.124",
+    "releasedAt": "2026-12-27T02:18:49Z",
+    "kind": "Desktop",
+    "rustPercent": 78,
+    "features": [],
+    "keywords": [
+      "poker",
+      "hud",
+      "hand-history",
+      "popups",
+      "mtt",
+      "replayer"
+    ],
+    "source": "https://rustyard.store/apps/bulochka-h5/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "caius",
+    "name": "Caius",
+    "repo": "mr-open-dev/Caius",
+    "description": "Local-first AI assistant and coding agent in Rust. Desktop, terminal and phone. Use local or hosted models, with approvals, undo, memory, MCP and skills.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Claude Code"
+    ],
+    "license": "MIT",
+    "stars": 4,
+    "latestVersion": "v0.1.1",
+    "releasedAt": "2026-12-29T10:40:24Z",
+    "kind": "Terminal",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/caius/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "cargo-rdme",
+    "name": "cargo-rdme",
+    "repo": "orium/cargo-rdme",
+    "description": "Creates a crate's README from its Rust documentation.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 222,
+    "latestVersion": "v2.2.3",
+    "releasedAt": "2026-09-20T19:52:42Z",
+    "kind": "application",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/cargo-rdme/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "cavaria",
+    "name": "Cavaria",
+    "repo": "svviitzerland/Cavaria",
+    "description": "A 2D mining and colony game in Rust. Dig, build and lead a crew of miners in an endless world. Play alone or with friends.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Terraria",
+      "Craft The World"
+    ],
+    "license": "MIT",
+    "stars": 26,
+    "latestVersion": "v0.2.4",
+    "releasedAt": "2026-12-28T00:42:56Z",
+    "kind": "Desktop",
+    "rustPercent": 88,
+    "features": [],
+    "keywords": [
+      "mining",
+      "colony",
+      "sandbox",
+      "2d",
+      "crafting",
+      "multiplayer"
+    ],
+    "source": "https://rustyard.store/apps/cavaria/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "cellan",
+    "name": "CELLAN",
+    "repo": "ChroniCat/CELLAN",
+    "description": "Pure Rust Excel-compatible (.xlsx/.xls) spreadsheet for Windows with zero-config real-time LAN collaboration, tamper-evident audit log & local AI. Single EXE, offline-first, no server, no Docker.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Microsoft Excel"
+    ],
+    "license": "MIT",
+    "stars": 18,
+    "latestVersion": "v2.18",
+    "releasedAt": "2026-12-26T23:31:03Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [
+      {
+        "id": "gpu-rendering",
+        "name": "GPU rendering",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "themes",
+        "name": "Themes",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "accessibility",
+        "name": "Screen reader support",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "tabs",
+        "name": "Tabs",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "command-palette",
+        "name": "Command palette",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "pdf",
+        "name": "PDF",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "ai-assistant",
+        "name": "AI assistant",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "local-models",
+        "name": "Local AI models",
+        "state": "partial",
+        "os": []
+      },
+      {
+        "id": "bring-your-own-key",
+        "name": "Your own AI key",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "sandboxing",
+        "name": "Sandboxing",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "backups",
+        "name": "Backups",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "works-offline",
+        "name": "Works offline",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-account",
+        "name": "Works without an account",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "collaboration",
+        "name": "Real-time collaboration",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "peer-to-peer",
+        "name": "Peer-to-peer",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "auto-update",
+        "name": "Updates itself",
+        "state": "partial",
+        "os": []
+      },
+      {
+        "id": "single-binary",
+        "name": "Single binary",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "spreadsheet",
+      "xlsx",
+      "xls",
+      "csv",
+      "finance",
+      "lan",
+      "collaboration",
+      "pivot"
+    ],
+    "source": "https://rustyard.store/apps/cellan/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "clip-it",
+    "name": "Clip it!",
+    "repo": "Aplex1234/Clip-It-Software",
+    "description": "Instant replay and game clipper for Windows. Saves the last moments of your game when you press a hotkey, say \"clip that\" or laugh, with a built-in clip library and editor. Voice and sound detection run offline.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Medal",
+      "NVIDIA App",
+      "OBS Studio"
+    ],
+    "license": "MIT",
+    "stars": 11,
+    "latestVersion": "v2.40.0",
+    "releasedAt": "2026-12-28T09:25:03Z",
+    "kind": "Desktop",
+    "rustPercent": 86,
+    "features": [],
+    "keywords": [
+      "shadowplay",
+      "clips",
+      "clipping",
+      "replay buffer",
+      "voice commands",
+      "screen recorder",
+      "highlights",
+      "gaming"
+    ],
+    "source": "https://rustyard.store/apps/clip-it/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "clipx",
+    "name": "ClipX",
+    "repo": "vegecederi/ClipX",
+    "description": "Downloads video and audio from YouTube, Instagram, TikTok and other sites through yt-dlp, with a queue, playlists and a choice of format and quality.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "4K Video Downloader"
+    ],
+    "license": "MIT",
+    "stars": 6,
+    "latestVersion": "v26.5.1",
+    "releasedAt": "2026-12-28T23:41:00Z",
+    "kind": "Desktop",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "video downloader",
+      "youtube",
+      "yt-dlp",
+      "playlist",
+      "mp3"
+    ],
+    "source": "https://rustyard.store/apps/clipx/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "comchan",
+    "name": "ComChan",
+    "repo": "Vaishnav-Sabari-Girish/ComChan",
+    "description": "A serial monitor for the terminal that can also plot the values.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 182,
+    "latestVersion": "v0.17.0",
+    "releasedAt": "2026-12-29T04:45:22Z",
+    "kind": "Terminal",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/comchan/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "cozy-nook",
+    "name": "Cozy Nook",
+    "repo": "giodec2/Cozy-Nook",
+    "description": "An open-source home planner built in Rust. Draw precise 2D floor plans, furnish them with real 3D models, and render interiors locally.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Sweet Home 3D",
+      "Planner 5D",
+      "Homestyler"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 4,
+    "latestVersion": "v1.0.1",
+    "releasedAt": "2026-12-22T17:10:27Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [
+      "interior design",
+      "room layout",
+      "architecture",
+      "landscaping",
+      "Blender",
+      "MCP"
+    ],
+    "source": "https://rustyard.store/apps/cozy-nook/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "cpc",
+    "name": "cpc",
+    "repo": "kasper9n/cpc",
+    "description": "A calculator that reads text, units and conversions.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "AGPL-3.0",
+    "stars": 166,
+    "latestVersion": "v5.0.0",
+    "releasedAt": "2026-08-02T03:16:44Z",
+    "kind": "Terminal",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/cpc/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "crabz",
+    "name": "crabz",
+    "repo": "sstadick/crabz",
+    "description": "Compresses and decompresses files on several CPU cores, in gzip and related formats.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Unlicense",
+    "stars": 375,
+    "latestVersion": "v0.10.1",
+    "releasedAt": "2026-08-19T18:31:14Z",
+    "kind": "Terminal",
+    "rustPercent": 84,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/crabz/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "dandown",
+    "name": "danDown",
+    "repo": "DanialZaree/danDown",
+    "description": "Fast, crash-resistant cross-platform download manager with multi-threaded Rust & aria2c engines, yt-dlp 4K media & audio extraction, and Chrome/Firefox browser integration.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Internet Download Manager"
+    ],
+    "license": "Apache-2.0",
+    "stars": 3,
+    "latestVersion": "v0.6.3",
+    "releasedAt": "2026-12-26T14:42:22Z",
+    "kind": "Desktop",
+    "rustPercent": 35,
+    "features": [],
+    "keywords": [
+      "download-manager",
+      "yt-dlp",
+      "aria2",
+      "video-downloader",
+      "audio-downloader",
+      "soundcloud",
+      "youtube",
+      "torrent",
+      "tauri"
+    ],
+    "source": "https://rustyard.store/apps/dandown/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "dbflux",
+    "name": "DBFlux",
+    "repo": "0xErwin1/dbflux",
+    "description": "A fast, keyboard-first database client built with Rust and GPUI.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "DBeaver",
+      "TablePlus",
+      "DataGrip"
+    ],
+    "license": "Apache-2.0",
+    "stars": 693,
+    "latestVersion": "v0.13.1",
+    "releasedAt": "2026-12-26T05:40:37Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/dbflux/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "deadbranch",
+    "name": "deadbranch",
+    "repo": "armgabrielyan/deadbranch",
+    "description": "Finds and deletes old Git branches, with a check first.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 238,
+    "latestVersion": "v0.4.0",
+    "releasedAt": "2026-03-30T20:24:33Z",
+    "kind": "application",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/deadbranch/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "decentdb",
+    "name": "decentdb",
+    "repo": "sphildreth/decentdb",
+    "description": "ACID first. Everything else… eventually.",
+    "category": "data",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "SQLite",
+      "PostgreSQL"
+    ],
+    "license": "Apache-2.0",
+    "stars": 9,
+    "latestVersion": "v3.2.0",
+    "releasedAt": "2026-12-18T23:45:58Z",
+    "kind": "application",
+    "rustPercent": 68,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/decentdb/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "diogenes-lamp",
+    "name": "DiogenesLamp",
+    "repo": "yungSNAT/DiogenesLamp",
+    "description": "Rust CLI and local web viewer for Yupoo catalogues. Search, filter and compare albums across sellers on one page.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 0,
+    "latestVersion": "v0.1.8",
+    "releasedAt": "2026-12-28T17:59:14Z",
+    "kind": "Terminal",
+    "rustPercent": 71,
+    "features": [],
+    "keywords": [
+      "catalog",
+      "scraper",
+      "taobao",
+      "tmall",
+      "weidian",
+      "covers",
+      "infinite-scroll",
+      "local-first"
+    ],
+    "unofficial": "Yupoo",
+    "source": "https://rustyard.store/apps/diogenes-lamp/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "diyardesk",
+    "name": "DiyarDesk",
+    "repo": "adam0307a/diyardesk-rs",
+    "description": "Not just a wallpaper engine — make your desktop part of the wallpaper. Free, open-source adaptive live wallpaper & pure Rust desktop shells powered by native Rust + OpenGL 3.3 (zero WebView/Electron) for Windows, Linux, macOS & Android Tablets (GPL-3.0).",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Wallpaper Engine",
+      "Lively Wallpaper"
+    ],
+    "license": "GPL-3.0",
+    "stars": 2,
+    "latestVersion": "v0.7.0",
+    "releasedAt": "2026-12-21T10:28:22Z",
+    "kind": "Desktop",
+    "rustPercent": 83,
+    "features": [],
+    "keywords": [
+      "wallpaper",
+      "live-wallpaper",
+      "desktop",
+      "shader",
+      "opengl",
+      "deskland"
+    ],
+    "source": "https://rustyard.store/apps/diyardesk/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "dori",
+    "name": "Dōri",
+    "repo": "triadwoozie/douri",
+    "description": "A digital audio workstation built on Rust, inspired by Logic Pro 13.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Digital audio workstation"
+    ],
+    "license": "GPL-3.0",
+    "stars": 42,
+    "latestVersion": "v0.1.0-alpha.19",
+    "releasedAt": "2026-12-27T08:30:27Z",
+    "kind": "Desktop",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/dori/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "dumpsure",
+    "name": "Dumpsure",
+    "repo": "saikatnjm/dumpsure",
+    "description": "Self-hosted backups for Docker databases, volumes and folders, with a weekly restore test that compares every table and file.",
+    "category": "server",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [
+      "Duplicati"
+    ],
+    "license": "Apache-2.0",
+    "stars": 0,
+    "latestVersion": "v0.2.1",
+    "releasedAt": "2026-12-29T06:03:40Z",
+    "kind": "application",
+    "rustPercent": 71,
+    "features": [],
+    "keywords": [
+      "backup",
+      "postgresql",
+      "postgres",
+      "mysql",
+      "mariadb",
+      "mongodb",
+      "redis",
+      "sqlite",
+      "pg_dump",
+      "restore test",
+      "s3"
+    ],
+    "source": "https://rustyard.store/apps/dumpsure/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "dupehound",
+    "name": "dupehound",
+    "repo": "Rafaelpta/dupehound",
+    "description": "Finds duplicated code in a project.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 105,
+    "latestVersion": "v0.1.2",
+    "releasedAt": "2026-06-21T23:50:57Z",
+    "kind": "application",
+    "rustPercent": 60,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/dupehound/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "echoclip",
+    "name": "EchoClip",
+    "repo": "Resister0/echoclip",
+    "description": "Game clip recorder for Windows and Linux. Keeps the last minutes of your game and saves them with one key, with a clip library, an editor, separate sound tracks and share links.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Medal",
+      "NVIDIA App"
+    ],
+    "license": "GPL-3.0",
+    "stars": 36,
+    "latestVersion": "latest",
+    "releasedAt": "2026-12-28T23:36:08Z",
+    "kind": "Desktop",
+    "rustPercent": 38,
+    "features": [],
+    "keywords": [
+      "shadowplay",
+      "clips",
+      "clipping",
+      "instant replay",
+      "replay buffer",
+      "screen recorder",
+      "highlights",
+      "discord",
+      "steam deck",
+      "montage",
+      "gif",
+      "gaming"
+    ],
+    "source": "https://rustyard.store/apps/echoclip/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "facet",
+    "name": "Facet",
+    "repo": "candygoogy/facet",
+    "description": "Screenshots and short screen recordings for Windows 11 with Snipping Tool's keys: markup, text recognition, a colour picker, pins, trimming and GIF export.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Snipping Tool"
+    ],
+    "license": "Apache-2.0",
+    "stars": 19,
+    "latestVersion": "v0.8.0",
+    "releasedAt": "2026-12-29T03:00:20Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "screen capture",
+      "screen recorder",
+      "annotation",
+      "ocr",
+      "color picker",
+      "qr code"
+    ],
+    "source": "https://rustyard.store/apps/facet/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "faro",
+    "name": "Faro",
+    "repo": "jhd3197/Faro",
+    "description": "Free, open-source file transfer and SSH client for Windows, macOS & Linux. Browse SFTP, FTP and S3, edit remote files, and preview directory syncs. An alternative to WinSCP, FileZilla and PuTTY.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "FileZilla",
+      "WinSCP",
+      "PuTTY",
+      "Termius"
+    ],
+    "license": "MIT",
+    "stars": 117,
+    "latestVersion": "v1.4.35",
+    "releasedAt": "2026-12-26T09:00:39Z",
+    "kind": "Desktop",
+    "rustPercent": 48,
+    "features": [],
+    "keywords": [
+      "sftp",
+      "ftp",
+      "s3",
+      "webdav",
+      "ssh",
+      "file transfer"
+    ],
+    "source": "https://rustyard.store/apps/faro/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "featherplay",
+    "name": "featherplay",
+    "repo": "candygoogy/featherplay",
+    "description": "A small native player for YouTube Music on Windows, with an experimental Linux build.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "YouTube Music"
+    ],
+    "license": "MIT",
+    "stars": 50,
+    "latestVersion": "v0.13.0",
+    "releasedAt": "2026-12-29T07:15:58Z",
+    "kind": "Desktop",
+    "rustPercent": 84,
+    "features": [],
+    "keywords": [],
+    "unofficial": "YouTube Music",
+    "source": "https://rustyard.store/apps/featherplay/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "fettle",
+    "name": "Fettle",
+    "repo": "fettle-page/fettle",
+    "description": "A check-up for Windows PCs, printed as a receipt you can read: plain-words verdicts on disks, battery, memory, Windows, startup apps, graphics, devices, crashes and network. It only reads and changes nothing.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v1.2.0",
+    "releasedAt": "2026-12-22T18:49:04Z",
+    "kind": "Desktop",
+    "rustPercent": 44,
+    "features": [],
+    "keywords": [
+      "hardware",
+      "diagnostics",
+      "pc health",
+      "ssd",
+      "smart",
+      "ram",
+      "blue screen",
+      "drivers",
+      "system information"
+    ],
+    "source": "https://rustyard.store/apps/fettle/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "fliq",
+    "name": "fliQ",
+    "repo": "regexbaba/fliQ",
+    "description": "Convert, compress and remove metadata from images in the right-click menu of Windows File Explorer. Works offline and keeps the originals.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-17T17:30:26Z",
+    "kind": "application",
+    "rustPercent": 73,
+    "features": [],
+    "keywords": [
+      "image converter",
+      "file converter",
+      "context menu",
+      "right-click",
+      "webp",
+      "exif",
+      "image compression"
+    ],
+    "source": "https://rustyard.store/apps/fliq/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "fluify",
+    "name": "Fluify",
+    "repo": "Heinrich23-1/fluify",
+    "description": "Lightweight player for your Spotify Premium account, with a native interface for Windows and Linux",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Spotify"
+    ],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.11.1",
+    "releasedAt": "2026-12-27T09:30:24Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "music",
+      "player",
+      "spotify",
+      "lyrics",
+      "crossfade",
+      "playlists",
+      "mini player"
+    ],
+    "unofficial": "Spotify",
+    "source": "https://rustyard.store/apps/fluify/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "folderfox",
+    "name": "FolderFox",
+    "repo": "kitsuneorg/folderfox",
+    "description": "«A fast native file manager for Windows and Linux",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "File Explorer"
+    ],
+    "license": "MIT",
+    "stars": 16,
+    "latestVersion": "v0.9.1",
+    "releasedAt": "2026-12-27T05:03:52Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "file-manager",
+      "explorer",
+      "gpui",
+      "dual-pane",
+      "quick-look",
+      "archives",
+      "sftp",
+      "webdav"
+    ],
+    "source": "https://rustyard.store/apps/folderfox/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "forge-orchestrator",
+    "name": "Forge Orchestrator",
+    "repo": "nxtg-ai/forge-orchestrator",
+    "description": "Coordinates tasks and file locks between coding agents, over MCP.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 169,
+    "latestVersion": "v1.9.1",
+    "releasedAt": "2026-12-28T10:08:40Z",
+    "kind": "application",
+    "rustPercent": 94,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/forge-orchestrator/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "freemux",
+    "name": "freemux",
+    "repo": "adam0307a/freemux",
+    "description": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server, CLI & TUI.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "tmux"
+    ],
+    "license": "MIT",
+    "stars": 198,
+    "latestVersion": "v0.5.3",
+    "releasedAt": "2026-12-22T17:13:16Z",
+    "kind": "Terminal",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "ai-agents",
+      "orchestrator",
+      "mcp",
+      "coding-agent",
+      "worktree"
+    ],
+    "source": "https://rustyard.store/apps/freemux/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "furtherance",
+    "name": "Furtherance",
+    "repo": "unobserved-io/Furtherance",
+    "description": "Tracks the time you spend on tasks, without tracking you.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 400,
+    "latestVersion": "26.7.0",
+    "releasedAt": "2026-02-15T06:32:34Z",
+    "kind": "Desktop",
+    "rustPercent": 85,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/furtherance/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "futureos",
+    "name": "FutureOS",
+    "repo": "futuregene/future-os",
+    "description": "An AI agent for the terminal, the desktop and chat apps.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 124,
+    "latestVersion": "v2.3.0",
+    "releasedAt": "2026-12-28T02:41:52Z",
+    "kind": "Desktop",
+    "rustPercent": 62,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/futureos/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "fzf-make",
+    "name": "fzf-make",
+    "repo": "kyu08/fzf-make",
+    "description": "Finds and runs make, npm, pnpm, yarn, just and task commands with a fuzzy search and a preview.",
+    "category": "development",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 312,
+    "latestVersion": "v0.76.0",
+    "releasedAt": "2026-10-22T11:05:41Z",
+    "kind": "application",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/fzf-make/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "gfiles",
+    "name": "GFiles",
+    "repo": "Musiker15/GFiles",
+    "description": "A fast file manager for Windows with tabs, previews, tags, cloud and SFTP connections, and folders with a password.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "File Explorer"
+    ],
+    "license": "MIT",
+    "stars": 3,
+    "latestVersion": "v0.3.0",
+    "releasedAt": "2026-12-29T01:57:35Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "file-manager",
+      "file-browser",
+      "tabs",
+      "tags",
+      "sftp",
+      "webdav",
+      "quick-look",
+      "archives"
+    ],
+    "source": "https://rustyard.store/apps/gfiles/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "gfold",
+    "name": "gfold",
+    "repo": "nickgerace/gfold",
+    "description": "Shows the state of all your Git repositories in one list.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 405,
+    "latestVersion": "2026.9.0",
+    "releasedAt": "2026-09-11T19:26:31Z",
+    "kind": "application",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/gfold/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ghostfm",
+    "name": "GhostFM",
+    "repo": "Walkoud/GhostFM",
+    "description": "Pauses your Windows music when a Valorant or Counter-Strike 2 round starts and resumes the exact same session when you die.",
+    "category": "games",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.2.3",
+    "releasedAt": "2026-12-27T19:44:27Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "valorant",
+      "cs2",
+      "counter-strike",
+      "spotify",
+      "music",
+      "audio",
+      "gsmtc",
+      "pause",
+      "media-control",
+      "fps",
+      "game-utility"
+    ],
+    "source": "https://rustyard.store/apps/ghostfm/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "giga-grabber",
+    "name": "Giga Grabber",
+    "repo": "chanderlud/giga-grabber",
+    "description": "Downloads files and folders from MEGA links. MEGA's own download limits still apply.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 187,
+    "latestVersion": "v1.5.2",
+    "releasedAt": "2026-12-25T10:15:33Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [],
+    "unofficial": "MEGA",
+    "source": "https://rustyard.store/apps/giga-grabber/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "glint",
+    "name": "Glint",
+    "repo": "shadijhade/glint",
+    "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 774,
+    "latestVersion": "v1.1.0",
+    "releasedAt": "2026-12-28T15:08:52Z",
+    "kind": "Desktop",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "manager",
+      "preview",
+      "rename",
+      "tags",
+      "themes",
+      "plugins"
+    ],
+    "source": "https://rustyard.store/apps/glint/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "gravecord",
+    "name": "gravecord",
+    "repo": "LoreanXavier/gravecord",
+    "description": "A native Discord client for Windows, without a web browser inside, with Vencord and Equicord plugins built in.",
+    "category": "social",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Discord"
+    ],
+    "license": "GPL-3.0",
+    "stars": 301,
+    "latestVersion": "v0.7.1",
+    "releasedAt": "2026-12-27T19:10:41Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "unofficial": "Discord",
+    "source": "https://rustyard.store/apps/gravecord/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "gronx",
+    "name": "gronx",
+    "repo": "GabrielMatozo/gronx",
+    "description": "A Rust port of gron: flatten JSON into greppable assignments and rebuild it with --ungron.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "gron"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.4.5",
+    "releasedAt": "2026-12-24T03:37:16Z",
+    "kind": "Terminal",
+    "rustPercent": 82,
+    "features": [],
+    "keywords": [
+      "json",
+      "grep",
+      "flatten",
+      "ungron"
+    ],
+    "source": "https://rustyard.store/apps/gronx/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hark",
+    "name": "hark",
+    "repo": "junaydirfan/hark",
+    "description": "Lean terminal podcast player: open RSS podcasts, in-process audio, nothing running while idle",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Pocket Casts",
+      "Apple Podcasts"
+    ],
+    "license": "Apache-2.0",
+    "stars": 1,
+    "latestVersion": "v0.1.11",
+    "releasedAt": "2026-12-25T17:03:51Z",
+    "kind": "Terminal",
+    "rustPercent": 88,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/hark/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hollerboard",
+    "name": "Hollerboard",
+    "repo": "Tsprnay/hollerboard",
+    "description": "A soundboard for voice chat. Press a key, everyone hears it.",
+    "category": "social",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Soundpad"
+    ],
+    "license": "Apache-2.0",
+    "stars": 2,
+    "latestVersion": "v0.1.4",
+    "releasedAt": "2026-12-27T20:21:23Z",
+    "kind": "Desktop",
+    "rustPercent": 91,
+    "features": [],
+    "keywords": [
+      "soundpad",
+      "sound effects",
+      "microphone",
+      "discord",
+      "hotkeys",
+      "memes",
+      "audio"
+    ],
+    "source": "https://rustyard.store/apps/hollerboard/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "honeydew",
+    "name": "Honeydew",
+    "repo": "daijro/honeydew",
+    "description": "A Rust music studio for composing, arranging, recording and mixing music.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 313,
+    "latestVersion": "v0.5.6",
+    "releasedAt": "2026-12-01T23:43:56Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "music production",
+      "DAW",
+      "audio",
+      "MIDI",
+      "synthesizer",
+      "FL Studio Mobile"
+    ],
+    "source": "https://rustyard.store/apps/honeydew/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "http",
+    "name": "http",
+    "repo": "thecoshman/http",
+    "description": "A small HTTP server for sharing a folder from the command line. Its command is httplz.",
+    "category": "server",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 495,
+    "latestVersion": "v2.6.0",
+    "releasedAt": "2026-07-24T19:42:28Z",
+    "kind": "Terminal",
+    "rustPercent": 91,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/http/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hud",
+    "name": "hud",
+    "repo": "cong-or/hud",
+    "description": "Finds code that blocks Tokio worker threads, with eBPF and without changes to your program.",
+    "category": "development",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 199,
+    "latestVersion": "v0.5.3",
+    "releasedAt": "2026-04-20T19:40:17Z",
+    "kind": "application",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/hud/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hyperbox",
+    "name": "Hyperbox",
+    "repo": "daedlock/hyperbox",
+    "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 2621,
+    "latestVersion": "v0.1.87",
+    "releasedAt": "2026-12-28T23:22:08Z",
+    "kind": "Desktop",
+    "rustPercent": 57,
+    "features": [],
+    "keywords": [
+      "email",
+      "mail",
+      "calendar",
+      "imap",
+      "jmap"
+    ],
+    "source": "https://rustyard.store/apps/hyperbox/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hyperlink",
+    "name": "hyperlink",
+    "repo": "untitaker/hyperlink",
+    "description": "Checks the links in a built website, made for CI.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 231,
+    "latestVersion": "0.3.2",
+    "releasedAt": "2026-06-27T22:50:59Z",
+    "kind": "application",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/hyperlink/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "hyperspeedcube",
+    "name": "Hyperspeedcube",
+    "repo": "HactarCE/Hyperspeedcube",
+    "description": "A simulator for 3D and 4D Rubik's cubes and other twisty puzzles.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 144,
+    "latestVersion": "v1.0.12",
+    "releasedAt": "2026-11-14T02:52:15Z",
+    "kind": "Desktop",
+    "rustPercent": 90,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/hyperspeedcube/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "kanban",
+    "name": "kanban",
+    "repo": "kanban-rs/kanban",
+    "description": "Kanban boards in the terminal.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 204,
+    "latestVersion": "v0.14.1",
+    "releasedAt": "2026-12-26T22:35:40Z",
+    "kind": "Terminal",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/kanban/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "klirr",
+    "name": "klirr",
+    "repo": "Sajjon/klirr",
+    "description": "Creates PDF invoices for services and expenses from the command line.",
+    "category": "productivity",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 148,
+    "latestVersion": "v0.2.15",
+    "releasedAt": "2026-06-01T20:02:58Z",
+    "kind": "Terminal",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/klirr/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "koma-1",
+    "name": "Koma-1",
+    "repo": "Nukvah/Koma-1",
+    "description": "A self-hosted server for manga, comics and books that you read in the browser on a computer, tablet or phone.",
+    "category": "server",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Komga",
+      "Kavita"
+    ],
+    "license": "Apache-2.0",
+    "stars": 1,
+    "latestVersion": "v1.0.1",
+    "releasedAt": "2026-12-22T17:37:03Z",
+    "kind": "Desktop",
+    "rustPercent": 89,
+    "features": [],
+    "keywords": [
+      "ebooks",
+      "comic reader",
+      "epub",
+      "cbz",
+      "cbr",
+      "media server"
+    ],
+    "source": "https://rustyard.store/apps/koma-1/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "kwant",
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "description": "Your own team of AI bots in one self-hosted binary: spaces, every account you have, handoffs, approvals and routines. Open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI dots. Rust + React.",
+    "category": "server",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Grok Bot",
+      "Claude Duet",
+      "OpenAI Dots"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 752,
+    "latestVersion": "mac-v0.12.46",
+    "releasedAt": "2026-12-28T23:33:15Z",
+    "kind": "application",
+    "rustPercent": 52,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/kwant/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lemmeknow",
+    "name": "Lemmeknow",
+    "repo": "swanandx/lemmeknow",
+    "description": "A CLI tool for identifying mysterious strings and analyzing text or files, including forensic indicators.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1134,
+    "latestVersion": "v0.8.0",
+    "releasedAt": "2023-05-20T12:45:03Z",
+    "kind": "Terminal",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "cli",
+      "cybersecurity",
+      "forensics",
+      "regex",
+      "string-identification",
+      "text-analysis"
+    ],
+    "source": "https://rustyard.store/apps/lemmeknow/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "leopardwm",
+    "name": "LeopardWM",
+    "repo": "jcardama/LeopardWM",
+    "description": "A tiling window manager for Windows",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "FancyZones"
+    ],
+    "license": "GPL-3.0",
+    "stars": 492,
+    "latestVersion": "v0.4.7",
+    "releasedAt": "2026-12-28T01:42:11Z",
+    "kind": "application",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "tiling",
+      "window-manager",
+      "niri",
+      "scrolling"
+    ],
+    "source": "https://rustyard.store/apps/leopardwm/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "leviosa-software",
+    "name": "Leviosa Software",
+    "repo": "i1Zeus/leviosa-software",
+    "description": "Small Windows app to control your microphone: mute shortcut, on-screen muted badge, volume lock and mic test. Written in Rust.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 0,
+    "latestVersion": "v1.5.2",
+    "releasedAt": "2026-12-23T22:23:29Z",
+    "kind": "Desktop",
+    "rustPercent": 67,
+    "features": [],
+    "keywords": [
+      "mute",
+      "mic",
+      "push to talk",
+      "mute hotkey",
+      "mic test"
+    ],
+    "source": "https://rustyard.store/apps/leviosa-software/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "linefault",
+    "name": "LineFault",
+    "repo": "ddsha441981/linefault",
+    "description": "A diagnostic engine and compiler plugin for Rust that detects high-confidence false sharing, cache-line contention, and memory alignment bottlenecks in concurrent systems using MIR-based analysis.",
+    "category": "development",
+    "platforms": [],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 1,
+    "latestVersion": "v0.6.5",
+    "releasedAt": "2026-12-23T17:25:34Z",
+    "kind": "library",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [
+      "linter",
+      "dylint",
+      "atomic",
+      "memory-ordering",
+      "static-analysis",
+      "cache-layout"
+    ],
+    "source": "https://rustyard.store/apps/linefault/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "liquify",
+    "name": "Liquify",
+    "repo": "Abbas-AG/liquify",
+    "description": "Your music and Spotify, in liquid glass. A native Linux music player (Rust + Slint) — one-line install on any distro.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Spotify",
+      "YouTube Music"
+    ],
+    "license": "MIT",
+    "stars": 6,
+    "latestVersion": "frozen-v0.8.0",
+    "releasedAt": "2026-12-29T13:56:01Z",
+    "kind": "Desktop",
+    "rustPercent": 65,
+    "features": [],
+    "keywords": [
+      "music",
+      "player",
+      "spotify",
+      "youtube-music",
+      "lyrics",
+      "equalizer",
+      "offline",
+      "mp3"
+    ],
+    "unofficial": "Spotify and YouTube Music",
+    "source": "https://rustyard.store/apps/liquify/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lite-play",
+    "name": "LitePlay",
+    "repo": "Ahmad-Ali-AK/LitePlay",
+    "description": "<1 MB feature rich media player alternative wit beautiful themes",
+    "category": "media",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 1,
+    "latestVersion": "v4.1.0",
+    "releasedAt": "2026-12-28T14:07:18Z",
+    "kind": "application",
+    "rustPercent": 65,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/lite-play/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "llmserve",
+    "name": "llmserve",
+    "repo": "AlexsJones/llmserve",
+    "description": "Picks a local language model and a backend in the terminal, and serves it.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 445,
+    "latestVersion": "v0.0.11",
+    "releasedAt": "2026-12-15T20:53:36Z",
+    "kind": "Terminal",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/llmserve/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "localcast",
+    "name": "LocalCast",
+    "repo": "oguzkaganeren/linux-local-cast",
+    "description": "Zero-internet local network screen and audio mirroring from Linux (Wayland/PipeWire) to Android TV, tablets, and phones.",
+    "category": "productivity",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v2.1.1",
+    "releasedAt": "2026-12-20T11:11:42Z",
+    "kind": "Desktop",
+    "rustPercent": 75,
+    "features": [],
+    "keywords": [
+      "screen-mirroring",
+      "screencast",
+      "android-tv",
+      "wayland",
+      "pipewire",
+      "lan",
+      "gstreamer",
+      "linux"
+    ],
+    "source": "https://rustyard.store/apps/localcast/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lockdot",
+    "name": "Lockdot",
+    "repo": "saikatnjm/Lockdot",
+    "description": "Lock any app on your computer like on your phone: PIN, pattern, password or fingerprint. Free, offline.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 4,
+    "latestVersion": "v0.3.2",
+    "releasedAt": "2026-12-21T09:11:28Z",
+    "kind": "Desktop",
+    "rustPercent": 55,
+    "features": [],
+    "keywords": [
+      "app lock",
+      "applock",
+      "lock apps",
+      "pin",
+      "privacy",
+      "guest",
+      "parental"
+    ],
+    "source": "https://rustyard.store/apps/lockdot/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lumenrgb",
+    "name": "LumenRGB",
+    "repo": "HANDOFLORDD/lumenrgb",
+    "description": "Pure-Rust SignalRGB alternative for Windows supporting 708+ RGB devices, 4 DDR4/DDR5 SMBus RAM families via PawnIO, and Windows Dynamic Lighting at ~2-5 MB tray RAM.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "SignalRGB"
+    ],
+    "license": "GPL-3.0",
+    "stars": 0,
+    "latestVersion": "v2.0.1",
+    "releasedAt": "2026-12-26T23:58:11Z",
+    "kind": "Desktop",
+    "rustPercent": 81,
+    "features": [],
+    "keywords": [
+      "rgb",
+      "signalrgb",
+      "openrgb",
+      "lighting",
+      "argb",
+      "led",
+      "icue",
+      "aura",
+      "mystic-light",
+      "razer",
+      "pawnio",
+      "oled"
+    ],
+    "source": "https://rustyard.store/apps/lumenrgb/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lumiere",
+    "name": "Lumiere",
+    "repo": "aduverger/lumiere",
+    "description": "Side-by-side terminal diff viewer with live two-way review threads for coding agents (Claude Code, Codex, OpenCode, Pi), Git, Jujutsu, and GitHub PRs.",
+    "category": "development",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 55,
+    "latestVersion": "v0.4.11",
+    "releasedAt": "2026-12-25T16:30:50Z",
+    "kind": "Terminal",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [
+      "diff",
+      "code review",
+      "git",
+      "jujutsu",
+      "claude code",
+      "codex"
+    ],
+    "source": "https://rustyard.store/apps/lumiere/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "lwe",
+    "name": "LWE",
+    "repo": "YangYuS8/lwe",
+    "description": "Browses and applies Wallpaper Engine wallpapers on Linux. Needs Wallpaper Engine on Steam, and a Steam Web API key to browse the Workshop.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 146,
+    "latestVersion": "v0.9.11",
+    "releasedAt": "2026-10-08T07:07:38Z",
+    "kind": "Desktop",
+    "rustPercent": 76,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/lwe/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "madify",
+    "name": "Madify",
+    "repo": "madriztra/Madify-Source",
+    "description": "A lightweight web browser for Windows 10 and 11 with a native Rust interface, WebView2 rendering, encrypted DNS and self-closing private tabs.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 23,
+    "latestVersion": null,
+    "releasedAt": null,
+    "kind": "Desktop",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "adblock",
+      "chromium",
+      "privacy"
+    ],
+    "source": "https://rustyard.store/apps/madify/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "maia",
+    "name": "Maia",
+    "repo": "yappologistic/Maia",
+    "description": "A fast, keyboard-first file manager for Linux, written in Rust with egui. One binary of under 8 MB, drawn on the GPU, with split panels, tabs, live filtering, previews and background file operations.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Nautilus",
+      "Dolphin"
+    ],
+    "license": "GPL-3.0",
+    "stars": 187,
+    "latestVersion": "v0.8.2",
+    "releasedAt": "2026-12-29T14:13:57Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "file-manager",
+      "file manager",
+      "dual-pane",
+      "split panes",
+      "egui",
+      "nautilus",
+      "dolphin"
+    ],
+    "source": "https://rustyard.store/apps/maia/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "maki",
+    "name": "maki",
+    "repo": "tontinton/maki",
+    "description": "An efficient AI coding agent extendable by neovim-like Lua plugins, with a TUI and a single Rust binary.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Claude Code",
+      "Codex CLI"
+    ],
+    "license": "MIT",
+    "stars": 1710,
+    "latestVersion": "v0.8.3",
+    "releasedAt": "2026-12-26T22:26:37Z",
+    "kind": "Terminal",
+    "rustPercent": 89,
+    "features": [
+      {
+        "id": "terminal-images",
+        "name": "Images in the terminal",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "themes",
+        "name": "Themes",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "tui",
+        "name": "Terminal interface",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "ai-assistant",
+        "name": "AI assistant",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "local-models",
+        "name": "Local AI models",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "bring-your-own-key",
+        "name": "Your own AI key",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "mcp",
+        "name": "MCP support",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "headless",
+        "name": "Headless mode",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "sandboxing",
+        "name": "Sandboxing",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "plugins",
+        "name": "Plugins",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "scripting",
+        "name": "Scripting",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "config-file",
+        "name": "Config file",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "auto-update",
+        "name": "Updates itself",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/maki/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "masstin",
+    "name": "masstin",
+    "repo": "jupyterj0nes/masstin",
+    "description": "Builds a timeline of logins between computers from Windows, Linux and macOS logs.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "AGPL-3.0",
+    "stars": 156,
+    "latestVersion": "v1.5.3",
+    "releasedAt": "2026-12-19T02:02:53Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/masstin/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "media-donkey",
+    "name": "Media Donkey",
+    "repo": "Spikesme/media_donkey",
+    "description": "a Media Player alternative with Features",
+    "category": "data",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "MediaMonkey",
+      "Windows Media Player"
+    ],
+    "license": "GPL-3.0",
+    "stars": 3,
+    "latestVersion": "v0.2.2",
+    "releasedAt": "2026-12-23T19:20:18Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "mp3",
+      "id3",
+      "tag editor",
+      "duplicate finder",
+      "music library",
+      "cd ripper",
+      "musicbrainz"
+    ],
+    "source": "https://rustyard.store/apps/media-donkey/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "mezzotint",
+    "name": "Mezzotint",
+    "repo": "TerrorSquad/mezzotint",
+    "description": "A private, native gallery app: browse, view, organise and download image galleries, with an optionally encrypted library and offline search by look.",
+    "category": "productivity",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 44,
+    "latestVersion": "v0.16.0",
+    "releasedAt": "2026-12-20T13:32:47Z",
+    "kind": "Desktop",
+    "rustPercent": 93,
+    "features": [],
+    "keywords": [
+      "photo manager",
+      "photos",
+      "pictures",
+      "image viewer",
+      "slideshow",
+      "gallery downloader",
+      "duplicate finder",
+      "jpeg xl"
+    ],
+    "source": "https://rustyard.store/apps/mezzotint/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "miniter",
+    "name": "Miniter",
+    "repo": "mlm-games/Miniter",
+    "description": "A video editor for trimming and joining clips.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 104,
+    "latestVersion": "0.10.7",
+    "releasedAt": "2026-12-09T16:24:19Z",
+    "kind": "Desktop",
+    "rustPercent": 51,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/miniter/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "mioclip",
+    "name": "MioClip",
+    "repo": "mioclip/mioclip",
+    "description": "Native Windows selection toolbar bringing the PopClip workflow with QuickJS extensions and declarative capture rules.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos"
+    ],
+    "replaces": [
+      "PopClip"
+    ],
+    "license": "GPL-3.0",
+    "stars": 179,
+    "latestVersion": "v0.6.0",
+    "releasedAt": "2026-12-28T08:16:24Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "snipdo",
+      "context-menu",
+      "translate",
+      "search",
+      "snippets",
+      "text-actions",
+      "direct2d"
+    ],
+    "source": "https://rustyard.store/apps/mioclip/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "modelcraft",
+    "name": "ModelCraft",
+    "repo": "Felzow47/ModelCraft",
+    "description": "ModelCraft The ultimate 3D Viewer : A native, lightweight, instant viewer",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 13,
+    "latestVersion": "v0.4.33",
+    "releasedAt": "2026-12-29T01:00:05Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [
+      "cad",
+      "solidworks",
+      "step",
+      "revit",
+      "ifc",
+      "stl"
+    ],
+    "source": "https://rustyard.store/apps/modelcraft/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "mongolian-wind",
+    "name": "Mongolian Wind",
+    "repo": "wawe-llc/mn-adv",
+    "description": "Playable Chapters 1-2 demo of Mongolian Wind: Chongzheng Academy, a multilingual historical visual novel powered by the open-source mn-adv Rust/Bevy engine with native vertical Traditional Mongolian typography.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 2,
+    "latestVersion": "v0.2.0",
+    "releasedAt": "2026-12-26T11:02:07Z",
+    "kind": "Desktop",
+    "rustPercent": 46,
+    "features": [],
+    "keywords": [
+      "visual-novel",
+      "adv",
+      "bevy",
+      "mongolian",
+      "story",
+      "game-engine"
+    ],
+    "source": "https://rustyard.store/apps/mongolian-wind/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "monthly-close-control-plane",
+    "name": "monthly-close-control-plane",
+    "repo": "ryanduguid/accounting-review-pipeline",
+    "description": "Deterministic month-end close checks on Xero trial-balance exports, exception packs for human sign-off, MCP server and verified installers.",
+    "category": "productivity",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "latestVersion": "monthly-close-control-plane-v2.2.0",
+    "releasedAt": "2026-12-29T00:08:07Z",
+    "kind": "application",
+    "rustPercent": 37,
+    "features": [],
+    "keywords": [
+      "accounting",
+      "reconciliation",
+      "ledger",
+      "audit",
+      "workpapers",
+      "finance",
+      "bookkeeping",
+      "cli",
+      "compliance",
+      "variance"
+    ],
+    "source": "https://rustyard.store/apps/monthly-close-control-plane/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "movo",
+    "name": "Movo",
+    "repo": "web-revizor/movo",
+    "description": "Offline voice typing and push-to-talk dictation for Windows: hold a key, speak, and the text appears at the cursor. Speech to text in English, Ukrainian and Russian, plus call transcription with speakers.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Wispr Flow",
+      "Otter.ai"
+    ],
+    "license": "GPL-3.0",
+    "stars": 8,
+    "latestVersion": "v1.6.0",
+    "releasedAt": "2026-12-28T11:05:18Z",
+    "kind": "Desktop",
+    "rustPercent": 72,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/movo/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "nettle",
+    "name": "Nettle",
+    "repo": "hasi98/nettle",
+    "description": "Open-source Windows and Linux network monitor, per-app firewall, bandwidth limiter, data usage tracker, and local device scanner.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "GlassWire",
+      "NetLimiter"
+    ],
+    "license": "GPL-3.0",
+    "stars": 9,
+    "latestVersion": "v1.6.0",
+    "releasedAt": "2026-12-29T10:00:07Z",
+    "kind": "Desktop",
+    "rustPercent": 61,
+    "features": [],
+    "keywords": [
+      "firewall",
+      "bandwidth",
+      "network monitor",
+      "data usage"
+    ],
+    "source": "https://rustyard.store/apps/nettle/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "nexq",
+    "name": "NexQ",
+    "repo": "naxhq/NexQ",
+    "description": "Open-source AI meeting assistant for Windows, with macOS and Linux betas. Transcribes both sides of a call live and answers from your own notes, with local models or the AI you already use.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Otter.ai"
+    ],
+    "license": "MIT",
+    "stars": 251,
+    "latestVersion": "v3.10.0",
+    "releasedAt": "2026-12-24T14:36:26Z",
+    "kind": "Desktop",
+    "rustPercent": 48,
+    "features": [],
+    "keywords": [
+      "meeting notes",
+      "transcription",
+      "speech to text",
+      "live captions",
+      "interview",
+      "whisper",
+      "ollama"
+    ],
+    "source": "https://rustyard.store/apps/nexq/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "nginr",
+    "name": "nginr",
+    "repo": "svviitzerland/nginr",
+    "description": "An extremely fast web server, reverse proxy, load balancer and AI gateway, all in one. Written in Rust.",
+    "category": "server",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "nginx",
+      "Caddy",
+      "LiteLLM",
+      "ngrok"
+    ],
+    "license": "Apache-2.0",
+    "stars": 53,
+    "latestVersion": "v0.7.3",
+    "releasedAt": "2026-12-26T18:22:32Z",
+    "kind": "application",
+    "rustPercent": 83,
+    "features": [],
+    "keywords": [
+      "reverse proxy",
+      "web server",
+      "load balancer",
+      "https",
+      "tls",
+      "http3",
+      "waf",
+      "ai gateway",
+      "llm gateway",
+      "tunnel"
+    ],
+    "source": "https://rustyard.store/apps/nginr/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "niri",
+    "name": "niri",
+    "repo": "niri-wm/niri",
+    "description": "A scrollable-tiling Wayland compositor.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [
+      "i3"
+    ],
+    "license": "GPL-3.0",
+    "stars": 29792,
+    "latestVersion": "v26.12",
+    "releasedAt": "2026-12-29T13:41:35Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/niri/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "nmrs",
+    "name": "nmrs",
+    "repo": "freedesktop-rs/nmrs",
+    "description": "A Rust library for managing NetworkManager connections over D-Bus.",
+    "category": "development",
+    "platforms": [],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 341,
+    "latestVersion": "nmrs-v3.5.13",
+    "releasedAt": "2026-11-18T23:11:24Z",
+    "kind": "library",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/nmrs/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "nmrs-gui",
+    "name": "nmrs-gui",
+    "repo": "freedesktop-rs/nmrs-gui",
+    "description": "Wayland friendly Rust frontend for NetworkManager.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [
+      "NetworkManager applet"
+    ],
+    "license": "MIT",
+    "stars": 91,
+    "latestVersion": "v2.3.0",
+    "releasedAt": "2026-11-29T04:16:38Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/nmrs-gui/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "noura",
+    "name": "Noura",
+    "repo": "lobbystack/noura",
+    "description": "Local-first workspace that stores notes, tasks, projects, calendar events, transcripts, and AI agents as plain Markdown files in one folder.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Obsidian",
+      "Notion",
+      "OpenClaw"
+    ],
+    "license": "MIT",
+    "stars": 214,
+    "latestVersion": "v0.8.1",
+    "releasedAt": "2026-12-27T17:12:45Z",
+    "kind": "Desktop",
+    "rustPercent": 87,
+    "features": [],
+    "keywords": [
+      "dictation",
+      "transcription",
+      "orbs",
+      "mcp",
+      "plugins",
+      "e2ee",
+      "sync",
+      "ollama",
+      "knowledge-base",
+      "pkm",
+      "second-brain",
+      "meeting-notes"
+    ],
+    "source": "https://rustyard.store/apps/noura/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "obs-lite",
+    "name": "Tinycorder",
+    "repo": "25Dark25/Tinycorder",
+    "description": "Lightweight screen recorder: H.264 to MP4, desktop audio and microphone, webcam overlay, replay buffer and global hotkeys.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "OBS Studio"
+    ],
+    "license": "MIT",
+    "stars": 962,
+    "latestVersion": "v1.4.0",
+    "releasedAt": "2026-12-27T14:34:54Z",
+    "kind": "Desktop",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "screen recorder",
+      "screen recording",
+      "screen capture",
+      "replay buffer"
+    ],
+    "source": "https://rustyard.store/apps/obs-lite/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ols",
+    "name": "OLS",
+    "repo": "kz370/OpenLocalServer",
+    "description": "Free, open-source local dev environment for Windows: runtimes, sites, databases, trusted HTTPS, Docker, MCP server",
+    "category": "development",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 39,
+    "latestVersion": "v2.17.0",
+    "releasedAt": "2026-12-26T08:17:55Z",
+    "kind": "Desktop",
+    "rustPercent": 60,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/ols/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "onyx",
+    "name": "RustyNotch",
+    "repo": "HANDOFLORDD/rustynotch",
+    "description": "RustyNotch (Public Beta, formerly Onyx) — Ultra-lightweight Pure-Rust Dynamic Island & Desktop Notch for Windows 11 (~1.9 MB, ~15 MB RAM, 60-360Hz Direct2D). Media, Quick Controls, Per-App Audio Mixer, File Shelf, Focus & Live Multi-Sport Scores (GPL-3.0)",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Droppy"
+    ],
+    "license": "GPL-3.0",
+    "stars": 2,
+    "latestVersion": "v5.0.0",
+    "releasedAt": "2026-12-26T23:25:45Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [
+      {
+        "id": "gpu-rendering",
+        "name": "GPU rendering",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "themes",
+        "name": "Themes",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "tabs",
+        "name": "Tabs",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "config-file",
+        "name": "Config file",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "works-offline",
+        "name": "Works offline",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-account",
+        "name": "Works without an account",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-telemetry",
+        "name": "Telemetry-free",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "onyx",
+      "dynamic-island",
+      "notchnook",
+      "boring-notch",
+      "eartrumpet",
+      "dropover",
+      "wasapi",
+      "oled",
+      "system-monitor",
+      "clipboard",
+      "media-overlay",
+      "focus-timer"
+    ],
+    "source": "https://rustyard.store/apps/onyx/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "opencombat",
+    "name": "Open Combat",
+    "repo": "buxx/OpenCombat",
+    "description": "A real-time tactics game set in World War II.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 130,
+    "latestVersion": "v0.18.1",
+    "releasedAt": "2026-12-29T10:08:35Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/opencombat/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "openecraft",
+    "name": "OpenECraft",
+    "repo": "nilres/OpenECraft",
+    "description": "Electrical CAD for control panels and machines: schematics, live reports and panel layout in 3D, with a command line and an MCP server for AI agents.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "EPLAN Electric P8",
+      "EPLAN Pro Panel",
+      "AutoCAD Electrical",
+      "SEE Electrical",
+      "WSCAD",
+      "E3.series",
+      "SOLIDWORKS Electrical",
+      "PC|SCHEMATIC Automation",
+      "ProfiCAD",
+      "QElectroTech",
+      "KanzonasCAD"
+    ],
+    "license": "Apache-2.0",
+    "stars": 306,
+    "latestVersion": "v0.1.8",
+    "releasedAt": "2026-12-28T21:08:20Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [
+      {
+        "id": "localization",
+        "name": "Translated interface",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "pdf",
+        "name": "PDF",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "ai-assistant",
+        "name": "AI assistant",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "bring-your-own-key",
+        "name": "Your own AI key",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "mcp",
+        "name": "MCP support",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "plugins",
+        "name": "Plugins",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "webassembly",
+        "name": "WebAssembly",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "collaboration",
+        "name": "Real-time collaboration",
+        "state": "partial",
+        "os": []
+      },
+      {
+        "id": "auto-update",
+        "name": "Updates itself",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "electrical cad",
+      "ecad",
+      "electrical engineering",
+      "wiring diagram",
+      "control panel",
+      "control cabinet",
+      "panel layout",
+      "plc",
+      "iec 60617",
+      "terminal diagram",
+      "wire harness",
+      "single-line diagram"
+    ],
+    "source": "https://rustyard.store/apps/openecraft/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "openmeters",
+    "name": "OpenMeters",
+    "repo": "httpsworldview/openmeters",
+    "description": "Audio meters for Linux, such as loudness, spectrum and stereo.",
+    "category": "productivity",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 257,
+    "latestVersion": "v1.21.1",
+    "releasedAt": "2026-12-28T22:18:47Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/openmeters/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "opennow",
+    "name": "OpenNOW",
+    "repo": "OpenCloudGaming/OpenNOW",
+    "description": "An open-source desktop client for streaming games through GeForce NOW.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 3739,
+    "latestVersion": "v1.0.8",
+    "releasedAt": "2026-12-17T02:07:42Z",
+    "kind": "Desktop",
+    "rustPercent": 54,
+    "features": [],
+    "keywords": [
+      "cloud gaming",
+      "game streaming",
+      "GeForce NOW",
+      "game library",
+      "Steam Deck",
+      "NVIDIA"
+    ],
+    "unofficial": "GeForce NOW",
+    "source": "https://rustyard.store/apps/opennow/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "openrgb-ruler",
+    "name": "OpenRGB Ruler",
+    "repo": "oguzkaganeren/openrgb-ruler",
+    "description": "Automated RGB lighting control rules for OpenRGB with a GPU-accelerated Rust and GPUI Kit desktop interface.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 2,
+    "latestVersion": "v3.3.2",
+    "releasedAt": "2026-12-20T10:59:37Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "openrgb",
+      "rgb",
+      "lighting",
+      "automation",
+      "rules",
+      "led",
+      "linux",
+      "gpui"
+    ],
+    "source": "https://rustyard.store/apps/openrgb-ruler/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "osvj",
+    "name": "OSVJ",
+    "repo": "byKarpe/OSVJ",
+    "description": "Mezclador audiovisual VJ en directo con motor Rust (wgpu, DXV3, audio, MIDI/OSC/DMX) e interfaz Tauri + Svelte, mapeo de salidas y consola LightShow DMX.",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.12.0",
+    "releasedAt": "2026-12-29T00:32:23Z",
+    "kind": "Desktop",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [
+      "vj",
+      "video mixer",
+      "live visuals",
+      "dxv",
+      "dmx",
+      "lightshow",
+      "projection mapping",
+      "midi",
+      "osc"
+    ],
+    "source": "https://rustyard.store/apps/osvj/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "palisades",
+    "name": "Palisades",
+    "repo": "Walkoud/Palisades",
+    "description": "Windows desktop customization suite written in Rust: shortcut containers and edge curtains, Android-style folder portals, desktop gadgets, a taskbar Now Playing bar, a Dynamic Island, procedural Ambient scenes, macros and themes.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Rainmeter",
+      "Wallpaper Engine",
+      "Lively Wallpaper"
+    ],
+    "license": "MIT",
+    "stars": 8,
+    "latestVersion": "rust-v0.3.46",
+    "releasedAt": "2026-12-28T17:19:47Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "desktop",
+      "desktop customization",
+      "widgets",
+      "shortcuts",
+      "taskbar",
+      "now playing",
+      "ambient",
+      "macros",
+      "windows"
+    ],
+    "source": "https://rustyard.store/apps/palisades/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "papermoth",
+    "name": "Papermoth",
+    "repo": "CosmicSharts/Papermoth",
+    "description": "A free PDF editor with no account and nothing uploaded. Edit text and pictures, fill in and make forms, sign, comment, combine, compare, scan and recognize text, with classic menus and small toolbars.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Adobe Acrobat"
+    ],
+    "license": "Apache-2.0",
+    "stars": 14,
+    "latestVersion": "v0.1.3",
+    "releasedAt": "2026-12-29T12:41:04Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "pdf editor",
+      "ocr",
+      "scanner",
+      "e-signature",
+      "redaction",
+      "merge pdf",
+      "split pdf",
+      "pdf forms",
+      "egui"
+    ],
+    "source": "https://rustyard.store/apps/papermoth/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "phonto",
+    "name": "phonto",
+    "repo": "museslabs/phonto",
+    "description": "Plays a video as the wallpaper on macOS and Wayland desktops, on the GPU.",
+    "category": "system",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 454,
+    "latestVersion": "v0.6.0",
+    "releasedAt": "2026-12-11T11:33:23Z",
+    "kind": "application",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/phonto/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "photoloft",
+    "name": "Photoloft",
+    "repo": "saikatnjm/photoloft",
+    "description": "Your photos, at home on your computer: a fast, private photo organizer in the spirit of Picasa. Free, offline, native Rust.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Picasa"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.3.0",
+    "releasedAt": "2026-12-29T07:40:38Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "photos",
+      "photo organizer",
+      "photo viewer",
+      "gallery",
+      "google photos",
+      "image editor",
+      "photo backup",
+      "duplicate photos"
+    ],
+    "source": "https://rustyard.store/apps/photoloft/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "pleco",
+    "name": "Pleco",
+    "repo": "pleco-rs/Pleco",
+    "description": "UCI-compatible chess engine and Rust chess library derived from Stockfish.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 438,
+    "latestVersion": "0.1.6",
+    "releasedAt": "2019-04-29T06:43:52Z",
+    "kind": "application",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "chess",
+      "chess-engine",
+      "uci",
+      "stockfish",
+      "board",
+      "ai"
+    ],
+    "source": "https://rustyard.store/apps/pleco/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "plutarchpages",
+    "name": "PlutarchPages",
+    "repo": "yungSNAT/PlutarchPages",
+    "description": "Offline Rust PDF redaction, OCR, inspection and editing CLI and desktop toolkit with zero-leak verification and attested builds",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Adobe Acrobat"
+    ],
+    "license": null,
+    "stars": 10,
+    "latestVersion": "v0.24.6",
+    "releasedAt": "2026-12-29T00:13:50Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "pdf",
+      "pdf-editor",
+      "pdf-reader",
+      "redaction",
+      "ocr",
+      "pdfcraft",
+      "documents"
+    ],
+    "source": "https://rustyard.store/apps/plutarchpages/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "prism-launcher-rust",
+    "name": "Prism Launcher (Rust)",
+    "repo": "Visagan2007/PrismLauncher-Rust",
+    "description": "Independent Rust reimplementation of Prism Launcher for managing Minecraft: Java Edition instances, mods, modpacks, mod loaders and accounts.",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Prism Launcher",
+      "Minecraft"
+    ],
+    "license": "GPL-3.0",
+    "stars": 46,
+    "latestVersion": "v0.9.0",
+    "releasedAt": "2026-12-27T11:08:21Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "minecraft launcher",
+      "modrinth",
+      "curseforge",
+      "multimc"
+    ],
+    "source": "https://rustyard.store/apps/prism-launcher-rust/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "proto",
+    "name": "proto",
+    "repo": "moonrepo/proto",
+    "description": "A pluggable multi-language version manager.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1476,
+    "latestVersion": "v0.65.3",
+    "releasedAt": "2026-12-29T01:01:35Z",
+    "kind": "application",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/proto/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ptags",
+    "name": "ptags",
+    "repo": "dalance/ptags",
+    "description": "Runs Universal Ctags in parallel for a Git repository. Needs ctags.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 143,
+    "latestVersion": "v0.3.5",
+    "releasedAt": "2023-10-25T08:23:55Z",
+    "kind": "application",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/ptags/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "pulse-capture",
+    "name": "Pulse Capture",
+    "repo": "YounesBDz/pulse-capture",
+    "description": "Pure Rust game and screen recorder for Windows and Linux with NVENC, AMF, QSV, and instant replay",
+    "category": "games",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 13,
+    "latestVersion": "v0.7.0",
+    "releasedAt": "2026-12-28T20:38:51Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "recorder",
+      "game-capture",
+      "nvenc",
+      "wgc",
+      "wasapi",
+      "aac",
+      "overlay",
+      "instant-replay"
+    ],
+    "source": "https://rustyard.store/apps/pulse-capture/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "pulse-map",
+    "name": "PulseMap",
+    "repo": "ddsha441981/pulse_map",
+    "description": "A CPU cache-line hash table with zero-cost eviction. 64-byte buckets, LFU+LRU hybrid, 16-shard concurrency, per-entry TTL. 6.5-12x faster than moka on 4-thread workloads.",
+    "category": "data",
+    "platforms": [],
+    "replaces": [],
+    "license": null,
+    "stars": 5,
+    "latestVersion": "v0.6.6",
+    "releasedAt": "2026-10-10T18:18:09Z",
+    "kind": "library",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "cache",
+      "hashmap",
+      "lru",
+      "lfu",
+      "ttl",
+      "no_std",
+      "concurrent"
+    ],
+    "source": "https://rustyard.store/apps/pulse-map/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ravust",
+    "name": "Ravust",
+    "repo": "tahakuzgun/ravust",
+    "description": "Makes Rust builds on Windows faster: compiles only what changed and reuses the rest",
+    "category": "development",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "sccache"
+    ],
+    "license": "Apache-2.0",
+    "stars": 2,
+    "latestVersion": "v0.1.1",
+    "releasedAt": "2026-12-27T00:27:17Z",
+    "kind": "application",
+    "rustPercent": 90,
+    "features": [],
+    "keywords": [
+      "cargo",
+      "rustc",
+      "compile",
+      "build cache",
+      "incremental",
+      "linker",
+      "worktree"
+    ],
+    "source": "https://rustyard.store/apps/ravust/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rbu",
+    "name": "RBU",
+    "repo": "5wi5wi/RBU-Rust-Bulk-Uninstaller",
+    "description": "Bulk-uninstall Windows software, clean up what is left, and keep the machine fast.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Bulk Crap Uninstaller",
+      "Geek Uninstaller",
+      "Revo Uninstaller"
+    ],
+    "license": "Apache-2.0",
+    "stars": 242,
+    "latestVersion": "v0.8.0",
+    "releasedAt": "2026-12-28T22:16:36Z",
+    "kind": "application",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rbu/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rclash",
+    "name": "Rclash",
+    "repo": "2716190547/Rclash",
+    "description": "A desktop client for Clash proxy cores, with subscriptions, node switching, TUN mode and a view of which rule each connection matched.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Clash for Windows"
+    ],
+    "license": "Apache-2.0",
+    "stars": 103,
+    "latestVersion": "v0.2.7",
+    "releasedAt": "2026-12-21T02:21:53Z",
+    "kind": "Desktop",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [
+      "proxy",
+      "clash",
+      "mihomo",
+      "tun"
+    ],
+    "source": "https://rustyard.store/apps/rclash/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "reach",
+    "name": "Reach",
+    "repo": "alexandrosnt/Reach",
+    "description": "An SSH client with tabs, file transfer and tools for remote servers.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 163,
+    "latestVersion": "v0.9.8",
+    "releasedAt": "2026-12-28T09:44:10Z",
+    "kind": "Desktop",
+    "rustPercent": 54,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/reach/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "refryt",
+    "name": "refryt",
+    "repo": "gridoe/refryt",
+    "description": "A lightweight, native YouTube Music client written in Rust.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "YouTube Music"
+    ],
+    "license": "GPL-3.0",
+    "stars": 88,
+    "latestVersion": "v0.4.1",
+    "releasedAt": "2026-12-25T17:12:42Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "unofficial": "YouTube Music",
+    "source": "https://rustyard.store/apps/refryt/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "renver",
+    "name": "Renver",
+    "repo": "zParik/Renver",
+    "description": "Instant replay for games, with a keystroke overlay, automatic clip compression and separate audio tracks. For Windows and Linux, with NVIDIA, AMD or Intel graphics.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "NVIDIA App",
+      "Medal"
+    ],
+    "license": "GPL-3.0",
+    "stars": 10,
+    "latestVersion": "v0.2.4-alpha",
+    "releasedAt": "2026-12-27T09:21:59Z",
+    "kind": "Desktop",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [
+      "shadowplay",
+      "clips",
+      "clipping",
+      "nvenc",
+      "discord",
+      "keystrokes"
+    ],
+    "source": "https://rustyard.store/apps/renver/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "retroly",
+    "name": "Retroly",
+    "repo": "yizjak/retroly",
+    "description": "A retro-futuristic music player with zero lag, built with Rust & GPUI.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Windows Media Player",
+      "MusicBee",
+      "foobar2000",
+      "Rhythmbox"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 12,
+    "latestVersion": "v0.3.8",
+    "releasedAt": "2026-12-27T05:09:58Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [
+      "audio player",
+      "flac",
+      "mp3",
+      "m4a",
+      "aac",
+      "lyrics"
+    ],
+    "source": "https://rustyard.store/apps/retroly/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rgx",
+    "name": "rgx",
+    "repo": "brevity1swos/rgx",
+    "description": "Tests regular expressions in the terminal, with matches and capture groups shown as you type.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 263,
+    "latestVersion": "v0.14.6",
+    "releasedAt": "2026-12-22T00:17:12Z",
+    "kind": "Terminal",
+    "rustPercent": 94,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rgx/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ripple",
+    "name": "Ripple",
+    "repo": "theoneand33/Ripple",
+    "description": "A native, cross‑platform Dynamic Island for Windows, macOS, and Linux",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Droppy"
+    ],
+    "license": "MIT",
+    "stars": 11,
+    "latestVersion": "v0.14.0",
+    "releasedAt": "2026-12-19T07:23:32Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "dynamic-island",
+      "notch",
+      "overlay",
+      "clipboard",
+      "notifications"
+    ],
+    "source": "https://rustyard.store/apps/ripple/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "risuko",
+    "name": "Risuko",
+    "repo": "YueMiyuki/Risuko",
+    "description": "A download manager.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 142,
+    "latestVersion": "v2.2.0",
+    "releasedAt": "2026-12-29T11:27:29Z",
+    "kind": "Desktop",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/risuko/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rox",
+    "name": "rox",
+    "repo": "zealsprince/rox",
+    "description": "If Foobar2000 was made in the current year.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "foobar2000",
+      "MusicBee"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 196,
+    "latestVersion": "v2.5.2",
+    "releasedAt": "2026-12-29T00:34:50Z",
+    "kind": "Desktop",
+    "rustPercent": 81,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rox/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rss-funnel",
+    "name": "rss-funnel",
+    "repo": "shouya/rss-funnel",
+    "description": "Filters, merges and changes RSS feeds on your own server.",
+    "category": "server",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 161,
+    "latestVersion": "1.0.0",
+    "releasedAt": "2026-12-28T10:09:13Z",
+    "kind": "application",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rss-funnel/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rust-parallel",
+    "name": "rust-parallel",
+    "repo": "aaronriekenberg/rust-parallel",
+    "description": "Runs many commands at the same time, from input lines or arguments.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 327,
+    "latestVersion": "v1.26.0",
+    "releasedAt": "2026-12-24T10:27:19Z",
+    "kind": "Terminal",
+    "rustPercent": 88,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rust-parallel/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rust-view",
+    "name": "Rust-View",
+    "repo": "raam989/rust-view",
+    "description": "A fast image viewer and simple editor in the spirit of IrfanView.",
+    "category": "productivity",
+    "platforms": [
+      "macos"
+    ],
+    "replaces": [
+      "IrfanView"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v1.1.0",
+    "releasedAt": "2026-12-27T21:45:49Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "image viewer",
+      "photo viewer",
+      "heic",
+      "exif",
+      "batch convert"
+    ],
+    "source": "https://rustyard.store/apps/rust-view/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustdeskforge",
+    "name": "RustDeskForge",
+    "repo": "ShiroKSH/RustDeskForge",
+    "description": "Arrange live widgets on a Windows 11 desktop and share the wallpaper, colors and layout in one editable PNG. Russian interface. Requires WebView2.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Rainmeter"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-26T16:08:19Z",
+    "kind": "Desktop",
+    "rustPercent": 44,
+    "features": [],
+    "keywords": [
+      "desktop customization",
+      "app launcher",
+      "dock",
+      "clock",
+      "calendar",
+      "weather",
+      "system monitor",
+      "media controls"
+    ],
+    "source": "https://rustyard.store/apps/rustdeskforge/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustex",
+    "name": "RustEx",
+    "repo": "borhanrahi/rustex",
+    "description": "Native file manager and disk toolkit: tabs and panes, fast copies, $MFT disk analyzer, junk cleaner, uninstaller, archive browser and media player.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "File Explorer"
+    ],
+    "license": "MIT",
+    "stars": 8,
+    "latestVersion": "v0.1.27",
+    "releasedAt": "2026-12-25T08:56:07Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "file manager",
+      "disk analyzer",
+      "junk cleaner",
+      "uninstaller",
+      "media player",
+      "archive",
+      "explorer"
+    ],
+    "source": "https://rustyard.store/apps/rustex/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustferry",
+    "name": "RustFerry",
+    "repo": "ShiroKSH/rustferry",
+    "description": "Build and deploy Android and iOS apps with Cargo. Requires Rust 1.92 or newer. iOS builds need a local or remote Mac with Xcode.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 5,
+    "latestVersion": "v0.1.3",
+    "releasedAt": "2026-12-20T14:47:40Z",
+    "kind": "application",
+    "rustPercent": 93,
+    "features": [],
+    "keywords": [
+      "mobile",
+      "iphone",
+      "simulator",
+      "apk",
+      "slint",
+      "cargo-ferry"
+    ],
+    "source": "https://rustyard.store/apps/rustferry/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustflicker",
+    "name": "RustFlicker",
+    "repo": "ShiroKSH/RustFlicker",
+    "description": "Press Alt+V to search local memes, GIFs and video clips by file or folder name. Preview a match and press Enter to copy the original file to the Windows clipboard.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 0,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-26T17:13:41Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "media gallery",
+      "hotkey",
+      "mp4",
+      "favorites",
+      "keyboard shortcuts",
+      "system tray",
+      "gpui"
+    ],
+    "source": "https://rustyard.store/apps/rustflicker/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustiio",
+    "name": "Rustiio",
+    "repo": "fvaha/Rustiio",
+    "description": "DLNA/UPnP media server: one binary with embedded web UI and a Tauri desktop app, per-device TOML profiles and on-the-fly transcoding with bundled ffmpeg.",
+    "category": "server",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Serviio",
+      "Plex Media Server",
+      "Jellyfin",
+      "Emby Server"
+    ],
+    "license": "GPL-3.0",
+    "stars": 2,
+    "latestVersion": "v1.3.1",
+    "releasedAt": "2026-12-20T02:33:43Z",
+    "kind": "Desktop",
+    "rustPercent": 78,
+    "features": [],
+    "keywords": [
+      "dlna",
+      "upnp",
+      "media",
+      "streaming",
+      "transcoding",
+      "ffmpeg",
+      "tv",
+      "music"
+    ],
+    "source": "https://rustyard.store/apps/rustiio/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustremote",
+    "name": "RustRemote",
+    "repo": "ahmtozdmr/rustremote",
+    "description": "Remote connection manager for Windows, with a beta for Ubuntu. Has SSH, SFTP, RDP, VNC, serial and web tabs and an encrypted password vault.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "mRemoteNG",
+      "PuTTY"
+    ],
+    "license": "Apache-2.0",
+    "stars": 33,
+    "latestVersion": "0.3.5",
+    "releasedAt": "2026-12-27T20:55:28Z",
+    "kind": "Desktop",
+    "rustPercent": 58,
+    "features": [],
+    "keywords": [
+      "ssh",
+      "sftp",
+      "rdp",
+      "vnc",
+      "serial console",
+      "remote desktop",
+      "network devices",
+      "proxmox"
+    ],
+    "source": "https://rustyard.store/apps/rustremote/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustren",
+    "name": "rustren",
+    "repo": "sharriffajar/rustren",
+    "description": "Browserless declarative JSON video render engine in pure Rust with CPU 3D (Jolteon), procedural 2D vectors (Clipen), and MCP server.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "Manim"
+    ],
+    "license": "AGPL-3.0",
+    "stars": 9,
+    "latestVersion": "v0.8.4",
+    "releasedAt": "2026-12-23T15:29:00Z",
+    "kind": "application",
+    "rustPercent": 86,
+    "features": [],
+    "keywords": [
+      "video",
+      "render",
+      "animation",
+      "motion-graphics",
+      "mp4",
+      "ffmpeg",
+      "mcp",
+      "3d"
+    ],
+    "source": "https://rustyard.store/apps/rustren/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustsomnia",
+    "name": "RustSomnia",
+    "repo": "Anerson-Auf/RustSomnia",
+    "description": "Windows API client for HTTP, GraphQL, gRPC, WebSockets and server-sent events.",
+    "category": "development",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Postman"
+    ],
+    "license": "MIT",
+    "stars": 10,
+    "latestVersion": "v0.3.2",
+    "releasedAt": "2026-12-27T07:56:21Z",
+    "kind": "Desktop",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [
+      "rest",
+      "openapi",
+      "swagger",
+      "sse",
+      "mcp",
+      "oauth2",
+      "jsonpath",
+      "xpath"
+    ],
+    "source": "https://rustyard.store/apps/rustsomnia/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rusttake",
+    "name": "RustTake",
+    "repo": "ShiroKSH/RustTake",
+    "description": "Windows screen recorder with a 30-second replay buffer, automatic click zoom and local text masking. Trim silent clips and export GIF or MP4 under a file size limit.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "ScreenToGif"
+    ],
+    "license": "MIT",
+    "stars": 5,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-26T15:49:03Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "screen capture",
+      "screen recording",
+      "gif recorder",
+      "instant replay",
+      "redaction",
+      "ocr",
+      "gpui"
+    ],
+    "source": "https://rustyard.store/apps/rusttake/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustudio",
+    "name": "rustudio",
+    "repo": "rustudio-org/rustudio",
+    "description": "A native Linux Roblox Studio, written in Rust",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Roblox Studio"
+    ],
+    "license": "GPL-3.0",
+    "stars": 587,
+    "latestVersion": "v0.11.4",
+    "releasedAt": "2026-12-22T03:03:46Z",
+    "kind": "Desktop",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [
+      "roblox",
+      "luau",
+      "game-development",
+      "game-engine",
+      "rojo"
+    ],
+    "source": "https://rustyard.store/apps/rustudio/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rusty-clipper",
+    "name": "Rusty-Clipper",
+    "repo": "Ahmad-Ali-AK/Rusty-Clipper",
+    "description": "A lightweight Windows 10 style ClipBoard for Linux",
+    "category": "utilities",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 2,
+    "latestVersion": "v3.9.3",
+    "releasedAt": "2026-12-29T14:12:32Z",
+    "kind": "application",
+    "rustPercent": 86,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rusty-clipper/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rusty8085",
+    "name": "Rusty8085",
+    "repo": "NilotpalBaruah42/Rusty8085",
+    "description": "Rust-based 8085 microprocessor simulator with an interactive interface for learning and experimenting with 8085 assembly.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v1.0.0",
+    "releasedAt": "2026-12-28T12:17:24Z",
+    "kind": "Desktop",
+    "rustPercent": 50,
+    "features": [],
+    "keywords": [
+      "8085",
+      "microprocessor",
+      "simulator",
+      "emulator",
+      "assembly",
+      "trainer",
+      "windows"
+    ],
+    "source": "https://rustyard.store/apps/rusty8085/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustyappgroups",
+    "name": "RustyAppGroups",
+    "repo": "SalihEfeTosunBayraktar/RustyAppGroups",
+    "description": "Taskbar app groups for Windows 11, a native Rust rewrite of AppGroup by IanDiv",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "AppGroup"
+    ],
+    "license": "MIT",
+    "stars": 3,
+    "latestVersion": "v0.1.6",
+    "releasedAt": "2026-12-29T09:29:49Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/rustyappgroups/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustydisk",
+    "name": "RustyDisk",
+    "repo": "rady96/RustyDisk",
+    "description": "Free, open source disk manager for Windows, Mac and Linux, in one small program written in Rust",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.3.0",
+    "releasedAt": "2026-12-29T00:35:02Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "partition",
+      "format",
+      "clone",
+      "vhd",
+      "bitlocker",
+      "undelete"
+    ],
+    "source": "https://rustyard.store/apps/rustydisk/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustyrelay",
+    "name": "RustyRelay",
+    "repo": "Sujalx77/RustyRelay",
+    "description": "Stream live PC audio to an Android phone or a web browser over Wi-Fi or USB.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 170,
+    "latestVersion": "v0.2.1",
+    "releasedAt": "2026-12-22T11:11:37Z",
+    "kind": "Desktop",
+    "rustPercent": 59,
+    "features": [],
+    "keywords": [
+      "audio",
+      "streaming",
+      "music",
+      "android",
+      "low-latency"
+    ],
+    "source": "https://rustyard.store/apps/rustyrelay/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustysteel",
+    "name": "RustySteel",
+    "repo": "finnwasabi/rustysteel",
+    "description": "Free, open-source SteelSeries GG alternative for Windows: per-app audio mixer like Sonar, game clips like Moments. Light, written in Rust. Not affiliated with SteelSeries.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "SteelSeries GG"
+    ],
+    "license": "GPL-3.0",
+    "stars": 6,
+    "latestVersion": "v0.13.1",
+    "releasedAt": "2026-12-29T09:30:48Z",
+    "kind": "Desktop",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [
+      "equalizer",
+      "noise suppression",
+      "soundboard",
+      "voice changer",
+      "virtual surround",
+      "chatmix",
+      "instant replay"
+    ],
+    "source": "https://rustyard.store/apps/rustysteel/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustysweep",
+    "name": "RustySweep",
+    "repo": "pham-noah/rustysweep",
+    "description": "Disk cleaner for Windows that frees browser, app and shader caches, temp files, crash dumps and package caches, with Memory and Startup pages. No admin rights.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 6,
+    "latestVersion": "v0.1.4",
+    "releasedAt": "2026-12-27T20:03:31Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "disk-cleaner",
+      "junk-files",
+      "temp-files",
+      "recycle-bin",
+      "ram",
+      "startup"
+    ],
+    "source": "https://rustyard.store/apps/rustysweep/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "rustywallpaper",
+    "name": "RustyWallpaper",
+    "repo": "pham-noah/rustywallpaper",
+    "description": "Live wallpaper engine for Windows: video, images, GIFs, web pages and scene wallpapers, with a studio window and a tray resident.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Wallpaper Engine",
+      "Lively Wallpaper"
+    ],
+    "license": "MIT",
+    "stars": 21,
+    "latestVersion": "v0.6.2",
+    "releasedAt": "2026-12-28T15:02:30Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "wallpaper",
+      "live-wallpaper",
+      "desktop",
+      "wallpaper-engine",
+      "scene",
+      "video"
+    ],
+    "source": "https://rustyard.store/apps/rustywallpaper/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "sabiql",
+    "name": "sabiql",
+    "repo": "riii111/sabiql",
+    "description": "Browses and queries PostgreSQL, MySQL and SQLite in the terminal, with Vim keys.",
+    "category": "data",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 332,
+    "latestVersion": "v3.4.0",
+    "releasedAt": "2026-12-12T09:53:10Z",
+    "kind": "Terminal",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/sabiql/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "sennheiser-control",
+    "name": "Sennheiser Control",
+    "repo": "oguzkaganeren/Sennheiser-Control",
+    "description": "Linux desktop controller for Sennheiser Bluetooth headphones and earbuds (MOMENTUM, ACCENTUM) over local GAIA v3 RFCOMM.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.1.1",
+    "releasedAt": "2026-12-20T11:15:35Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "sennheiser",
+      "momentum",
+      "bluetooth",
+      "headphones",
+      "anc",
+      "equalizer",
+      "gaia",
+      "audio",
+      "linux"
+    ],
+    "source": "https://rustyard.store/apps/sennheiser-control/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "servo-fetch",
+    "name": "servo-fetch",
+    "repo": "konippi/servo-fetch",
+    "description": "Fetches a web page with a built-in browser engine and saves it as Markdown, JSON or an image.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 172,
+    "latestVersion": "v0.15.2",
+    "releasedAt": "2026-11-01T16:20:25Z",
+    "kind": "Terminal",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/servo-fetch/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "sheldon",
+    "name": "Sheldon",
+    "repo": "rossmacarthur/sheldon",
+    "description": ":bowtie: Fast, configurable, shell plugin manager",
+    "category": "terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Oh My Posh",
+      "Antigen"
+    ],
+    "license": "Apache-2.0",
+    "stars": 1627,
+    "latestVersion": "0.8.6",
+    "releasedAt": "2026-12-01T06:56:37Z",
+    "kind": "Terminal",
+    "rustPercent": 91,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/sheldon/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "sonavelt",
+    "name": "Sonavelt",
+    "repo": "Agapenordev/sonavelt",
+    "description": "A fast, native Youtube and Music player for Linux, Windows and Android: YouTube, music, internet radio and your own files, with synced lyrics. Written in Rust.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "YouTube Music",
+      "Spotify"
+    ],
+    "license": "MIT",
+    "stars": 41,
+    "latestVersion": "v0.11.0",
+    "releasedAt": "2026-12-28T10:42:12Z",
+    "kind": "Desktop",
+    "rustPercent": 61,
+    "features": [],
+    "keywords": [
+      "music",
+      "radio",
+      "lyrics",
+      "playlist",
+      "offline"
+    ],
+    "unofficial": "YouTube",
+    "source": "https://rustyard.store/apps/sonavelt/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "spacer",
+    "name": "Spacer",
+    "repo": "samwho/spacer",
+    "description": "A CLI utility that inserts visual spacers when command output pauses.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1815,
+    "latestVersion": "v0.5.0",
+    "releasedAt": "2025-08-30T18:32:36Z",
+    "kind": "Terminal",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "cli",
+      "terminal",
+      "logs",
+      "stdout",
+      "pipes",
+      "command-output"
+    ],
+    "source": "https://rustyard.store/apps/spacer/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "spindle",
+    "name": "Spindle",
+    "repo": "svviitzerland/spindle",
+    "description": "A turntable for your Mac desktop. Your album art, spinning behind your icons.",
+    "category": "system",
+    "platforms": [
+      "macos"
+    ],
+    "replaces": [
+      "Vinyl"
+    ],
+    "license": "MIT",
+    "stars": 10,
+    "latestVersion": "v0.2.0",
+    "releasedAt": "2026-12-22T09:53:31Z",
+    "kind": "Desktop",
+    "rustPercent": 83,
+    "features": [],
+    "keywords": [
+      "wallpaper",
+      "live-wallpaper",
+      "turntable",
+      "vinyl",
+      "record",
+      "now-playing",
+      "album-art",
+      "lyrics",
+      "spotify",
+      "apple-music",
+      "menu-bar"
+    ],
+    "source": "https://rustyard.store/apps/spindle/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "srsendd",
+    "name": "srsendd",
+    "repo": "Sentrix-Group/srsendd",
+    "description": "Send files straight to another device, next to you or a city away. No cloud, no account, end-to-end encrypted. Terminal, Android and web.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "magic-wormhole",
+      "Quick Share"
+    ],
+    "license": "Apache-2.0",
+    "stars": 10,
+    "latestVersion": "v0.1.1",
+    "releasedAt": "2026-12-27T10:02:25Z",
+    "kind": "Terminal",
+    "rustPercent": 47,
+    "features": [
+      {
+        "id": "tui",
+        "name": "Terminal interface",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "machine-readable-output",
+        "name": "Machine-readable output",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "works-offline",
+        "name": "Works offline",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-account",
+        "name": "Works without an account",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "no-telemetry",
+        "name": "Telemetry-free",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "end-to-end-encryption",
+        "name": "End-to-end encryption",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "peer-to-peer",
+        "name": "Peer-to-peer",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "self-hostable",
+        "name": "Self-hostable",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "web-ui",
+        "name": "Web interface",
+        "state": "yes",
+        "os": []
+      },
+      {
+        "id": "mobile-app",
+        "name": "Mobile app",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "file transfer",
+      "qr code",
+      "lan",
+      "offline",
+      "resume",
+      "relay"
+    ],
+    "source": "https://rustyard.store/apps/srsendd/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ssdownload",
+    "name": "SSDownload",
+    "repo": "isolmaz/SSDownload",
+    "description": "Fast, private download manager for Windows: files, video and audio, with a Chrome/Edge extension. Rust + Win32.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Internet Download Manager",
+      "4K Video Downloader"
+    ],
+    "license": "MIT",
+    "stars": 86,
+    "latestVersion": "v1.12.1",
+    "releasedAt": "2026-11-22T22:53:34Z",
+    "kind": "Desktop",
+    "rustPercent": 80,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/ssdownload/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "stremflix-rs",
+    "name": "Stremflix-rs",
+    "repo": "theoneand33/stremflix-rs",
+    "description": "Plays films and series from Stremio add-ons, torrents and local video files, with optional Stremio account sync.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Stremio"
+    ],
+    "license": "GPL-3.0",
+    "stars": 192,
+    "latestVersion": "v1.10.0",
+    "releasedAt": "2026-12-28T08:01:47Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "streaming",
+      "movies",
+      "series",
+      "torrent",
+      "mpv",
+      "chromecast"
+    ],
+    "unofficial": "Stremio",
+    "source": "https://rustyard.store/apps/stremflix-rs/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "suvadu",
+    "name": "Suvadu",
+    "repo": "AppachiTech/suvadu",
+    "description": "Searchable shell history that also records commands run by AI agents.",
+    "category": "terminal",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 135,
+    "latestVersion": "v0.5.3",
+    "releasedAt": "2026-11-11T05:17:27Z",
+    "kind": "Terminal",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/suvadu/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "swarmllm",
+    "name": "SwarmLLM",
+    "repo": "enapt/SwarmLLM",
+    "description": "Runs AI chat models on your computer, and splits big ones with other people's computers over the internet. Yours works for them too while the app is open, and they may be able to read your chat.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 114,
+    "latestVersion": "v0.3.368-alpha",
+    "releasedAt": "2026-12-29T11:26:13Z",
+    "kind": "application",
+    "rustPercent": 93,
+    "features": [],
+    "keywords": [],
+    "reportedAdvisories": true,
+    "source": "https://rustyard.store/apps/swarmllm/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tailnook",
+    "name": "Tailnook",
+    "repo": "Arslan-TR/tailnook",
+    "description": "Browse, download and upload files between your own devices over Tailscale. No delete, no overwrite, nothing on the public internet.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "http-server"
+    ],
+    "license": "MIT",
+    "stars": 0,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-26T02:20:49Z",
+    "kind": "application",
+    "rustPercent": 82,
+    "features": [],
+    "keywords": [
+      "tailscale",
+      "taildrop",
+      "file manager",
+      "file transfer",
+      "remote files",
+      "phone",
+      "upload"
+    ],
+    "source": "https://rustyard.store/apps/tailnook/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tayf",
+    "name": "Tayf",
+    "repo": "ivSalah/Tayf",
+    "description": "Tayf (طيف) — Ultra-lightweight (~3 MB idle) native Rust wallpaper picker, Direct3D 11 GPU shader transitions & zero-idle Wallpaper Engine controller for Windows 10/11.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Lively Wallpaper",
+      "Wallpaper Engine"
+    ],
+    "license": "MIT",
+    "stars": 0,
+    "latestVersion": "v0.7.1",
+    "releasedAt": "2026-12-26T14:50:50Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "wallpaper",
+      "wallpaper-switcher",
+      "desktop",
+      "desktop-clock",
+      "wallhaven",
+      "wallpaper-engine",
+      "direct3d11",
+      "shaders",
+      "windows"
+    ],
+    "source": "https://rustyard.store/apps/tayf/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "teamsay",
+    "name": "TeamSay",
+    "repo": "aloky/teamsay",
+    "description": "Voice chat for games on your own server. Windows and macOS get the app; Linux gets the server.",
+    "category": "social",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Discord"
+    ],
+    "license": "Apache-2.0",
+    "stars": 3,
+    "latestVersion": "v0.11.0",
+    "releasedAt": "2026-12-28T18:57:24Z",
+    "kind": "Desktop",
+    "rustPercent": 91,
+    "features": [],
+    "keywords": [
+      "voip",
+      "teamspeak",
+      "mumble",
+      "push-to-talk",
+      "self-hosted",
+      "gaming"
+    ],
+    "source": "https://rustyard.store/apps/teamsay/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tidy",
+    "name": "Tidy",
+    "repo": "sts10/tidy",
+    "description": "Combines and cleans word lists, for example for passphrases.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 108,
+    "latestVersion": "v0.3.24",
+    "releasedAt": "2026-02-12T03:45:17Z",
+    "kind": "Terminal",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/tidy/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tidyfold",
+    "name": "Tidyfold",
+    "repo": "saikatnjm/tidyfold",
+    "description": "Small native file manager with a Clean screen: free up space, find duplicate and large files, search and preview everything. Free, offline.",
+    "category": "system",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "File Explorer",
+      "Finder",
+      "dupeGuru"
+    ],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.2.1",
+    "releasedAt": "2026-12-29T06:27:40Z",
+    "kind": "Desktop",
+    "rustPercent": 76,
+    "features": [],
+    "keywords": [
+      "file explorer",
+      "disk cleaner",
+      "duplicate finder",
+      "large files",
+      "free up space",
+      "storage cleaner",
+      "quick look",
+      "media player"
+    ],
+    "source": "https://rustyard.store/apps/tidyfold/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tobaru",
+    "name": "tobaru",
+    "repo": "cfal/tobaru",
+    "description": "Forwards ports, with rules based on IP address and TLS name.",
+    "category": "server",
+    "platforms": [
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 296,
+    "latestVersion": "v0.9.6",
+    "releasedAt": "2026-10-04T15:45:22Z",
+    "kind": "application",
+    "rustPercent": 90,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/tobaru/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tokenpulse",
+    "name": "TokenPulse",
+    "repo": "prajwalpatil2204/TokenPulse",
+    "description": "Windows app that shows how much of your Claude Code, Codex, OpenCode and other AI coding limits you have used. Everything stays on your PC.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v1.5.0",
+    "releasedAt": "2026-12-29T02:17:33Z",
+    "kind": "Desktop",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [
+      "quota",
+      "tokens",
+      "rate limits",
+      "taskbar",
+      "tray",
+      "overlay",
+      "cursor",
+      "copilot"
+    ],
+    "source": "https://rustyard.store/apps/tokenpulse/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "toktrack",
+    "name": "toktrack",
+    "repo": "mag123c/toktrack",
+    "description": "Shows how many tokens Claude Code and other coding agents use, and what they cost.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 199,
+    "latestVersion": "v2.24.0",
+    "releasedAt": "2026-12-29T06:33:10Z",
+    "kind": "application",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/toktrack/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "toysrust",
+    "name": "ToysRust",
+    "repo": "iagoesteevezz/toysRust",
+    "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "PowerToys"
+    ],
+    "license": "MIT",
+    "stars": 5,
+    "latestVersion": "v0.5.0",
+    "releasedAt": "2026-12-29T01:44:26Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "fancyzones",
+      "color picker",
+      "command palette",
+      "text extractor",
+      "peek",
+      "powerrename",
+      "keyboard manager",
+      "mouse without borders",
+      "zoomit",
+      "hot corners",
+      "audio switcher",
+      "window manager"
+    ],
+    "source": "https://rustyard.store/apps/toysrust/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "traypop",
+    "name": "traypop",
+    "repo": "roninwuajkja/traypop",
+    "description": "Slide-out panel for the edges of Windows 11: edge hot zones open an animated drawer with network, performance, audio, clock, media and profiles. Pin, language (English/Spanish), start with Windows and a classic bar mode. Rust + egui/Win32.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.4.0",
+    "releasedAt": "2026-12-27T05:33:04Z",
+    "kind": "Desktop",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [
+      "taskbar",
+      "system tray",
+      "hot corners",
+      "volume mixer",
+      "media controls",
+      "desktop widget",
+      "clock",
+      "calendar",
+      "productivity"
+    ],
+    "source": "https://rustyard.store/apps/traypop/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "trill",
+    "name": "trill",
+    "repo": "junaydirfan/trill",
+    "description": "Rust-based lean terminal Spotify client",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "Spotify"
+    ],
+    "license": "Apache-2.0",
+    "stars": 5,
+    "latestVersion": "v0.11.1",
+    "releasedAt": "2026-12-25T17:12:33Z",
+    "kind": "Terminal",
+    "rustPercent": 93,
+    "features": [],
+    "keywords": [],
+    "unofficial": "Spotify",
+    "source": "https://rustyard.store/apps/trill/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "try-rs",
+    "name": "try-rs",
+    "repo": "tassiovirginio/try-rs",
+    "description": "Keeps short experiments in dated folders and finds them again.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 294,
+    "latestVersion": "v1.7.17",
+    "releasedAt": "2026-11-26T02:41:13Z",
+    "kind": "Terminal",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/try-rs/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "tuicommander",
+    "name": "TUICommander",
+    "repo": "sstraus/tuicommander",
+    "description": "Runs coding agents side by side, each on its own Git branch.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 184,
+    "latestVersion": "v2.1.6",
+    "releasedAt": "2026-12-19T01:36:11Z",
+    "kind": "Desktop",
+    "rustPercent": 62,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/tuicommander/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "ultimate2-gpui",
+    "name": "8BitDo Ultimate 2 Configurator",
+    "repo": "oguzkaganeren/8bitdo-ultimate2-linux-rs",
+    "description": "Native Linux desktop configurator and CLI for 8BitDo Ultimate 2 controllers built with Rust and GPUI Kit.",
+    "category": "system",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "GPL-3.0",
+    "stars": 1,
+    "latestVersion": "v0.2.0",
+    "releasedAt": "2026-12-23T07:49:10Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "8bitdo",
+      "gamepad",
+      "controller",
+      "hidraw",
+      "macros",
+      "rgb",
+      "gyro",
+      "linux",
+      "gpui"
+    ],
+    "source": "https://rustyard.store/apps/ultimate2-gpui/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "uncomment",
+    "name": "uncomment",
+    "repo": "polylint/uncomment",
+    "description": "Removes comments from source code without touching strings, for many languages.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 162,
+    "latestVersion": "v3.12.3",
+    "releasedAt": "2026-12-21T13:43:58Z",
+    "kind": "application",
+    "rustPercent": 89,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/uncomment/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "undo",
+    "name": "undo",
+    "repo": "itsundoable/undo-cli",
+    "description": "An undo button for your whole app: code, database and env files back in one command. Built for AI coding agents.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 8,
+    "latestVersion": "v0.3.0",
+    "releasedAt": "2026-12-11T01:35:16Z",
+    "kind": "application",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "savepoint",
+      "snapshot",
+      "rollback",
+      "restore",
+      "database",
+      "ai agents",
+      "checkpoint"
+    ],
+    "source": "https://rustyard.store/apps/undo/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "uteke",
+    "name": "Uteke",
+    "repo": "codecoradev/uteke",
+    "description": "Long-term memory for AI agents, stored on your own computer and reached over MCP.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 350,
+    "latestVersion": "v0.24.2",
+    "releasedAt": "2026-11-27T01:31:31Z",
+    "kind": "application",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/uteke/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "veloce-browser",
+    "name": "Veloce Browser",
+    "repo": "dankakshat/Veloce-Browser",
+    "description": "Customizable Windows desktop browser with a pure-Rust egui shell, lazy-loaded WebView2, vertical tabs, workspaces, split view, and built-in adblocking.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Chrome"
+    ],
+    "license": "MIT",
+    "stars": 11,
+    "latestVersion": "v0.1.2",
+    "releasedAt": "2026-12-21T07:05:42Z",
+    "kind": "Desktop",
+    "rustPercent": 88,
+    "features": [],
+    "keywords": [
+      "browser",
+      "webview2",
+      "egui",
+      "floorp",
+      "tabs",
+      "workspaces",
+      "split-view",
+      "adblock"
+    ],
+    "source": "https://rustyard.store/apps/veloce-browser/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "vesper-browser",
+    "name": "Vesper",
+    "repo": "Anish94-dev/Vesper",
+    "description": "Lightweight Windows desktop web browser with a native Rust egui interface and WebView2 pages.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Chrome"
+    ],
+    "license": "MIT",
+    "stars": 0,
+    "latestVersion": "v1.0.0",
+    "releasedAt": "2026-12-26T05:02:02Z",
+    "kind": "Desktop",
+    "rustPercent": 99,
+    "features": [],
+    "keywords": [
+      "browser",
+      "webview2",
+      "egui",
+      "tabs",
+      "adblock",
+      "windows"
+    ],
+    "source": "https://rustyard.store/apps/vesper-browser/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "vidmerger",
+    "name": "vidmerger",
+    "repo": "tgotwig/vidmerger",
+    "description": "Merges video and audio files into one. Needs FFmpeg.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 155,
+    "latestVersion": "0.4.5",
+    "releasedAt": "2026-12-15T12:20:28Z",
+    "kind": "Terminal",
+    "rustPercent": 92,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/vidmerger/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "visual-lab",
+    "name": "Visual Lab",
+    "repo": "byKarpe/VisualLab",
+    "description": "Generador de visuales en tiempo real para VJ y directo: pixel art, fluidos, fuego, cartel LED y lluvia, con salida NDI.",
+    "category": "media",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.2.0",
+    "releasedAt": "2026-12-29T00:35:56Z",
+    "kind": "Desktop",
+    "rustPercent": 62,
+    "features": [],
+    "keywords": [
+      "vj",
+      "visuals",
+      "ndi",
+      "pixel art",
+      "fluid",
+      "fire",
+      "led sign",
+      "rain"
+    ],
+    "source": "https://rustyard.store/apps/visual-lab/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "voltopt",
+    "name": "VoltOpt",
+    "repo": "YounesBDz/voltopt",
+    "description": "Offline Windows 10/11 gaming laptop optimizer and hardware auditor in Rust (egui/eframe)",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 13,
+    "latestVersion": "v4.1.0",
+    "releasedAt": "2026-12-27T20:18:54Z",
+    "kind": "Desktop",
+    "rustPercent": 75,
+    "features": [],
+    "keywords": [
+      "fps",
+      "latency",
+      "telemetry",
+      "tweaks",
+      "backup",
+      "debloat",
+      "power-plan",
+      "vram"
+    ],
+    "source": "https://rustyard.store/apps/voltopt/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "volume-step",
+    "name": "Volume Step",
+    "repo": "boyanpp-sudo/volume_step",
+    "description": "Lightweight Windows system-tray utility (Rust/eframe) for custom volume step sizes",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 1,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-23T15:15:15Z",
+    "kind": "application",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/volume-step/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "vuio",
+    "name": "VuIO",
+    "repo": "vuiodev/vuio",
+    "description": "A DLNA media server for TVs and players on your network.",
+    "category": "server",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 191,
+    "latestVersion": "v0.0.54",
+    "releasedAt": "2026-12-05T16:28:26Z",
+    "kind": "application",
+    "rustPercent": 95,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/vuio/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "wasmtime",
+    "name": "Wasmtime",
+    "repo": "bytecodealliance/wasmtime",
+    "description": "A lightweight WebAssembly runtime that is fast, secure, and standards-compliant",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 19064,
+    "latestVersion": "v52.0.1",
+    "releasedAt": "2026-12-22T22:11:34Z",
+    "kind": "application",
+    "rustPercent": 66,
+    "features": [],
+    "keywords": [],
+    "reportedAdvisories": true,
+    "source": "https://rustyard.store/apps/wasmtime/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "whisrs",
+    "name": "whisrs",
+    "repo": "y0sif/whisrs",
+    "description": "Dictation and read-aloud for the Linux desktop, on Wayland and X11.",
+    "category": "productivity",
+    "platforms": [
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 178,
+    "latestVersion": "v0.3.2",
+    "releasedAt": "2026-12-29T13:35:07Z",
+    "kind": "application",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/whisrs/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "winc",
+    "name": "Winc",
+    "repo": "DEEIX-AI/Winc",
+    "description": "A desktop code editor with a terminal, Git, SSH remote folders and language server support.",
+    "category": "development",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "VS Code"
+    ],
+    "license": "GPL-3.0",
+    "stars": 8434,
+    "latestVersion": "v0.4.0",
+    "releasedAt": "2026-12-27T16:51:45Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "editor",
+      "ide",
+      "code-editor",
+      "text-editor",
+      "lightweight"
+    ],
+    "source": "https://rustyard.store/apps/winc/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "winrust",
+    "name": "WinRust",
+    "repo": "HuhDept/WinRust",
+    "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "File Explorer"
+    ],
+    "license": "Apache-2.0",
+    "stars": 19849,
+    "latestVersion": "v0.9.0",
+    "releasedAt": "2026-12-26T12:01:31Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "windows-shell",
+      "taskbar",
+      "file-manager",
+      "ntfs",
+      "task-manager"
+    ],
+    "source": "https://rustyard.store/apps/winrust/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "wren",
+    "name": "Wren",
+    "repo": "SanX4/Wren-DAW",
+    "description": "Wren DAW: a small, free multitrack studio and practice room for guitarists. Play live through your VST® 3 amp sims with low-delay ASIO®, edit and mix on a clean timeline, and build speed with a metronome Speed Trainer. A light Windows program written in Rust.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "Digital audio workstation"
+    ],
+    "license": "GPL-3.0",
+    "stars": 4,
+    "latestVersion": "v0.9.0",
+    "releasedAt": "2026-12-25T21:33:02Z",
+    "kind": "Desktop",
+    "rustPercent": 94,
+    "features": [],
+    "keywords": [
+      "daw",
+      "guitar",
+      "recording",
+      "amp sim",
+      "practice",
+      "metronome",
+      "asio",
+      "vst3"
+    ],
+    "source": "https://rustyard.store/apps/wren/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "yakc",
+    "name": "YAKC",
+    "repo": "iammodev/YAKC",
+    "description": "Shows your key presses and mouse clicks on the screen, for recordings and streams.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "MIT",
+    "stars": 133,
+    "latestVersion": "v2.8.1",
+    "releasedAt": "2026-08-13T13:50:25Z",
+    "kind": "Desktop",
+    "rustPercent": 62,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/yakc/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "yt-rust-downloader",
+    "name": "YT Rust Downloader",
+    "repo": "Biraj2004/yt-rust-downloader",
+    "description": "Lightweight native Windows YouTube music and video downloader built with Rust, egui, yt-dlp, and FFmpeg.",
+    "category": "productivity",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "4K Video Downloader"
+    ],
+    "license": "MIT",
+    "stars": 4,
+    "latestVersion": "v1.0.13",
+    "releasedAt": "2026-12-24T14:08:28Z",
+    "kind": "Desktop",
+    "rustPercent": 66,
+    "features": [
+      {
+        "id": "auto-update",
+        "name": "Updates itself",
+        "state": "yes",
+        "os": []
+      }
+    ],
+    "keywords": [
+      "youtube",
+      "music",
+      "video",
+      "downloader",
+      "yt-dlp",
+      "ffmpeg",
+      "mp3",
+      "egui"
+    ],
+    "unofficial": "YouTube",
+    "source": "https://rustyard.store/apps/yt-rust-downloader/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "yuicut",
+    "name": "YuiCut",
+    "repo": "Yuuiichi/YuiCut",
+    "description": "Fast, lightweight native Rust video editor for social media & Discord clips.",
+    "category": "productivity",
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "replaces": [
+      "CapCut",
+      "Adobe Premiere Pro"
+    ],
+    "license": "GPL-3.0",
+    "stars": 8,
+    "latestVersion": "v1.1.0",
+    "releasedAt": "2026-12-28T11:59:41Z",
+    "kind": "Desktop",
+    "rustPercent": 100,
+    "features": [],
+    "keywords": [
+      "video-editor",
+      "ffmpeg",
+      "mp4",
+      "hevc",
+      "srt",
+      "subtitles",
+      "clips",
+      "timeline"
+    ],
+    "source": "https://rustyard.store/apps/yuicut/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "zet",
+    "name": "zet",
+    "repo": "yarrow/zet",
+    "description": "Finds the union, intersection and difference of files, treating each file as a set of lines.",
+    "category": "terminal",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [],
+    "license": "Apache-2.0",
+    "stars": 218,
+    "latestVersion": "v2.1.0",
+    "releasedAt": "2026-11-17T02:20:13Z",
+    "kind": "Terminal",
+    "rustPercent": 96,
+    "features": [],
+    "keywords": [],
+    "source": "https://rustyard.store/apps/zet/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "zeus",
+    "name": "Zeus",
+    "repo": "ItIsNotKeshav/Zeus",
+    "description": "A native Rust desktop client for WhatsApp that links to your phone as a companion device.",
+    "category": "social",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ],
+    "replaces": [
+      "WhatsApp"
+    ],
+    "license": "MIT",
+    "stars": 42,
+    "latestVersion": "v0.48.0",
+    "releasedAt": "2026-12-22T13:25:07Z",
+    "kind": "Desktop",
+    "rustPercent": 97,
+    "features": [],
+    "keywords": [
+      "WhatsApp Desktop",
+      "WhatsApp Web",
+      "messaging",
+      "voice calls"
+    ],
+    "unofficial": "WhatsApp",
+    "source": "https://rustyard.store/apps/zeus/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
+  },
+  {
+    "id": "zipturn",
+    "name": "Zipturn",
+    "repo": "ShiroKSH/RustZip",
+    "description": "Preview files in ZIP, 7z, RAR and TAR archives on Windows 11 and drag them to Explorer. You can undo the last extraction until you quit.",
+    "category": "system",
+    "platforms": [
+      "windows"
+    ],
+    "replaces": [
+      "7-Zip",
+      "WinRAR"
+    ],
+    "license": "MIT",
+    "stars": 2,
+    "latestVersion": "v0.1.0",
+    "releasedAt": "2026-12-15T22:02:02Z",
+    "kind": "Desktop",
+    "rustPercent": 98,
+    "features": [],
+    "keywords": [
+      "rustzip",
+      "compression",
+      "unzip",
+      "rar5",
+      "gitignore"
+    ],
+    "source": "https://rustyard.store/apps/zipturn/",
+    "retrievedAt": "2026-12-29T15:25:53Z"
   }
 ]

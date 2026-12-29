@@ -1,5 +1,13 @@
 # Data sources and verification
 
+## December 29, 2026 catalog comparison
+
+The [Rustyard public export](https://rustyard.store/api/v1/apps.json) generated at 15:25 UTC contained 765 projects. Matching by GitHub repository, including four old repository paths, found 569 existing listings and 196 additions. The new records in `catalog/custom.json` link to their individual source pages. Three libraries had no listed desktop platforms. Their platform lists remain empty.
+
+Use `npm run import:rustyard` for a read-only comparison. Use `npm run import:rustyard -- --write` to append missing projects, or supply a local JSON snapshot before `--write` to reproduce an import. Review the diff and run the build and tests before merging. A repository or slug conflict needs review. The importer does not download executables or run installation commands.
+
+## Original registry snapshot
+
 The December 18, 2026 [Rustyard homepage](https://rustyard.store/) listed 270 projects. The [public JSON export](https://rustyard.store/api/v1/apps.json) supplied 209 records. Another 61 were matched to [upstream TOML manifests](https://github.com/rustyardorg/rustyard/tree/main/registry/apps) using homepage detail slugs. The merged snapshot lives in catalog/registry.json. Each record identifies its source. The recorded retrieval time describes the catalog review session. The export generation time is copied from upstream and differs from the local clock.
 
 The combined dataset has 270 distinct repositories in 13 categories. Fourteen previously reviewed projects retain editorial descriptions and explicit release links. For the other 256 the project repository is the primary destination. Platform entries come from reviewed records, registry OS arrays or explicit platform installation sections. Missing platform metadata stays empty. Registry releases, licenses and star counts reflect the source snapshot. The comparison list also includes suggested replacements from the registry. These suggestions do not establish feature parity.

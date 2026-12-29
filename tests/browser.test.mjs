@@ -146,7 +146,9 @@ test('live filters, sorting, query initialization, pagination and API fallback',
       if (count === 24) await more.click();
     }
     await page.getByRole('searchbox').fill('meetily');
-    await page.getByText('Showing 1 of 1 application', { exact: true }).waitFor();
+    await page.waitForURL(url => url.searchParams.get('q') === 'meetily');
+    await page.locator('.card-link[href="/software/meetily"]').waitFor();
+    assert.ok(await page.locator('#results .card').count() < 24);
     assert.ok(await page.locator('#more-results').isHidden());
     await page.locator('.card-link[href="/software/meetily"]').click();
     assert.equal(await page.locator('h1').innerText(), 'Meetily');
@@ -167,7 +169,8 @@ test('catalog search, replacement aliases, category filters and installation lin
     await page.keyboard.press('Control+k');
     assert.equal(await page.locator(':focus').getAttribute('id'), 'hero-search');
     await page.getByRole('searchbox', { name: 'Search software' }).fill('vscode');
-    await page.getByText('Showing 5 of 5 applications', { exact: true }).waitFor();
+    await page.locator('#results .card-link[href="/software/winc"]').waitFor();
+    assert.ok(await page.locator('#results .card-link[href="/software/zed"]').isVisible());
     await page.locator('[data-category-choice="editors"]').click();
     await page.getByText('Showing 1 of 1 application', { exact: true }).waitFor();
     await page.locator('.card-link').click();

@@ -197,6 +197,8 @@ export function readCatalog(db) {
     catalogKeywords: registryById.get(app.slug).keywords ?? [],
     catalogInstall: registryById.get(app.slug).install ?? null,
     registrySource: safeURL(registryById.get(app.slug).source).href,
+    unofficial: registryById.get(app.slug).unofficial || null,
+    reportedAdvisories: Boolean(registryById.get(app.slug).reportedAdvisories),
     registryVersion: registryById.get(app.slug).version ?? null,
     registryDate: registryById.get(app.slug).date ?? null,
     reviewed: curated.some(entry => entry.slug === app.slug)

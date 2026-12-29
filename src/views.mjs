@@ -332,6 +332,8 @@ export function detail(app, related, replacements) {
       <div class="product-main">
         <header class="product">
           <div class="product-head">${logo(app,true)}<div><h1>${escape(app.name)}</h1><p>${escape(app.description)}</p></div>${saveButton(app,true)}</div>
+          ${app.unofficial ? `<p>Unofficial client for ${escape(app.unofficial)}.</p>` : ''}
+          ${app.reportedAdvisories ? `<p><a class="text-link" href="${escape(app.registrySource)}">Rustyard flagged dependency advisories ↗</a>. Check the affected versions against the current release before installing.</p>` : ''}
           <div class="metrics"><a href="/categories/${app.category}">${escape(app.categoryName)}</a>
           ${app.stars != null ? `<a href="${escape(app.source)}/stargazers"><b>&#9733;</b> ${starCount(app)} GitHub stars</a>` : ''}
           ${systems ? `<span>${escape(systems)}</span>` : ''}
