@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/catalog-stats.yml
       - scripts/catalog-stats.mjs
+      - scripts/star-history.mjs
       - catalog/custom.json
       - catalog/registry.json
 permissions:
@@ -26,6 +27,9 @@ jobs:
         with:
           node-version: 24
       - run: npm ci --ignore-scripts
+      - run: node scripts/star-history.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: node scripts/catalog-stats.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -33,7 +37,7 @@ jobs:
       - run: npm test
       - name: Publish changed metadata only
         run: |
-          git add -- catalog/stats.json
+          git add -- catalog/stats.json catalog/star-history.json
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Update GitHub stars, activity and releases"
           git push origin HEAD:main
