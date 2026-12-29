@@ -4,6 +4,9 @@ import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { randomBytes } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { seed, slugify } from './catalog.mjs';
+
+const categories = [...new Set(seed.map(app => slugify(app.category)))].sort();
 
 const root = new URL('../', import.meta.url);
 const records = new URL('catalog/custom.json', root);
@@ -30,7 +33,8 @@ createServer(async (req, res) => {
     if (req.headers.host !== '127.0.0.1:3001') return reply(403,{error:'Use the local dashboard address.'});
     if (req.method === 'GET' && req.url === '/') {
       res.setHeader('Content-Type','text/html; charset=utf-8');
-      return res.end((await readFile(new URL('admin/index.html',root),'utf8')).replace('TOKEN_VALUE',token));
+      const options = categories.map(category => `<option>${category}</option>`).join('');
+      return res.end((await readFile(new URL('admin/index.html',root),'utf8')).replace('TOKEN_VALUE',token).replace('CATEGORY_OPTIONS', options));
     }
     if (req.method === 'GET' && ['/admin.js','/style.css','/studio.css'].includes(req.url)) {
       const path = req.url === '/admin.js' ? 'admin/admin.js' : 'public' + req.url;
@@ -48,7 +52,8 @@ createServer(async (req, res) => {
       const info = await github(`repos/${repo}`);
       const all = [...(await readJSON('catalog/registry.json')).items,...await readJSON('catalog/custom.json')];
       if (all.some(item=>item.repo.toLowerCase()===info.full_name.toLowerCase())) throw new Error('This repository is already listed.');
-      const id = info.full_name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+      if (info.private) throw new Error('Only public repositories can be listed.');
+      const id = slugify(info.full_name);
       const draft = { id, repo:info.full_name, name:info.name, description:info.description || '', category:'development', platforms:[], replaces:[], license:info.license?.spdx_id === 'NOASSERTION' ? null : info.license?.spdx_id || null, stars:info.stargazers_count, source:info.html_url, retrievedAt:new Date().toISOString() };
       drafts.set(id,draft);
       return reply(200,draft);
@@ -61,6 +66,12 @@ createServer(async (req, res) => {
         if (typeof input[field] !== 'string' || !input[field].trim() || input[field].length > 500) throw new Error(`Provide a valid ${field}.`);
         item[field] = input[field].trim();
       }
+      if (!categories.includes(item.category)) throw new Error('Choose a catalog category.');
+      for (const field of ['keywords', 'replaces']) {
+        const values = (input[field] || '').split(',').map(value => value.trim()).filter(Boolean);
+        if (values.some(value => value.length > 63)) throw new Error('Keep each search term or alternative under 64 characters.');
+        item[field] = [...new Set(values)];
+      }
       if (!Array.isArray(input.platforms) || input.platforms.some(p=>!['windows','macos','linux'].includes(p))) throw new Error('Invalid platform selection.');
       item.platforms = [...new Set(input.platforms)];
       busy = true;
@@ -72,7 +83,7 @@ createServer(async (req, res) => {
         await writeFile(temp,JSON.stringify([...list,item],null,2)+'\n'); await rename(temp,records);
         await run(process.execPath,['src/build.mjs'],{cwd:fileURLToPath(root),timeout:60000});
         drafts.delete(item.id);
-        return reply(200,{message:'Added and built locally. Upload the contents of dist to your host.',path:'/software/'+item.id});
+        return reply(200,{message:'Built locally. Start the preview with npm start. Review catalog/custom.json before merging into main.',path:'/software/'+item.id});
       } catch(error) {
         await writeFile(records,previous);
         throw error;

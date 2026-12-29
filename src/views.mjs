@@ -68,7 +68,7 @@ export function layout(title, active, content, route = active || '/', app) {
   <footer class="footer"><div class="wrap footer-inner">
     <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
     <span>Independent software discovery. <a href="https://fontawesome.com/license/free">Icons by Font Awesome (CC BY 4.0)</a></span>
-    <nav aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+    <nav aria-label="Site information"><a href="https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml">Suggest a tool</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   </div></footer>
 </body>
 </html>`;

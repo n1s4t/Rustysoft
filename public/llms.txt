@@ -1,0 +1,16 @@
+# RustySoft
+
+> A directory of Rust apps, command-line tools, and alternatives for Windows, macOS, and Linux.
+
+## Read-only data
+
+- [Search index](https://rustysoft.vercel.app/api/search.json) — JSON array of app records. Filter locally by name, repo, category, platforms, tags, or catalogKeywords.
+- [Full catalog](https://rustysoft.vercel.app/api/catalog.json) — JSON object containing apps and categories.
+- [Example app](https://rustysoft.vercel.app/software/zed) — replace zed with the record's slug.
+
+Check upstream links for current versions and platform support. Missing fields mean unknown.
+
+## Contributions
+
+- [Contribution guide](https://github.com/n1s4t/Rustysoft/blob/main/AGENTS.md) — record format and validation commands.
+- [Suggest a tool](https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml) — submit a public GitHub issue for review.

@@ -14,6 +14,7 @@ document.querySelector('#import').addEventListener('submit',async event=>{
   event.preventDefault(); const button=event.target.querySelector('button'); button.disabled=true; editor.hidden=true; status.textContent='Importing…';
   try {
     draft=await request('/import',{url:event.target.elements.url.value});
+    editor.reset();
     for (const field of ['name','description','category']) editor.elements[field].value=draft[field];
     editor.querySelectorAll('[name="platform"]').forEach(input=>input.checked=false);
     document.querySelector('#facts').textContent=`Repository: ${draft.repo} · License: ${draft.license || 'Not provided'} · ${draft.stars.toLocaleString()} stars`;
@@ -25,6 +26,11 @@ editor.addEventListener('submit',async event=>{
   try {
     const fields=Object.fromEntries(new FormData(editor));
     const result=await request('/publish',{id:draft.id,...fields,platforms:new FormData(editor).getAll('platform')});
-    status.textContent=result.message; editor.hidden=true;
+    const previewLink = document.createElement('a');
+    previewLink.href = 'http://127.0.0.1:3000' + result.path;
+    previewLink.textContent = 'Preview listing ↗';
+    status.textContent = result.message + ' ';
+    status.append(previewLink);
+    editor.hidden=true;
   } catch(error) {status.textContent=error.message;} finally {button.disabled=false;}
 });
