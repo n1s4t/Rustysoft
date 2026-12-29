@@ -6702,7 +6702,7 @@
   {
     "id": "oxcage",
     "name": "oxcage",
-    "repo": "ncholis/oxcage",
+    "repo": "oxcorp-id/oxcage",
     "description": "AI & MCP security gateway and cross-platform agent sandbox in one Rust binary",
     "category": "development",
     "platforms": [
@@ -6927,7 +6927,7 @@
   {
     "id": "oxmap-mcp",
     "name": "oxmap-mcp",
-    "repo": "ncholis/oxmap-mcp",
+    "repo": "oxcorp-id/oxmap-mcp",
     "description": "AST repo maps, code skeletons and symbol lookup for AI coding agents. Single-binary CLI and MCP stdio server built on tree-sitter and PageRank.",
     "category": "development",
     "platforms": [
@@ -6952,7 +6952,7 @@
   {
     "id": "oxsweep",
     "name": "oxsweep",
-    "repo": "ncholis/oxsweep",
+    "repo": "oxcorp-id/oxsweep",
     "description": "Blazing-fast Rust TUI disk explorer, build artifact sweeper, and dev cache cleaner",
     "category": "terminal",
     "platforms": [

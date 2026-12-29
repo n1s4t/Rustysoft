@@ -1,6 +1,9 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { root, seed } from '../src/catalog.mjs';
+import { releaseBuilds } from '../public/assets.js';
+import builds from '../catalog/builds.json' with { type: 'json' };
+import refreshData from '../catalog/github-refresh.json' with { type: 'json' };
 
 // Only persist numeric counts, activity dates and public release metadata.
 export function statsFor(repo, row, previous = {}) {
@@ -14,6 +17,10 @@ export function statsFor(repo, row, previous = {}) {
       Number.isFinite(Date.parse(release.publishedAt)) && /^[\w.+-]{1,100}$/.test(release.tagName) &&
       release.url === 'https://github.com/' + row.nameWithOwner + '/releases/tag/' + release.tagName) {
     data.release = { tag: release.tagName, date: release.publishedAt, url: release.url };
+    if (release.releaseAssets?.nodes) {
+      const files = release.releaseAssets.nodes.filter(Boolean);
+      data.release.files = releaseBuilds(files, repo, release.tagName).map(({ name, size, url }) => ({ name, size, url }));
+    }
   }
   return data;
 }
@@ -27,11 +34,13 @@ async function refresh() {
   let updated = 0;
   for (let offset = 0; offset < seed.length; offset += 20) {
     const batch = seed.slice(offset, offset + 20);
-    const fields = batch.map(({ repo }, i) => {
+    const fields = batch.map(({ repo, slug }, i) => {
       const [owner, name] = repo.split('/');
+      const files = builds[slug] || refreshData.entries[slug]?.release?.assets?.length
+        ? 'releaseAssets(first: 60) { nodes { name size url: downloadUrl } }' : '';
       return `r${i}:repository(owner:${JSON.stringify(owner)},name:${JSON.stringify(name)}) {
         nameWithOwner isPrivate stargazerCount pushedAt
-        latestRelease { tagName publishedAt url isDraft isPrerelease }
+        latestRelease { tagName publishedAt url isDraft isPrerelease ${files} }
       }`;
     });
     const response = await fetch('https://api.github.com/graphql', {
