@@ -8,6 +8,35 @@ const browser = await chromium.launch(process.env.BROWSER_PATH
   : { channel: 'msedge' });
 test.after(() => browser.close());
 
+test('sticky navigation, GitHub count, picker, suggestions and app metadata', async () => {
+  const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
+  try {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.route('https://api.github.com/repos/n1s4t/Rustysoft', route =>
+      route.fulfill({ json: { stargazers_count: 123 } }));
+    await page.goto(base);
+    await page.locator('#repo-stars').getByText('123').waitFor();
+    assert.equal(await page.locator('#play-demo').innerText(), 'Play');
+    await page.getByRole('button', { name: 'TeamViewer' }).click();
+    assert.equal(await page.locator('.match:visible strong').innerText(), 'RustDesk');
+    await page.locator('#catalog').scrollIntoViewIfNeeded();
+    await page.locator('.header.pinned').waitFor();
+    assert.equal((await page.locator('.header').boundingBox()).y, 0);
+    assert.equal(await page.locator('.platform-choice svg').count(), 3);
+    await page.locator('#hero-search').fill('zed');
+    await page.locator('#suggestions a').first().waitFor();
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    await page.waitForURL(base + '/software/zed');
+    const schema = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent());
+    assert.equal(schema.name, 'Zed');
+    assert.equal(schema['@type'], 'SoftwareApplication');
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});
+
 async function pageWithChecks(viewport = { width: 1440, height: 900 }) {
   const context = await browser.newContext({ viewport });
   const page = await context.newPage();
@@ -24,7 +53,7 @@ test('desktop navigation, keyboard focus, theme, and catalog detail routes', asy
     assert.equal(response.status(), 200);
     await page.evaluate(() => localStorage.setItem('rustysoft-theme', 'light'));
     await page.reload();
-    assert.match(await page.locator('h1').innerText(), /Find your next Rust alternative/i);
+    assert.match(await page.locator('h1').innerText(), /Find the tool that fits your workflow/i);
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').innerText(), 'Skip to content');
     assert.notEqual(await page.locator(':focus').evaluate(element => getComputedStyle(element).outlineStyle), 'none');
@@ -220,6 +249,8 @@ for (const viewport of [{ width: 768, height: 1024 }, { width: 390, height: 844 
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await page.getByRole('searchbox', { name: 'Search software' }).fill('Helix selection-first');
       await page.getByText('Showing 1 of 1 application', { exact: true }).waitFor();
+      await page.locator('.card-link img').scrollIntoViewIfNeeded();
+      await page.locator('.card-link img').evaluate(image => image.decode());
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       assert.deepEqual(await page.locator('img').evaluateAll(images => images.filter(image => !image.src.startsWith('https://avatars.githubusercontent.com/') && (!image.complete || !image.naturalWidth)).map(image => image.src)), []);
       assert.deepEqual(errors, []);

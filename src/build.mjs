@@ -70,9 +70,9 @@ function write(path, body) {
   writeFileSync(file, body);
 }
 
-function page(path, title, active, content) {
+function page(path, title, active, content, app) {
   const route = '/' + path.replace(/\.html$/, '').replace(/index$/, '');
-  write(path, layout(title, active, content, route || '/'));
+  write(path, layout(title, active, content, route || '/', app));
 }
 
 cpSync(new URL('public/', root), output, { recursive: true });
@@ -87,17 +87,17 @@ for (const category of categories) {
 for (const app of apps) {
   const related = apps.filter(candidate => candidate.category === app.category && candidate.slug !== app.slug).slice(0, 3);
   const replacements = alternatives.filter(([, slug]) => slug === app.slug);
-  page(`software/${app.slug}.html`, app.name, '/explore', detail(app, related, replacements));
+  page(`software/${app.slug}.html`, app.name, '/explore', detail(app, related, replacements), app);
 }
 page('alternatives.html', 'Alternatives', '/alternatives', alternativePage(alternatives, apps));
 page('agents.html', 'For agents', '/agents', agentsPage(apps));
 page('about.html', 'About', '/about', simplePage('About RustySoft', '<p>RustySoft is an independent directory for discovering modern applications, with an emphasis on projects in the Rust ecosystem.</p><p>Listings point to upstream project pages and release notes. Source links and verification dates are available on application pages.</p>'));
-page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft uses Vercel Web Analytics to measure site visits and page views. RustySoft has no user accounts or advertising trackers. Your theme and saved app identifiers stay in local browser storage. Clearing site data removes them. Some project images load from GitHub, which receives the image request and your IP address.</p><p>Device detection and catalog searches run in your browser. Selecting Find downloads sends a request for the project release to GitHub, which receives your IP address. Search terms and filters appear in the page URL and can be visible to the hosting provider through standard request logs. External sites apply their own privacy policies.</p>'));
+page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft uses Vercel Web Analytics to measure site visits and page views. RustySoft has no user accounts or advertising trackers. Your theme and saved app identifiers stay in local browser storage. Clearing site data removes them. The repository star count and some project images load from GitHub, which receives the image request and your IP address.</p><p>Device detection and catalog searches run in your browser. Selecting Find downloads sends a request for the project release to GitHub, which receives your IP address. Search terms and filters appear in the page URL and can be visible to the hosting provider through standard request logs. External sites apply their own privacy policies.</p>'));
 page('terms.html', 'Terms', '/terms', simplePage('Terms', '<p>RustySoft provides software discovery information and links to upstream projects. Software is distributed by its respective publishers and each publisher sets its own license terms.</p><p>Review the upstream documentation for current compatibility, licensing, and download instructions.</p>'));
 page('404.html', 'Page missing', '', simplePage('Page not found', '<p>This address has no matching page.</p><a class="primary" href="/explore">Explore software â†’</a>'));
 write('api/catalog.json', JSON.stringify({ apps, categories }));
-const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
-  ({ slug, repo, name, description, category, categoryName, mark, tags, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
+const searchRows = apps.map(({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }) =>
+  ({ slug, repo, name, description, category, categoryName, mark, tags, catalogKeywords, platforms, license, stars, updatedAt, githubLanguage, logo, replaces, approximate }));
 write('api/search.json', JSON.stringify(searchRows));
 write('api/health.json', JSON.stringify({ status: 'ok', applications: apps.length }));
 const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');

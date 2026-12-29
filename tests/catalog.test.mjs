@@ -55,6 +55,17 @@ test('search combines names, tags, description, category, platform and license',
   db.close();
 });
 
+test('search ranks intent, supports feature filters, and tolerates small typos', () => {
+  const db = openCatalog();
+  importSeed(db);
+  const apps = readCatalog(db);
+  assert.equal(searchCatalog(apps, { q: 'vscode' })[0].slug, 'zed');
+  assert.equal(searchCatalog(apps, { q: 'ripgreb' })[0].slug, 'ripgrep');
+  assert.ok(searchCatalog(apps, { feature: 'modal' }).some(app => app.slug === 'helix'));
+  assert.equal(searchCatalog(apps, { q: 'grep', sort: 'stars' })[0].slug, 'ripgrep');
+  db.close();
+});
+
 test('URL trust, HTML escaping and invalid release origin', () => {
   for (const url of ['javascript:alert(1)', 'http://example.org', 'https://user:pass@example.org', 'https://example.org:1234']) {
     assert.throws(() => safeURL(url));

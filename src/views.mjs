@@ -1,3 +1,9 @@
+import { faWindows, faApple, faLinux, faGithub } from '@fortawesome/free-brands-svg-icons';
+
+// Font Awesome Free by Fonticons, Inc. https://fontawesome.com/license/free (CC BY 4.0)
+function icon({ icon: [width, height,,, path] }) {
+  return `<svg aria-hidden="true" width="18" height="18" viewBox="0 0 ${width} ${height}" fill="currentColor"><path d="${path}"/></svg>`;
+}
 import { escape, categoryArt, card, saveButton, logo, starCount } from '../public/card.js';
 export { card };
 
@@ -5,18 +11,18 @@ const glass = '<span aria-hidden="true" class="glass"></span>';
 const brandMark = '<span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>';
 const wordmark = brandMark + '<span>Rusty<span class="brand-soft">Soft</span></span>';
 
-export function layout(title, active, content, route = active || '/') {
+export function layout(title, active, content, route = active || '/', app) {
   const link = (url, label) => `<a href="${url}" ${active === url ? 'aria-current="page"' : ''}>${label}</a>`;
   const siteUrl = (process.env.SITE_URL || 'https://rustysoft.vercel.app').replace(/\/$/, '');
   const canonical = siteUrl ? `${siteUrl}${route === '/' ? '/' : route}` : '';
-  const description = route === '/' ? 'Discover Rust-powered apps and alternatives to everyday software. Compare features, explore supported platforms, and find official downloads on RustySoft.' : `Explore ${title} on RustySoft. Discover Rust-powered software, compare alternatives, and find official project links and downloads.`;
-  const seoTitle = route === '/' ? 'RustySoft: Discover Rust Apps & Software Alternatives' : `${title} ? RustySoft`;
+  const description = app ? `${app.name} — ${app.description}` : route === '/' ? 'Discover Rust-powered apps and alternatives to everyday software. Compare features, explore supported platforms, and find official downloads on RustySoft.' : `Explore ${title} on RustySoft. Discover Rust-powered software, compare alternatives, and find official project links and downloads.`;
+  const seoTitle = app ? `${app.name} – ${app.categoryName} software · RustySoft` : route === '/' ? 'RustySoft: Discover Rust Apps & Software Alternatives' : `${title} · RustySoft`;
   return `<!doctype html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8f6ef">
+  <meta name="theme-color" content="#eef2f0">
   <meta name="description" content="${escape(description)}">
   <meta property="og:title" content="${escape(seoTitle)}">
   <meta property="og:description" content="${escape(description)}">
@@ -27,13 +33,20 @@ export function layout(title, active, content, route = active || '/') {
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="RustySoft ? Discover your next Rust-powered app. Explore apps, compare alternatives, find official downloads.">
+  <meta property="og:image:alt" content="RustySoft — Discover your next Rust-powered app. Explore apps, compare alternatives, find official downloads.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escape(seoTitle)}">
   <meta name="twitter:description" content="${escape(description)}">
   <meta name="twitter:image" content="${escape(siteUrl)}/social-preview.png">
-  <meta name="twitter:image:alt" content="RustySoft ? Discover your next Rust-powered app.">
+  <meta name="twitter:image:alt" content="RustySoft — Discover your next Rust-powered app.">
   ${canonical ? `<link rel="canonical" href="${escape(canonical)}">` : ''}
+  ${app || route === '/' ? `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org', url: canonical,
+    ...(app ? { '@type': 'SoftwareApplication', name: app.name, description: app.description,
+      operatingSystem: app.platforms, applicationCategory: app.categoryName,
+      sameAs: app.repo ? 'https://github.com/' + app.repo : undefined }
+      : { '@type': 'WebSite', name: 'RustySoft', description })
+  }).replaceAll('<', '\\u003c')}</script>` : ''}
   <title>${escape(seoTitle)}</title>
   <link rel="icon" type="image/svg+xml" href="/brand.svg">
   <link rel="stylesheet" href="/style.css">
@@ -48,12 +61,13 @@ export function layout(title, active, content, route = active || '/') {
     <nav aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
     <div class="header-actions">
       <a href="/explore#catalog-search" class="nav-search" aria-label="Search software">${glass}<span>Search</span></a>
+      <a class="repo" href="https://github.com/n1s4t/Rustysoft" target="_blank" rel="noopener noreferrer" aria-label="RustySoft on GitHub (opens a new tab)">${icon(faGithub)}<span>GitHub</span><b aria-hidden="true">★</b><strong id="repo-stars"></strong></a>
       <button class="theme" type="button" aria-label="Switch to light theme">&#x263C;</button></div>
   </div></header>
   <main id="main" class="wrap"><div id="save-error" role="alert"></div>${content}</main>
   <footer class="footer"><div class="wrap footer-inner">
     <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
-    <span>Independent software discovery.</span>
+    <span>Independent software discovery. <a href="https://fontawesome.com/license/free">Icons by Font Awesome (CC BY 4.0)</a></span>
     <nav aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   </div></footer>
 </body>
@@ -92,7 +106,7 @@ function homeRanking(title, entries, description) {
 }
 
 export function home(apps, categories) {
-  const picks = ['uv', 'typst', 'herdr', 'archiveforge', 'ruff', 'sniffnet']
+  const picks = ['zed', 'rustdesk', 'typst', 'uv', 'tauri', 'ruff']
     .map(slug => apps.find(app => app.slug === slug)).filter(Boolean);
   const mostStarred = apps.filter(app => app.stars != null).sort((a, b) => b.stars - a.stars);
   const newest = apps.filter(app => app.stable && Number.isFinite(Date.parse(app.releaseDate)))
@@ -100,21 +114,35 @@ export function home(apps, categories) {
   const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
   return `<section class="home-search-intro" aria-labelledby="home-heading">
     <div class="home-search-copy">
-      <h1 id="home-heading">Find your next <em>Rust</em> alternative.</h1>
-      <p>Explore ${apps.length} apps for Windows, macOS, and Linux.</p>
+      <p class="home-kicker"><span aria-hidden="true"></span> The Rust software registry</p>
+      <h1 id="home-heading">Find the tool that fits your workflow.</h1>
+      <p>Search by the app you already use, then compare Rust-built tools by platform, features, and fit.</p>
       <form class="home-search-form" action="/explore" role="search" aria-label="Find an alternative">
         <label class="sr" for="hero-search">Search by program</label>
         <button class="home-search-submit" type="submit" aria-label="Show search results">${glass}</button>
-        <input id="hero-search" type="search" name="q" maxlength="100" placeholder="Search a program you use, like VS Code" autocomplete="off">
+        <input id="hero-search" type="search" name="q" maxlength="100" placeholder="Try VS Code, grep, or Postman" autocomplete="off">
         <button class="key" type="button" aria-label="Focus homepage search">/</button>
       </form>
-      <div class="home-search-links"><a href="#catalog">Browse all ${apps.length} apps →</a><a href="/categories">Browse categories</a></div>
+      <div id="suggestions" hidden aria-label="Suggested apps" role="region"></div>
+      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a></div>
     </div>
-    <aside class="home-picks" aria-labelledby="picks-heading">
-      <div class="home-picks-head"><h2 id="picks-heading">Popular picks</h2><a href="/explore?sort=stars">See most starred →</a></div>
-      <ul>${picks.map(app => `<li><a href="/software/${escape(app.slug)}">${logo(app)}<strong>${escape(app.name)}</strong><small>${escape(app.replaces?.[0] ? 'For ' + app.replaces[0] : app.categoryName)}</small></a></li>`).join('')}</ul>
-      <div class="home-picks-foot"><a href="/alternatives">Compare alternatives →</a></div>
+    <aside class="finder" aria-labelledby="picks-heading">
+      <div class="finder-head"><h2 id="picks-heading">What do you use?</h2><button type="button" hidden id="play-demo">Pause</button></div>
+      <div class="programs">${picks.map((app,i) => `<button type="button" aria-pressed="${i===0}">${escape(app.replaces[0] === 'Visual Studio Code' ? 'VS Code' : app.replaces[0])}</button>`).join('')}</div>
+      <div class="wire" aria-hidden="true"><i></i></div>
+      ${picks.map((app,i) => `<div class="match" ${i ? 'hidden' : ''}>
+        <a href="/software/${escape(app.slug)}">${logo(app, false, true)}<strong>${escape(app.name)}</strong><span aria-hidden="true">↗</span></a>
+        <p>${escape(app.description)}</p>
+        <a href="/explore?q=${encodeURIComponent(app.replaces[0] === 'Visual Studio Code' ? 'vscode' : app.replaces[0])}">All alternatives for ${escape(app.replaces[0])} →</a>
+      </div>`).join('')}
+      <noscript><a href="/alternatives">Browse all comparisons</a></noscript>
     </aside>
+  </section>
+  <section class="home-signal" aria-label="Registry snapshot">
+    <div><strong>${apps.length}</strong><span>apps indexed</span></div>
+    <div><strong>${categories.length}</strong><span>workflow categories</span></div>
+    <div><strong>3</strong><span>desktop platforms</span></div>
+    <p>Open-source discovery with direct links to the publishers.</p>
   </section>
   <div class="home-rankings">
     ${homeRanking('Most starred tools', mostStarred, app => app.categoryName)}
@@ -162,9 +190,9 @@ function legacyExplore(apps, categories, saved = false) {
 }
 
 function catalogPage(apps, categories, saved = false, homepage = false) {
-  const features = [...new Set(apps.flatMap(app => [...(app.tags || []), ...(app.catalogKeywords || [])]).filter(Boolean))].sort((a, b) => a.localeCompare(b)).slice(0, 80);
-  const platforms = [['', 'All platforms', '⊙'], ['Windows', 'Windows', '⊞'], ['macOS', 'macOS', '●'], ['Linux', 'Linux', '◈']];
-  const title = saved ? escape('Saved apps') : 'The catalog,<br><span>filtered your way.</span>';
+  const features = [...new Set(apps.flatMap(app => [...(app.tags || []), ...(app.catalogKeywords || [])]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  const platforms = [['', 'All platforms', '⊙'], ['Windows', 'Windows', icon(faWindows)], ['macOS', 'macOS', icon(faApple)], ['Linux', 'Linux', icon(faLinux)]];
+  const title = saved ? escape('Saved apps') : 'Explore Rust software';
   const intro = saved ? 'Your saved tools, kept in this browser.' : 'Find software by the workflow you have, the platform you use, or the stars it has earned.';
   const headingTag = homepage ? 'h2' : 'h1';
   return `<section class="catalog-intro"><${headingTag}>${title}</${headingTag}><p>${escape(intro)}</p></section>
@@ -175,7 +203,7 @@ function catalogPage(apps, categories, saved = false, homepage = false) {
     <label class="compact-filter">Sort<select name="sort"><option value="suggested">Suggested</option><option value="az">Name</option><option value="stars">Stars</option><option value="recent">Recently updated</option></select></label>
     <button type="button" class="secondary clear-filter" id="clear-filters">Clear</button></div>
     <input class="state-input" type="hidden" name="category" value=""><input class="state-input" type="hidden" name="license" value="">
-    <div class="catalog-categories" aria-label="Filter by category"><button type="button" class="category-choice" data-category-choice="" aria-pressed="true">All apps <span>${apps.length}</span></button>${categories.map(c => `<button type="button" class="category-choice" data-category-choice="${escape(c.slug)}" aria-pressed="false">${escape(c.name)} <span>${c.count}</span></button>`).join('')}</div>
+    <div class="catalog-categories" aria-label="Filter by category"><button type="button" class="category-choice" data-category-choice="" aria-pressed="true">All apps <span>${apps.length}</span></button>${categories.map(c => `<button type="button" class="category-choice" data-category-choice="${escape(c.slug)}" data-tone="${categoryArt[c.slug]?.[1] || 'blue'}" aria-pressed="false">${escape(c.name)} <span>${c.count}</span></button>`).join('')}</div>
   </form><p id="result-status" class="result-status" aria-live="polite">${saved ? 'Loading saved apps…' : `Showing ${Math.min(24, apps.length)} of ${apps.length} applications`}</p>
   <div id="results" aria-busy="false">${cards(saved ? [] : apps.slice(0, 24))}</div>${saved ? '<a hidden id="find-apps" class="primary" href="/explore">Explore software →</a><noscript>Enable JavaScript to view saved apps.</noscript>' : ''}
   <a id="fallback" class="text-link" href="/categories">Browse the full catalog by category →</a><button id="more-results" class="secondary more" type="button" hidden>Load more</button>`;
@@ -286,7 +314,7 @@ export function detail(app, related, replacements) {
             <span id="device-status" role="status"></span>
           </div>
           <script type="module" src="/device.js"></script>
-          ${builds ? `<details class="files"><summary>All verified builds &middot; ${escape(app.previousVersion ? 'Earlier release ' + app.previousVersion : app.stable)}</summary>
+          ${builds ? `<details class="files"><summary>Publisher builds &middot; ${escape(app.previousVersion ? 'Earlier release ' + app.previousVersion : app.stable)}</summary>
             <div id="builds" class="binaries">${builds}</div></details>` : ''}
           ${app.releaseUrl ? `<a class="text-link" href="${escape(app.releaseUrl)}">Official release &#8599;</a>` : ''}
         </section>

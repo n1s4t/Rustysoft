@@ -16,9 +16,9 @@ export function saveButton(app, showLabel = false) {
   </button>`;
 }
 
-export function logo(app, large = false) {
+export function logo(app, large = false, eager = large) {
   const tint = categoryArt[app.category]?.[1] || 'blue';
-  const image = app.logo ? `<img alt="" width="40" height="40" decoding="async" loading="${large ? 'eager' : 'lazy'}" referrerpolicy="no-referrer" src="${escape(app.logo)}">` : '';
+  const image = app.logo ? `<img alt="" width="40" height="40" decoding="async" loading="${eager ? 'eager' : 'lazy'}" referrerpolicy="no-referrer" src="${escape(app.logo)}">` : '';
   return `<span class="app-mark ${tint} ${large ? 'detail-mark' : ''}" aria-hidden="true">${escape(app.mark)}${image}</span>`;
 }
 
@@ -30,7 +30,7 @@ export function starCount(app, full = false) {
 }
 
 export function card(app) {
-  return `<article class="card"><a class="card-link" href="/software/${escape(app.slug)}">
+  return `<article class="card" data-tone="${['blue','pink','green','violet'][app.slug.charCodeAt(0) % 4]}"><a class="card-link" href="/software/${escape(app.slug)}">
     <div class="card-top">${logo(app)}<div><h3>${escape(app.name)}</h3><small>${escape(app.categoryName)}</small></div></div>
     <p>${escape(app.description)}</p>
     ${app.replaces?.length ? `<div class="replacement">Alternative to <strong>${escape(app.replaces[0])}</strong></div>` : ''}

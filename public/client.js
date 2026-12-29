@@ -131,59 +131,58 @@ window.addEventListener('storage', event => {
 window.addEventListener('pageshow', refreshBookmarks);
 updateBookmarks();
 
-const homeSearch = document.querySelector('#home-search');
-if (homeSearch) {
-  const chips = document.querySelectorAll('[data-category]');
-  const grid = document.querySelector('#home-results .grid');
-  const featured = [...grid.children];
-  const title = document.querySelector('#home-title');
-  const all = document.querySelector('#all-matches');
-  let category = '';
-  let timer;
-  let catalog;
-  async function showMatches() {
-    catalog ??= Promise.all([
-      fetch('/api/search.json').then(response => {
-        if (!response.ok) throw new Error('Search index unavailable');
-        return response.json();
-      }),
-      import('./card.js'), import('./search.js')
-    ]);
-    try {
-      const [apps, { card }, { searchCatalog }] = await catalog;
-      const q = homeSearch.value.trim();
-      const matches = searchCatalog(apps, { q, category, sort: 'stars' });
-      const active = Boolean(q || category);
-      title.textContent = active ? (matches.length ? `${matches.length} matching ${matches.length === 1 ? 'app' : 'apps'}` : 'No matches. Try another name or category.') : 'Featured applications';
-      if (active) grid.innerHTML = matches.slice(0, 9).map(card).join('');
-      else grid.replaceChildren(...featured);
-      all.hidden = !active || matches.length <= 9;
-      all.href = '/explore?' + new URLSearchParams({ q, category, sort: 'stars' });
-      updateBookmarks();
-    } catch {
-      catalog = null;
-      title.textContent = 'Live search unavailable. Browse by category.';
-      grid.replaceChildren(...featured);
-      all.hidden = true;
+const header = document.querySelector('.header');
+const pin = () => header.classList.toggle('pinned', scrollY > 16);
+pin();
+addEventListener('scroll', pin, { passive: true });
+
+async function showStars() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem('repo-count'));
+    let count = cached?.count;
+    if (!cached || Date.now() - cached.time > 900000) {
+      const response = await fetch('https://api.github.com/repos/n1s4t/Rustysoft', { referrerPolicy: 'no-referrer' });
+      if (!response.ok) return;
+      count = (await response.json()).stargazers_count;
+      sessionStorage.setItem('repo-count', JSON.stringify({ count, time: Date.now() }));
     }
-  }
-  title.setAttribute('aria-live', 'polite');
-  homeSearch.addEventListener('input', () => {
-    clearTimeout(timer);
-    timer = setTimeout(showMatches, 120);
-  });
-  for (const chip of chips) {
-    chip.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      category = chip.dataset.category;
-      for (const item of chips) item.setAttribute('aria-current', String(item === chip));
-      showMatches();
+    if (!Number.isInteger(count)) return;
+    const label = document.querySelector('#repo-stars');
+    label.textContent = new Intl.NumberFormat('en', { notation: 'compact' }).format(count);
+    label.parentElement.setAttribute('aria-label', 'RustySoft on GitHub, ' + count + ' stars (opens a new tab)');
+  } catch { /* The repository link remains usable offline. */ }
+}
+showStars();
+
+const finder = document.querySelector('.finder');
+if (finder) {
+  const programs = [...finder.querySelectorAll('.programs button')];
+  const matches = finder.querySelectorAll('.match');
+  const toggle = finder.querySelector('#play-demo');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0, timer;
+  function select(index) {
+    current = index;
+    programs.forEach((button, i) => {
+      button.setAttribute('aria-pressed', i === current);
+      matches[i].hidden = i !== current;
     });
   }
-  homeSearch.form.addEventListener('formdata', event => {
-    if (category) event.formData.set('category', category);
-  });
+  function play(enabled) {
+    clearInterval(timer);
+    finder.classList.toggle('playing', enabled);
+    toggle.textContent = enabled ? 'Pause' : 'Play';
+    if (enabled) timer = setInterval(() => {
+      if (!document.hidden) select((current + 1) % programs.length);
+    }, 4500);
+  }
+  toggle.hidden = false;
+  toggle.onclick = () => play(!finder.classList.contains('playing'));
+  programs.forEach((button, i) => button.onclick = () => { play(false); select(i); });
+  finder.addEventListener('focusin', event => { if (event.target !== toggle) play(false); });
+  matches.forEach(match => match.addEventListener('pointerenter', () => play(false)));
+  motion.addEventListener('change', () => play(false));
+  play(!motion.matches);
 }
 
 if (searchInput?.id === 'alternative-search') {
@@ -216,7 +215,6 @@ if (filters) {
   let visible = 24;
   let timer;
   const pageSize = 24;
-  const params = new URLSearchParams(location.search);
   function syncControlsFromURL() {
     for (const [key, fallback] of fields) {
       const field = filters.elements.namedItem(key);
@@ -236,6 +234,51 @@ if (filters) {
     ]);
     if (!response.ok) throw new Error('Catalog unavailable');
     const apps = await response.json();
+    const hero = document.querySelector('#hero-search');
+    if (hero) {
+      const list = document.querySelector('#suggestions');
+      const container = hero.closest('.home-search-copy');
+      let delay;
+      function close() {
+        clearTimeout(delay);
+        list.hidden = true;
+      }
+      function suggest() {
+        close();
+        const q = hero.value.trim();
+        if (!q) return;
+        delay = setTimeout(() => {
+          const matches = searchCatalog(apps, { q });
+          const links = matches.slice(0, 4).map(app => {
+            const link = document.createElement('a');
+            link.href = '/software/' + app.slug;
+            link.textContent = app.name;
+            const category = document.createElement('small');
+            category.textContent = app.categoryName;
+            link.append(category);
+            return link;
+          });
+          list.replaceChildren(...links);
+          list.hidden = !links.length;
+        }, 110);
+      }
+      hero.addEventListener('input', suggest);
+      hero.addEventListener('focus', () => { if (list.hidden) suggest(); });
+      container.addEventListener('focusout', event => {
+        if (!container.contains(event.relatedTarget)) close();
+      });
+      container.addEventListener('keydown', event => {
+        if (list.hidden) return;
+        const items = [hero, ...list.children];
+        const index = items.indexOf(event.target);
+        if (event.key === 'Escape') { hero.focus(); close(); }
+        if (index >= 0 && ['ArrowUp', 'ArrowDown'].includes(event.key)) {
+          event.preventDefault();
+          items[(index + (event.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length].focus();
+        }
+      });
+      if (document.activeElement === hero) suggest();
+    }
     function getCard(app) {
       if (!cards.has(app.slug)) {
         const template = document.createElement('template');
@@ -250,7 +293,7 @@ if (filters) {
       const matched = searchCatalog(pool, criteria);
       const query = new URLSearchParams();
       for (const [key, value] of Object.entries(criteria)) {
-        if (value && !(key === 'sort' && value === 'az')) query.set(key, value);
+        if (value && !(key === 'sort' && value === 'suggested')) query.set(key, value);
       }
       history.replaceState(history.state, '', location.pathname + (query.size ? '?' + query : '') + location.hash);
       grid.replaceChildren(...matched.slice(0, visible).map(getCard));

@@ -22,6 +22,7 @@
     "refresh:github": "node scripts/refresh-github.mjs"
   },
   "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@vercel/analytics": "^2.0.1"
   }
 }
