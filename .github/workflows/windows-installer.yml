@@ -1,0 +1,26 @@
+name: Windows installer smoke tests
+on:
+  pull_request:
+    paths:
+      - 'public/*.ps1'
+      - 'tests/windows-installer.ps1'
+      - '.github/workflows/windows-installer.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'public/*.ps1'
+      - 'tests/windows-installer.ps1'
+      - '.github/workflows/windows-installer.yml'
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Windows PowerShell 5.1
+        shell: powershell
+        run: ./tests/windows-installer.ps1
+      - name: Validate PowerShell 7
+        shell: pwsh
+        run: ./tests/windows-installer.ps1

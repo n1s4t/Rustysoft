@@ -7,7 +7,7 @@ import { root } from './catalog.mjs';
 const config = JSON.parse(readFileSync(new URL('vercel.json', root), 'utf8'));
 const headers = Object.fromEntries(config.headers[0].headers.map(({ key, value }) => [key, value]));
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png',
-  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8' };
+  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8', '.ps1': 'text/plain; charset=utf-8', '.sha256': 'text/plain; charset=utf-8' };
 const port = Number(process.env.PORT || 3000);
 const host = process.env.RUSTYSOFT_HOST || '127.0.0.1';
 

@@ -6,6 +6,16 @@ Find Rust-powered desktop apps, developer tools, and command-line utilities for 
 
 **[Explore 765 apps](https://rustysoft.vercel.app/explore)** · [Browse categories](https://rustysoft.vercel.app/categories) · [Compare alternatives](https://rustysoft.vercel.app/alternatives) · [Saved apps](https://rustysoft.vercel.app/saved) · **[Suggest a tool](https://github.com/n1s4t/Rustysoft/issues/new?template=tool.yml)**
 
+## RustySoft for Windows
+
+[Installation instructions and direct download](https://rustysoft.vercel.app/install). Review [the installer](https://rustysoft.vercel.app/install.ps1) before running:
+
+```powershell
+irm https://rustysoft.vercel.app/install.ps1 | iex
+```
+
+The PowerShell companion uses WinGet for supported packages. Run `rustysoft help` for commands. It does not change execution policy or silently install third-party software.
+
 ## What do you use today?
 
 | I use… | I want to… | Try this Rust app |
@@ -90,3 +100,4 @@ Run browser tests in a second terminal. They use Microsoft Edge by default. Set 
 ## Help improve a listing
 
 [Report a broken link or incorrect listing](https://github.com/n1s4t/Rustysoft/issues/new). Include the RustySoft page, what needs correcting, and a link to the official source if you have one.
+

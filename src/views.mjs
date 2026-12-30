@@ -88,7 +88,7 @@ export function layout(title, active, content, route = active || '/', app, histo
         </nav>
       </div>
       <div class="station-base">
-        <nav aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://fontawesome.com/license/free">Font Awesome (CC BY 4.0)</a></nav>
+        <nav aria-label="Site information"><a href="/install">Windows CLI</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://fontawesome.com/license/free">Font Awesome (CC BY 4.0)</a></nav>
         <button type="button" id="train-motion" hidden>Pause train</button><a href="#main">Back to top ↑</a>
       </div>
     </div>
@@ -146,13 +146,13 @@ function starChart(history) {
   return `<div class="star-heading"><h3>Star history</h3><strong>★ ${history.total.toLocaleString('en-US')}</strong></div>
     <svg viewBox="0 0 500 110" role="img" aria-label="${history.total} current GitHub stars since ${date(start)}">
       <defs>
-        <linearGradient id="sunset-fill" x2="0" y2="1"><stop stop-color="#ffc082" stop-opacity=".44"/><stop offset="1" stop-color="#ffc082" stop-opacity=".02"/></linearGradient>
-        <pattern id="plot-grid" width="22" height="21" patternUnits="userSpaceOnUse" x="8" y="16"><path d="M22 0H0V21" fill="none" stroke="#a6d8c9" opacity=".26"/></pattern>
+        <linearGradient id="sunset-fill" x2="0" y2="1"><stop stop-color="var(--showcase-accent)" stop-opacity=".44"/><stop offset="1" stop-color="var(--showcase-accent)" stop-opacity=".02"/></linearGradient>
+        <pattern id="plot-grid" width="22" height="21" patternUnits="userSpaceOnUse" x="8" y="16"><path d="M22 0H0V21" fill="none" stroke="var(--showcase-muted)" opacity=".26"/></pattern>
       </defs>
       <rect x="8" y="8" width="484" height="93" fill="url(#plot-grid)"/>
       <path fill="url(#sunset-fill)" d="${path}V101H8Z"/>
-      <path d="${path}" stroke="#ffb879" stroke-width="3" fill="none" stroke-linejoin="round"/>
-      <g fill="#ffda99" stroke="#173b3c" stroke-width="1.5">${points.join('')}</g>
+      <path d="${path}" stroke="var(--showcase-accent)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+      <g fill="var(--showcase-accent)" stroke="var(--showcase-start)" stroke-width="1.5">${points.join('')}</g>
     </svg>
     <div class="star-dates"><time>${date(start)}</time><time>${date(end)}</time></div>
     <small>${history.total === 1 ? 'First star on ' + date(Date.parse(Object.keys(history.days)[0])) : 'Current stars by date added'} · Updated daily</small>`;
@@ -177,7 +177,7 @@ export function home(apps, categories, history) {
         <button class="key" type="button" aria-label="Focus homepage search">/</button>
       </form>
       <div id="suggestions" hidden aria-label="Suggested apps" role="region"></div>
-      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a></div>
+      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a><a href="/install">Install RustySoft for Windows</a></div>
     </div>
     <aside class="finder" aria-labelledby="picks-heading">
       <div class="finder-head"><h2 id="picks-heading">What do you use?</h2><button type="button" hidden id="play-demo">Pause</button></div>
@@ -355,6 +355,31 @@ function comparison(app, [original,,use,notes]) {
   return `<div class="comparison"><h3>${escape(original)} <span class="tag">${label}</span></h3><p>${escape(difference)}</p></div>`;
 }
 
+// Match only command shapes the Windows companion accepts; never evaluate catalog text.
+export function windowsCliPackage(app) {
+  if (!app.platforms.includes('Windows') || app.repositoryUnavailable || app.unofficial || app.reportedAdvisories) return null;
+  const id = '[A-Za-z0-9][A-Za-z0-9._-]{0,127}';
+  const patterns = [
+    new RegExp('^winget install -e --id (' + id + ')$', 'i'),
+    new RegExp('^winget install --id=(' + id + ') -e$', 'i'),
+    new RegExp('^winget install (' + id + ')$', 'i')
+  ];
+  const ids = new Set(app.installers.filter(item => item.name.toLowerCase() === 'winget')
+    .flatMap(item => patterns.map(pattern => pattern.exec(item.command)?.[1]).filter(Boolean)));
+  return ids.size === 1 ? [...ids][0] : null;
+}
+
+function copyCommand(name, command) {
+  return `<div class="command"><strong>${escape(name)}</strong><div><code>${escape(command)}</code><button type="button" class="secondary copy" aria-label="Copy ${escape(name)} command">Copy</button></div></div>`;
+}
+
+export function windowsInstallList(apps) {
+  const supported = apps.filter(app => windowsCliPackage(app));
+  return `<section class="panel" id="supported-apps"><h2>Install supported Windows apps (${supported.length})</h2>
+    <p>Choose an app and copy its command. Requires the <a href="/install">RustySoft companion</a> and WinGet. Each app opens its own download and installation page.</p>
+    <div class="install-directory">${supported.map(app => `<article class="install-entry"><a href="/software/${escape(app.slug)}">${escape(app.name)}</a>${copyCommand('RustySoft: ' + app.name, 'rustysoft install ' + app.slug)}</article>`).join('')}</div></section>`;
+}
+
 export function detail(app, related, replacements) {
   if (app.repositoryUnavailable) {
     return `<section class="page-intro"><a href="/explore">← Explore apps</a>
@@ -403,6 +428,9 @@ export function detail(app, related, replacements) {
           ${builds ? `<details class="files"><summary>Publisher builds &middot; ${escape(app.previousVersion ? 'Earlier release ' + app.previousVersion : app.stable)}</summary>
             <div id="builds" class="binaries">${builds}</div></details>` : ''}
           ${app.releaseUrl ? `<a class="text-link" href="${escape(app.releaseUrl)}">Official release &#8599;</a>` : ''}
+          ${app.installers.length ? `<div class="quick-install"><h3>Install with a package manager</h3><p>Copy a command for your system. Review publisher instructions and use a package manager you trust.</p>
+            ${app.installers.map(({name,command}) => copyCommand(name,command)).join('')}
+            ${windowsCliPackage(app) ? `<h3>Install using RustySoft for Windows</h3><p><a href="/install">Get the RustySoft companion</a> first, then run:</p>${copyCommand('RustySoft', 'rustysoft install ' + app.slug)}` : ''}</div>` : ''}
         </section>
         <section class="panel sources"><h2>Where the download comes from</h2>
           <p>Available files link directly to the publisher's GitHub release, with the operating system and processor identified from the filename. RustySoft does not host or independently verify the files.</p>
@@ -423,8 +451,7 @@ export function detail(app, related, replacements) {
         <section class="panel install"><h2>Installation</h2>
           <p>${app.slug === 'atuin' ? 'Install Atuin, configure the shell integration, then restart your terminal.' : 'Follow the publisher instructions for your operating system.'}</p>
           <a class="primary" href="${escape(app.guide)}">${app.guide.endsWith('#readme') ? 'Project README' : 'Installation guide'} &#8599;</a>
-          ${app.installers.length ? `<h3>Package managers</h3><p>Choose one manager already available on your system. Package availability depends on your configured repositories.</p>
-          ${app.installers.map(({name,command}) => `<div class="command"><strong>${escape(name)}</strong><div><code>${escape(command)}</code><button type="button" class="secondary copy" aria-label="Copy ${escape(name)} command">Copy</button></div></div>`).join('')}` : ''}
+
         </section>
         <section class="panel faq"><h2>Support and FAQ</h2>
           ${(app.funding || []).filter(item => item?.url).length ? `<p>Official funding links documented by the project:</p><div class="support-links">${app.funding.filter(item => item?.url).map(item => `<a class="secondary" href="${escape(item.url)}" rel="noreferrer">${escape(item.platform || 'Project funding')} &#8599;</a>`).join('')}</div>` : ''}
@@ -453,3 +480,4 @@ export function alternativePage(alternatives, apps) {
 }
 
 export const simplePage = (title, body) => `<section class="page-intro prose"><h1>${escape(title)}</h1>${body}</section>`;
+
