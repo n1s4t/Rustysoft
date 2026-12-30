@@ -183,6 +183,7 @@ test('catalog search, replacement aliases, category filters and installation lin
     assert.equal(page.url(), base + '/software/zed');
     assert.match(await page.locator('.metrics').innerText(), /GitHub stars/);
     assert.equal(await page.locator('.install .primary').getAttribute('href'), 'https://zed.dev/docs/installation');
+    await page.getByText('Installation commands', { exact: true }).click();
     assert.match(await page.locator('.command code').first().innerText(), /ZedIndustries.Zed/);
     await page.locator('.copy').first().click();
     await page.getByText(/^(Copied|Selected)$/).waitFor();
@@ -369,10 +370,16 @@ test('Windows CLI install page serves a copyable installer and matching checksum
   const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
   try {
     await page.goto(base);
-    await page.getByRole('link', { name: 'Install RustySoft for Windows' }).click();
+    await page.getByRole('link', { name: 'Download RustySoft for Windows' }).click();
     assert.equal(new URL(page.url()).pathname, '/install');
+    assert.equal(await page.locator('.command:visible').count(), 0);
+    const saved = page.waitForEvent('download');
+    await page.getByRole('link', { name: 'Download for Windows', exact: true }).click();
+    assert.equal((await saved).suggestedFilename(), 'install.ps1');
+    assert.match(await page.locator('#download-note').innerText(), /install\.ps1/);
+    await page.getByText('Manual setup and removal').click();
     await page.getByRole('button', { name: 'Copy RustySoft install command' }).waitFor();
-    assert.equal(await page.getByRole('link', { name: 'Download installer (.ps1)' }).getAttribute('href'), '/install.ps1');
+    assert.equal(await page.getByRole('link', { name: 'Download for Windows', exact: true }).getAttribute('href'), '/install.ps1');
     const installer = await page.request.get(base + '/install.ps1');
     const companion = await page.request.get(base + '/rustysoft.ps1');
     const checksum = await page.request.get(base + '/rustysoft.ps1.sha256');
@@ -396,16 +403,35 @@ test('homepage side panels follow the active theme and Windows commands are disc
     for (const background of await backgrounds()) assert.match(background, /rgb\(29, 37, 68\)/);
     await page.getByRole('button', { name: 'Switch to light theme' }).click();
     for (const background of await backgrounds()) assert.match(background, /rgb\(16, 60, 53\)/);
-    await page.getByRole('link', { name: 'Install RustySoft for Windows' }).click();
-    const entry = page.locator('.install-entry').filter({ has: page.getByRole('link', { name: 'ripgrep', exact: true }) });
-    await entry.waitFor();
-    await entry.getByRole('button').click();
+    await page.getByRole('link', { name: 'Download RustySoft for Windows' }).click();
+    await page.getByLabel('Choose software').selectOption('ripgrep');
+    assert.equal(await page.locator('.command:visible').count(), 1);
+    await page.getByRole('button', { name: 'Copy Windows app command' }).click();
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'rustysoft install ripgrep');
-    await entry.getByRole('link').click();
+    await page.locator('#app-details').click();
     const quickInstall = page.locator('.downloads .quick-install');
+    assert.equal(await quickInstall.locator('.command:visible').count(), 0);
+    await quickInstall.locator('summary').click();
     await quickInstall.getByRole('button', { name: 'Copy RustySoft command' }).click();
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'rustysoft install ripgrep');
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.deepEqual(errors, []);
+  } finally { await context.close(); }
+});
+
+test('Windows download is reachable from categories and mobile navigation', async () => {
+  const { context, page } = await pageWithChecks({ width: 320, height: 740 });
+  try {
+    for (const route of ['/categories', '/categories/editors']) {
+      await page.goto(base + route);
+      await page.getByRole('link', { name: 'Download RustySoft for Windows' }).click();
+      await page.waitForURL(base + '/install');
+      assert.ok(await page.getByRole('link', { name: 'Download for Windows', exact: true }).isVisible());
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
+    await page.goto(base + '/explore');
+    await page.getByRole('button', { name: 'Navigation menu' }).click();
+    await page.getByRole('link', { name: 'Download', exact: true }).click();
+    await page.waitForURL(base + '/install');
   } finally { await context.close(); }
 });

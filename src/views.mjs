@@ -59,7 +59,7 @@ export function layout(title, active, content, route = active || '/', app, histo
   <header class="header"><div class="wrap header-inner">
     <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
     <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Navigation menu" hidden><span aria-hidden="true"></span></button>
-    <nav id="main-nav" aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
+    <nav id="main-nav" aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}${link('/install', 'Download')}</nav>
     <div class="header-actions">
       <a href="/explore#catalog-search" class="nav-search" aria-label="Search software">${glass}<span>Search</span></a>
       <a class="repo" href="https://github.com/n1s4t/Rustysoft" target="_blank" rel="noopener noreferrer" aria-label="RustySoft on GitHub (opens a new tab)">${icon(faGithub)}<span>GitHub</span><b aria-hidden="true">★</b><strong id="repo-stars">${history?.total ?? ''}</strong></a>
@@ -177,7 +177,7 @@ export function home(apps, categories, history) {
         <button class="key" type="button" aria-label="Focus homepage search">/</button>
       </form>
       <div id="suggestions" hidden aria-label="Suggested apps" role="region"></div>
-      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a><a href="/install">Install RustySoft for Windows</a></div>
+      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a><a class="primary get-windows" href="/install">Download RustySoft for Windows</a></div>
     </div>
     <aside class="finder" aria-labelledby="picks-heading">
       <div class="finder-head"><h2 id="picks-heading">What do you use?</h2><button type="button" hidden id="play-demo">Pause</button></div>
@@ -289,7 +289,7 @@ export function explore(apps, categories, saved = false) {
 }
 
 export function categoryPage(category, apps) {
-  return `<div class="page-intro"><a class="back" href="/categories">← All categories</a><h1>${escape(category.name)}</h1><p>${apps.length} ${apps.length === 1 ? 'application' : 'applications'}</p></div>${cards(apps)}`;
+  return `<div class="page-intro"><a class="back" href="/categories">← All categories</a><h1>${escape(category.name)}</h1><p>${apps.length} ${apps.length === 1 ? 'application' : 'applications'}</p><a class="secondary" href="/install">Download RustySoft for Windows</a></div>${cards(apps)}`;
 }
 
 const dateLabel = value => value ? new Date(value).toLocaleDateString('en-US', {
@@ -374,10 +374,45 @@ function copyCommand(name, command) {
 }
 
 export function windowsInstallList(apps) {
-  const supported = apps.filter(app => windowsCliPackage(app));
-  return `<section class="panel" id="supported-apps"><h2>Install supported Windows apps (${supported.length})</h2>
-    <p>Choose an app and copy its command. Requires the <a href="/install">RustySoft companion</a> and WinGet. Each app opens its own download and installation page.</p>
-    <div class="install-directory">${supported.map(app => `<article class="install-entry"><a href="/software/${escape(app.slug)}">${escape(app.name)}</a>${copyCommand('RustySoft: ' + app.name, 'rustysoft install ' + app.slug)}</article>`).join('')}</div></section>`;
+  const supported = apps.filter(app => windowsCliPackage(app) && /^[a-z0-9][a-z0-9-]{0,99}$/.test(app.slug))
+    .sort((a,b) => a.name.localeCompare(b.name, 'en'));
+  return `<div class="windows-download">
+    <section class="download-hero">
+      <div class="windows-mark">${icon(faWindows)}</div>
+      <h1>RustySoft for Windows</h1>
+      <p>Find and install Rust apps from your terminal with the RustySoft command-line companion.</p>
+      <a class="primary" href="/install.ps1" download="install.ps1">Download for Windows</a>
+      <small>PowerShell installer (.ps1) · Windows 10 or 11 · Requires WinGet for apps</small>
+      <div id="download-note" role="status"></div>
+    </section>
+    <section class="panel">
+      <h2>How to install</h2>
+      <ol><li>Save <code>install.ps1</code> and review it in a text editor.</li>
+      <li>If you trust the script, right-click it and choose <strong>Run with PowerShell</strong>.</li>
+      <li>Open a new terminal to use RustySoft.</li></ol>
+      <details><summary>Manual setup and removal</summary>
+        <p>The installer adds RustySoft to your user PATH. If scripts are blocked, follow your organization’s policy or <a href="/explore?platform=Windows">browse Windows apps</a>.</p>
+        <p>Only use this shortcut if you trust the installer. It runs the downloaded script immediately.</p>
+        ${copyCommand('RustySoft install', 'irm https://rustysoft.vercel.app/install.ps1 | iex')}
+        <p>The installer checks the <a href="/rustysoft.ps1">companion script</a> against its <a href="/rustysoft.ps1.sha256">SHA-256 digest</a>. This is not a digital signature.</p>
+        <p>Run the installer again to update. Use <code>rustysoft self-uninstall</code> to remove the companion and keep installed apps.</p>
+      </details>
+    </section>
+    <section class="panel" id="supported-apps">
+      <h2>Install a Windows app</h2>
+      <p>Already have RustySoft? Choose from ${supported.length} apps to see one install command.</p>
+      <div id="app-picker" hidden>
+        <label for="windows-app">Choose software</label>
+        <select id="windows-app"><option value="">Select an app</option>${supported.map(app => `<option value="${escape(app.slug)}">${escape(app.name)}</option>`).join('')}</select>
+        <div id="install-choice" hidden aria-live="polite">
+          ${copyCommand('Windows app', '')}
+          <a class="text-link" id="app-details">View publisher downloads</a>
+        </div>
+      </div>
+      <a class="text-link" href="/explore?platform=Windows">Browse all Windows apps</a>
+      <script type="module" src="/windows-picker.js"></script>
+    </section>
+  </div>`;
 }
 
 export function detail(app, related, replacements) {
@@ -428,9 +463,9 @@ export function detail(app, related, replacements) {
           ${builds ? `<details class="files"><summary>Publisher builds &middot; ${escape(app.previousVersion ? 'Earlier release ' + app.previousVersion : app.stable)}</summary>
             <div id="builds" class="binaries">${builds}</div></details>` : ''}
           ${app.releaseUrl ? `<a class="text-link" href="${escape(app.releaseUrl)}">Official release &#8599;</a>` : ''}
-          ${app.installers.length ? `<div class="quick-install"><h3>Install with a package manager</h3><p>Copy a command for your system. Review publisher instructions and use a package manager you trust.</p>
+          ${app.installers.length ? `<details class="quick-install"><summary>Installation commands</summary><p>Copy a command for your system. Review publisher instructions and use a package manager you trust.</p>
             ${app.installers.map(({name,command}) => copyCommand(name,command)).join('')}
-            ${windowsCliPackage(app) ? `<h3>Install using RustySoft for Windows</h3><p><a href="/install">Get the RustySoft companion</a> first, then run:</p>${copyCommand('RustySoft', 'rustysoft install ' + app.slug)}` : ''}</div>` : ''}
+            ${windowsCliPackage(app) ? `<h3>Install using RustySoft for Windows</h3><p><a href="/install">Get the RustySoft companion</a> first, then run:</p>${copyCommand('RustySoft', 'rustysoft install ' + app.slug)}` : ''}</details>` : ''}
         </section>
         <section class="panel sources"><h2>Where the download comes from</h2>
           <p>Available files link directly to the publisher's GitHub release, with the operating system and processor identified from the filename. RustySoft does not host or independently verify the files.</p>

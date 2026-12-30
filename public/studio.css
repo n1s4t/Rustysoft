@@ -775,12 +775,32 @@ html[data-theme="dark"] :is(.station-repo,#train-motion,.station-base) { border-
 .quick-install { border-top:1px solid var(--line); margin-top:20px; padding-top:16px; }
 .quick-install h3 { margin:0 0 8px; }
 .quick-install p { color:var(--muted); font-size:14px; }
-.install-directory { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-.install-entry { min-width:0; padding:16px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
-.install-entry > a { font-weight:700; color:var(--accent); }
-.install-entry .command { margin-top:10px; }
-.install-entry code { min-width:0; }
-.install-entry .copy { flex-shrink:0; min-height:44px; }
-@media(max-width:680px) { .install-directory { grid-template-columns:1fr; } }
 .quick-install h3:not(:first-child) { margin-top:22px; }
 .quick-install .copy { min-height:44px; }
+
+.header nav a[href="/install"] { color:var(--accent); font-weight:700; }
+.home-search-links { align-items:center; }
+.home-search-links .get-windows { flex-basis:auto; }
+.windows-download { max-width:720px; margin:auto; }
+.download-hero { text-align:center; padding:clamp(32px,5vw,64px) 0 14px; }
+.windows-mark { display:grid; place-items:center; margin:auto; width:56px; height:56px; background:var(--surface-raised); color:var(--accent); border-radius:16px; }
+.windows-mark svg { width:27px; height:27px; }
+.download-hero h1 { font-size:clamp(32px,4vw,52px); letter-spacing:-.055em; margin:16px 0 10px; line-height:1.08; }
+.download-hero p { color:var(--muted); max-width:48ch; margin:0 auto 22px; line-height:1.5; }
+.download-hero .primary { padding:15px 26px; font-size:16px; border-radius:12px; }
+.download-hero small { display:block; margin:12px auto; color:var(--muted); line-height:1.5; }
+.windows-download ol { padding-left:22px; line-height:1.65; }
+.windows-download li + li { margin-top:6px; }
+.windows-download details { border-top:1px solid var(--line); }
+.windows-download summary, .quick-install summary { font-weight:650; cursor:pointer; color:var(--accent); padding-block:14px; }
+.windows-download a:not(.primary) { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+.windows-download .command code { min-width:0; }
+.windows-download .copy { min-height:44px; flex-shrink:0; }
+#app-picker { margin:18px 0; }
+#app-picker label { font-weight:600; }
+#app-picker select { font-size:16px; }
+#app-details { display:inline-block; margin-top:12px; }
+@media(min-width:1101px) and (max-width:1220px) { .header nav { gap:15px; } }
+.windows-download .panel + .panel { margin-top:16px; }
+.windows-download .panel h2 { margin-top:0; }
+#download-note:not(:empty) { color:var(--accent); font-size:14px; margin-top:12px; }
