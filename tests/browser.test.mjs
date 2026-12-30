@@ -385,3 +385,27 @@ test('Windows CLI install page serves a copyable installer and matching checksum
     assert.deepEqual(errors, []);
   } finally { await context.close(); }
 });
+
+test('homepage side panels follow the active theme and Windows commands are discoverable', async () => {
+  const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
+  try {
+    await context.grantPermissions(['clipboard-read','clipboard-write']);
+    await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+    await page.goto(base);
+    const backgrounds = () => page.locator('.finder, .star-chart').evaluateAll(nodes => nodes.map(node => getComputedStyle(node).backgroundImage));
+    for (const background of await backgrounds()) assert.match(background, /rgb\(29, 37, 68\)/);
+    await page.getByRole('button', { name: 'Switch to light theme' }).click();
+    for (const background of await backgrounds()) assert.match(background, /rgb\(16, 60, 53\)/);
+    await page.getByRole('link', { name: 'Install RustySoft for Windows' }).click();
+    const entry = page.locator('.install-entry').filter({ has: page.getByRole('link', { name: 'ripgrep', exact: true }) });
+    await entry.waitFor();
+    await entry.getByRole('button').click();
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'rustysoft install ripgrep');
+    await entry.getByRole('link').click();
+    const quickInstall = page.locator('.downloads .quick-install');
+    await quickInstall.getByRole('button', { name: 'Copy RustySoft command' }).click();
+    assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'rustysoft install ripgrep');
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert.deepEqual(errors, []);
+  } finally { await context.close(); }
+});

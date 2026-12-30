@@ -3,7 +3,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { alternatives, importSeed, openCatalog, readCatalog, root } from './catalog.mjs';
-import { agentsPage, alternativePage, categoryPage, categoryTiles, detail, explore, home, layout, simplePage } from './views.mjs';
+import { agentsPage, alternativePage, categoryPage, categoryTiles, detail, explore, home, layout, simplePage, windowsInstallList } from './views.mjs';
 import { restoreSnapshot } from './sync.mjs';
 import details from '../catalog/details.json' with { type: 'json' };
 import { enrich } from './profile.mjs';
@@ -131,7 +131,7 @@ page('install.html', 'Install RustySoft', '/install', simplePage('RustySoft for 
     <div class="command"><div><code>rustysoft install ripgrep</code><button type="button" class="secondary copy" aria-label="Copy package install command">Copy</button></div></div>
     <p>Use <code>rustysoft help</code> for more commands. Install, update and uninstall show the exact WinGet package and request confirmation. Some packages require their own elevation or license acceptance. Unsupported apps have publisher instructions on their catalog pages.</p>
     <p>Run the installer again to update the companion. Run <code>rustysoft self-uninstall</code> to remove the companion and its PATH entry without removing apps.</p>
-  </section>`);
+  </section>` + windowsInstallList(apps));
 page('about.html', 'About', '/about', simplePage('About RustySoft', '<p>RustySoft is an independent directory for discovering modern applications, with an emphasis on projects in the Rust ecosystem.</p><p>Listings point to upstream project pages and release notes. Source links and verification dates are available on application pages.</p>'));
 page('privacy.html', 'Privacy', '/privacy', simplePage('Privacy', '<p>RustySoft uses Vercel Web Analytics to measure site visits and page views. RustySoft has no user accounts or advertising trackers. Your theme and saved app identifiers stay in local browser storage. Clearing site data removes them. The repository star count and some project images load from GitHub, which receives the image request and your IP address.</p><p>Device detection and catalog searches run in your browser. Selecting Find downloads sends a request for the project release to GitHub, which receives your IP address. Search terms and filters appear in the page URL and can be visible to the hosting provider through standard request logs. External sites apply their own privacy policies.</p>'));
 page('terms.html', 'Terms', '/terms', simplePage('Terms', '<p>RustySoft provides software discovery information and links to upstream projects. Software is distributed by its respective publishers and each publisher sets its own license terms.</p><p>Review the upstream documentation for current compatibility, licensing, and download instructions.</p>'));
