@@ -97,6 +97,27 @@ window.addEventListener('pageshow', refreshBookmarks);
 updateBookmarks();
 
 const header = document.querySelector('.header');
+const menu = header.querySelector('.menu-toggle');
+const compact = matchMedia('(max-width: 900px)');
+const closeMenu = () => menu.setAttribute('aria-expanded', 'false');
+menu.hidden = false;
+menu.addEventListener('click', () => {
+  menu.setAttribute('aria-expanded', String(menu.getAttribute('aria-expanded') !== 'true'));
+});
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) closeMenu();
+});
+document.addEventListener('focusin', event => {
+  if (!menu.contains(event.target) && !header.querySelector('nav').contains(event.target)) closeMenu();
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    closeMenu();
+    menu.focus();
+  }
+});
+compact.addEventListener('change', closeMenu);
+window.addEventListener('pageshow', closeMenu);
 const pin = () => header.classList.toggle('pinned', scrollY > 16);
 pin();
 addEventListener('scroll', pin, { passive: true });

@@ -234,6 +234,7 @@ test('bookmarks persist, sync between tabs, and support keyboard removal', async
     const save = page.getByRole('button', { name: 'Save Meetily' });
     await save.click();
     assert.equal(await save.getAttribute('aria-pressed'), 'true');
+    await page.getByRole('button', { name: 'Navigation menu' }).click();
     await page.getByRole('link', { name: 'Saved', exact: true }).click();
     await page.reload();
     await page.getByText('Showing 1 of 1 application').waitFor();
@@ -329,4 +330,35 @@ test('theme follows the system until explicitly chosen and works without transit
   } finally {
     await context.close();
   }
+});
+
+test('compact navigation stays reachable and resets on desktop', async () => {
+  const { context, page, errors } = await pageWithChecks({ width: 320, height: 740 });
+  try {
+    await page.goto(base);
+    const menu = page.getByRole('button', { name: 'Navigation menu' });
+    const nav = page.locator('#main-nav');
+    for (const width of [320, 375, 390, 768, 900]) {
+      await page.setViewportSize({ width, height: 740 });
+      assert.ok(await page.locator('.nav-search').isVisible());
+      assert.ok((await page.locator('.header').boundingBox()).height <= 60);
+      assert.ok(await nav.isHidden());
+      await menu.press('Enter');
+      await page.keyboard.press('Tab');
+      assert.equal(await page.locator(':focus').innerText(), 'Explore');
+      await page.keyboard.press('Escape');
+      assert.ok(await nav.isHidden());
+      assert.ok(await menu.evaluate(button => button === document.activeElement));
+    }
+    await menu.click();
+    await page.setViewportSize({ width: 1024, height: 740 });
+    await menu.waitFor({ state: 'hidden' });
+    assert.ok(await nav.isVisible());
+    await page.setViewportSize({ width: 390, height: 740 });
+    await nav.waitFor({ state: 'hidden' });
+    await menu.click();
+    await nav.getByText('Categories', { exact: true }).click();
+    await page.waitForURL(base + '/categories');
+    assert.deepEqual(errors, []);
+  } finally { await context.close(); }
 });
