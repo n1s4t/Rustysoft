@@ -58,7 +58,8 @@ export function layout(title, active, content, route = active || '/', app, histo
   <a class="skip" href="#main">Skip to content</a>
   <header class="header"><div class="wrap header-inner">
     <a class="brand" href="/" aria-label="RustySoft home">${wordmark}</a>
-    <nav aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
+    <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Navigation menu" hidden><span aria-hidden="true"></span></button>
+    <nav id="main-nav" aria-label="Main navigation">${link('/explore', 'Explore')}${link('/categories', 'Categories')}${link('/alternatives', 'Alternatives')}${link('/agents', 'For agents')}${link('/saved', 'Saved')}</nav>
     <div class="header-actions">
       <a href="/explore#catalog-search" class="nav-search" aria-label="Search software">${glass}<span>Search</span></a>
       <a class="repo" href="https://github.com/n1s4t/Rustysoft" target="_blank" rel="noopener noreferrer" aria-label="RustySoft on GitHub (opens a new tab)">${icon(faGithub)}<span>GitHub</span><b aria-hidden="true">★</b><strong id="repo-stars">${history?.total ?? ''}</strong></a>
