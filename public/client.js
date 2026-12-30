@@ -1,7 +1,6 @@
 ﻿import { inject } from '/vercel-analytics.js';
 inject({ mode: 'production' });
 
-const root = document.documentElement;
 function discardFailedImage(image) {
   if (image.matches('.app-mark img')) image.remove();
 }
@@ -29,40 +28,6 @@ for (const button of document.querySelectorAll('.copy')) {
     setTimeout(() => { button.textContent = 'Copy'; }, 1800);
   });
 }
-const theme = document.querySelector('.theme');
-function updateThemeButton() {
-  const light = root.dataset.theme === 'light';
-  theme.textContent = light ? '\u263E' : '\u263C';
-  theme.setAttribute('aria-label', light ? 'Switch to dark theme' : 'Switch to light theme');
-}
-updateThemeButton();
-let switchingTheme = false;
-theme.addEventListener('click', async () => {
-  if (switchingTheme) return;
-  const change = () => {
-  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-  try {
-    localStorage.setItem('rustysoft-theme', root.dataset.theme);
-  } catch {
-    // Theme stays active for the current page.
-  }
-  updateThemeButton();
-  };
-  if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) { change(); return; }
-  switchingTheme = true;
-  const box = theme.getBoundingClientRect();
-  const x = box.left + box.width / 2, y = box.top + box.height / 2;
-  const radius = Math.hypot(Math.max(x, innerWidth-x), Math.max(y, innerHeight-y));
-  try {
-    const transition = document.startViewTransition(change);
-    await transition.ready;
-    const animation = root.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${radius}px at ${x}px ${y}px)`]}, {duration:600,easing:'cubic-bezier(.65,0,.35,1)',pseudoElement:'::view-transition-new(root)',fill:'both'});
-    await animation.finished;
-    await transition.finished;
-  } catch { /* The theme remains usable if animation is unavailable. */ }
-  finally { switchingTheme = false; }
-});
-
 const searchInput = document.querySelector('main input[type="search"]');
 for (const key of document.querySelectorAll('.key')) {
   key.addEventListener('click', () => key.closest('form, .searchbox')?.querySelector('input[type="search"]')?.focus());
