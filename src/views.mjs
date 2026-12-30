@@ -88,7 +88,7 @@ export function layout(title, active, content, route = active || '/', app, histo
         </nav>
       </div>
       <div class="station-base">
-        <nav aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://fontawesome.com/license/free">Font Awesome (CC BY 4.0)</a></nav>
+        <nav aria-label="Site information"><a href="/install">Windows CLI</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="https://fontawesome.com/license/free">Font Awesome (CC BY 4.0)</a></nav>
         <button type="button" id="train-motion" hidden>Pause train</button><a href="#main">Back to top ↑</a>
       </div>
     </div>
@@ -177,7 +177,7 @@ export function home(apps, categories, history) {
         <button class="key" type="button" aria-label="Focus homepage search">/</button>
       </form>
       <div id="suggestions" hidden aria-label="Suggested apps" role="region"></div>
-      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a></div>
+      <div class="home-search-links"><a href="#catalog">Browse ${apps.length} apps →</a><a href="/alternatives">Compare alternatives</a><a href="/install">Install RustySoft for Windows</a></div>
     </div>
     <aside class="finder" aria-labelledby="picks-heading">
       <div class="finder-head"><h2 id="picks-heading">What do you use?</h2><button type="button" hidden id="play-demo">Pause</button></div>
@@ -453,3 +453,4 @@ export function alternativePage(alternatives, apps) {
 }
 
 export const simplePage = (title, body) => `<section class="page-intro prose"><h1>${escape(title)}</h1>${body}</section>`;
+

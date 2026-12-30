@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { chromium } from 'playwright-core';
@@ -359,6 +360,28 @@ test('compact navigation stays reachable and resets on desktop', async () => {
     await menu.click();
     await nav.getByText('Categories', { exact: true }).click();
     await page.waitForURL(base + '/categories');
+    assert.deepEqual(errors, []);
+  } finally { await context.close(); }
+});
+
+
+test('Windows CLI install page serves a copyable installer and matching checksum', async () => {
+  const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
+  try {
+    await page.goto(base);
+    await page.getByRole('link', { name: 'Install RustySoft for Windows' }).click();
+    assert.equal(new URL(page.url()).pathname, '/install');
+    await page.getByRole('button', { name: 'Copy RustySoft install command' }).waitFor();
+    assert.equal(await page.getByRole('link', { name: 'Download installer (.ps1)' }).getAttribute('href'), '/install.ps1');
+    const installer = await page.request.get(base + '/install.ps1');
+    const companion = await page.request.get(base + '/rustysoft.ps1');
+    const checksum = await page.request.get(base + '/rustysoft.ps1.sha256');
+    for (const response of [installer, companion, checksum]) {
+      assert.equal(response.status(), 200);
+      assert.match(response.headers()['content-type'], /^text\/plain/);
+    }
+    assert.equal((await checksum.text()).trim(), createHash('sha256').update(await companion.body()).digest('hex'));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     assert.deepEqual(errors, []);
   } finally { await context.close(); }
 });

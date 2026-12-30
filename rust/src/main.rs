@@ -8,7 +8,7 @@ fn content_type(path: &Path) -> &'static str {
         "css" => "text/css; charset=utf-8",
         "js" => "text/javascript; charset=utf-8",
         "json" => "application/json; charset=utf-8",
-        "txt" => "text/plain; charset=utf-8",
+        "txt" | "ps1" | "sha256" => "text/plain; charset=utf-8",
         "svg" => "image/svg+xml",
         "png" => "image/png",
         "jpg" | "jpeg" => "image/jpeg",
@@ -61,3 +61,4 @@ fn main() -> std::io::Result<()> {
     for stream in listener.incoming().flatten() { respond(stream, Path::new(&dist)); }
     Ok(())
 }
+
