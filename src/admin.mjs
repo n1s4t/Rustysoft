@@ -36,7 +36,7 @@ createServer(async (req, res) => {
       const options = categories.map(category => `<option>${category}</option>`).join('');
       return res.end((await readFile(new URL('admin/index.html',root),'utf8')).replace('TOKEN_VALUE',token).replace('CATEGORY_OPTIONS', options));
     }
-    if (req.method === 'GET' && ['/admin.js','/style.css','/studio.css'].includes(req.url)) {
+    if (req.method === 'GET' && ['/admin.js','/theme.js','/style.css','/studio.css'].includes(req.url)) {
       const path = req.url === '/admin.js' ? 'admin/admin.js' : 'public' + req.url;
       res.setHeader('Content-Type', req.url.endsWith('.js') ? 'text/javascript' : 'text/css');
       return res.end(await readFile(new URL(path,root)));

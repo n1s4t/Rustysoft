@@ -268,8 +268,13 @@ test('landmarks, control names and search announcements in both themes', async (
     assert.ok(await page.locator('[data-category-choice]').count() > 1);
     assert.equal(await page.locator('#result-status').getAttribute('aria-live'), 'polite');
     for (const theme of ['dark', 'light']) {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      if (await page.locator('html').getAttribute('data-theme') !== theme) {
+        await page.getByRole('button', { name: 'Switch to ' + theme + ' theme' }).click();
+      }
+      assert.equal(await page.locator('html').getAttribute('data-theme'), theme);
       const ratio = await page.evaluate(() => {
-      const node = document.querySelector('.catalog-intro > p');
+        const node = document.querySelector('.catalog-intro > p');
         const foreground = getComputedStyle(node).color;
         const background = getComputedStyle(document.body).backgroundColor;
         const luminance = color => color.match(/\d+/g).slice(0, 3).map(Number)
@@ -279,10 +284,6 @@ test('landmarks, control names and search announcements in both themes', async (
         return (values[0] + 0.05) / (values[1] + 0.05);
       });
       assert.ok(ratio >= 4.5, theme);
-      const current = await page.locator('html').getAttribute('data-theme');
-      if (current !== theme) {
-        await page.getByRole('button', { name: /Switch to (dark|light) theme/ }).click();
-      }
     }
   } finally {
     await context.close();
@@ -307,3 +308,25 @@ for (const viewport of [{ width: 768, height: 1024 }, { width: 390, height: 844 
     }
   });
 }
+
+test('theme follows the system until explicitly chosen and works without transitions', async () => {
+  const { context, page, errors } = await pageWithChecks({ width: 390, height: 844 });
+  try {
+    await page.emulateMedia({ colorScheme: 'dark', reducedMotion: 'reduce' });
+    await page.goto(base);
+    const toggle = page.locator('.theme');
+    await page.getByRole('button', { name: 'Switch to light theme' }).waitFor();
+    await page.emulateMedia({ colorScheme: 'light', reducedMotion: 'reduce' });
+    await page.getByRole('button', { name: 'Switch to dark theme' }).waitFor();
+    await toggle.press('Enter');
+    await page.reload();
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await page.evaluate(() => { document.startViewTransition = undefined; });
+    await toggle.press('Space');
+    assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});
