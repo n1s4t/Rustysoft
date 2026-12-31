@@ -1,6 +1,6 @@
 {
   "alacritty/alacritty": {
-    "stars": 66752,
+    "stars": 66779,
     "pushedAt": "2026-12-20T22:00:23Z",
     "release": {
       "tag": "v0.17.0",
@@ -10,8 +10,8 @@
     }
   },
   "dcryptoniun/AltairAppStore": {
-    "stars": 167,
-    "pushedAt": "2026-12-30T09:56:43Z",
+    "stars": 175,
+    "pushedAt": "2026-12-31T12:16:24Z",
     "release": {
       "tag": "v0.7.1",
       "date": "2026-12-28T10:48:52Z",
@@ -32,48 +32,48 @@
   },
   "linuztx/alter-zero": {
     "stars": 215,
-    "pushedAt": "2026-12-30T11:35:37Z",
+    "pushedAt": "2026-12-31T12:18:56Z",
     "release": {
-      "tag": "v0.25.0",
-      "date": "2026-12-24T04:34:54Z",
-      "url": "https://github.com/linuztx/alter-zero/releases/tag/v0.25.0",
+      "tag": "v0.26.0",
+      "date": "2026-12-31T05:11:53Z",
+      "url": "https://github.com/linuztx/alter-zero/releases/tag/v0.26.0",
       "files": [
         {
-          "name": "alter-zero-v0.25.0-aarch64-pc-windows-msvc.zip",
-          "size": 9325774,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-aarch64-pc-windows-msvc.zip"
+          "name": "alter-zero-v0.26.0-x86_64-apple-darwin.tar.gz",
+          "size": 10779075,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-x86_64-apple-darwin.tar.gz"
         },
         {
-          "name": "alter-zero-v0.25.0-x86_64-apple-darwin.tar.gz",
-          "size": 10127903,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-x86_64-apple-darwin.tar.gz"
+          "name": "alter-zero-v0.26.0-aarch64-apple-darwin.tar.gz",
+          "size": 10094491,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-aarch64-apple-darwin.tar.gz"
         },
         {
-          "name": "alter-zero-v0.25.0-aarch64-apple-darwin.tar.gz",
-          "size": 9483554,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-aarch64-apple-darwin.tar.gz"
+          "name": "alter-zero-v0.26.0-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 10947150,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-x86_64-unknown-linux-gnu.tar.gz"
         },
         {
-          "name": "alter-zero-v0.25.0-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 9719862,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-aarch64-unknown-linux-gnu.tar.gz"
+          "name": "alter-zero-v0.26.0-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 10411100,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-aarch64-unknown-linux-gnu.tar.gz"
         },
         {
-          "name": "alter-zero-v0.25.0-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 10216077,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-x86_64-unknown-linux-gnu.tar.gz"
+          "name": "alter-zero-v0.26.0-aarch64-pc-windows-msvc.zip",
+          "size": 9963136,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-aarch64-pc-windows-msvc.zip"
         },
         {
-          "name": "alter-zero-v0.25.0-x86_64-pc-windows-msvc.zip",
-          "size": 9942778,
-          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.25.0/alter-zero-v0.25.0-x86_64-pc-windows-msvc.zip"
+          "name": "alter-zero-v0.26.0-x86_64-pc-windows-msvc.zip",
+          "size": 10618647,
+          "url": "https://github.com/linuztx/alter-zero/releases/download/v0.26.0/alter-zero-v0.26.0-x86_64-pc-windows-msvc.zip"
         }
       ]
     }
   },
   "Umio-Yasuno/amdgpu_top": {
     "stars": 1786,
-    "pushedAt": "2026-12-20T19:12:55Z",
+    "pushedAt": "2026-12-30T22:02:37Z",
     "release": {
       "tag": "v0.11.5",
       "date": "2026-05-18T15:55:08Z",
@@ -138,8 +138,8 @@
     }
   },
   "storytold/anicraft": {
-    "stars": 766,
-    "pushedAt": "2026-12-30T06:43:15Z",
+    "stars": 772,
+    "pushedAt": "2026-12-31T09:29:34Z",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-12-30T01:30:53Z",
@@ -285,8 +285,8 @@
     }
   },
   "Ray-lea/Argus": {
-    "stars": 44688,
-    "pushedAt": "2026-12-30T09:27:24Z",
+    "stars": 46099,
+    "pushedAt": "2026-12-31T11:56:38Z",
     "release": {
       "tag": "v0.10.1",
       "date": "2026-12-29T19:19:58Z",
@@ -316,8 +316,8 @@
     }
   },
   "storytold/artcraft": {
-    "stars": 44619,
-    "pushedAt": "2026-12-30T11:08:58Z",
+    "stars": 44699,
+    "pushedAt": "2026-12-30T20:10:34Z",
     "release": {
       "tag": "artcraft-v0.41.1",
       "date": "2026-11-07T02:49:42Z",
@@ -387,7 +387,7 @@
     }
   },
   "asciinema/asciinema": {
-    "stars": 18059,
+    "stars": 18060,
     "pushedAt": "2026-12-04T21:34:55Z",
     "release": {
       "tag": "v3.2.1",
@@ -397,8 +397,8 @@
     }
   },
   "ast-grep/ast-grep": {
-    "stars": 17275,
-    "pushedAt": "2026-12-30T05:03:23Z",
+    "stars": 17308,
+    "pushedAt": "2026-12-31T05:10:25Z",
     "release": {
       "tag": "0.51.4",
       "date": "2026-12-12T21:32:46Z",
@@ -448,68 +448,68 @@
     }
   },
   "atuinsh/atuin": {
-    "stars": 33151,
-    "pushedAt": "2026-12-30T10:11:30Z",
+    "stars": 33154,
+    "pushedAt": "2026-12-31T07:15:42Z",
     "release": {
-      "tag": "v18.30.0",
-      "date": "2026-12-30T10:37:44Z",
-      "url": "https://github.com/atuinsh/atuin/releases/tag/v18.30.0",
+      "tag": "v18.30.1",
+      "date": "2026-12-31T06:21:25Z",
+      "url": "https://github.com/atuinsh/atuin/releases/tag/v18.30.1",
       "files": [
         {
-          "name": "atuin-aarch64-pc-windows-msvc.zip",
-          "size": 20151753,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-pc-windows-msvc.zip"
-        },
-        {
           "name": "atuin-aarch64-apple-darwin.tar.gz",
-          "size": 17204791,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-apple-darwin.tar.gz"
+          "size": 17257250,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-apple-darwin.tar.gz"
         },
         {
           "name": "atuin-aarch64-pc-windows-msvc.msi",
-          "size": 19947520,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-pc-windows-msvc.msi"
+          "size": 20008960,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-pc-windows-msvc.msi"
+        },
+        {
+          "name": "atuin-aarch64-pc-windows-msvc.zip",
+          "size": 20217653,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-pc-windows-msvc.zip"
         },
         {
           "name": "atuin-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 22040995,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+          "size": 22130896,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-unknown-linux-gnu.tar.gz"
         },
         {
           "name": "atuin-aarch64-unknown-linux-musl.tar.gz",
-          "size": 22033673,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-aarch64-unknown-linux-musl.tar.gz"
+          "size": 22317863,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-unknown-linux-musl.tar.gz"
         },
         {
           "name": "atuin-x86_64-apple-darwin.tar.gz",
-          "size": 18795981,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-apple-darwin.tar.gz"
+          "size": 18855061,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-apple-darwin.tar.gz"
         },
         {
           "name": "atuin-x86_64-pc-windows-msvc.msi",
-          "size": 21520384,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-pc-windows-msvc.msi"
+          "size": 21585920,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-pc-windows-msvc.msi"
         },
         {
           "name": "atuin-x86_64-pc-windows-msvc.zip",
-          "size": 21636526,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-pc-windows-msvc.zip"
+          "size": 21696421,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-pc-windows-msvc.zip"
         },
         {
           "name": "atuin-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 22595674,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+          "size": 22696506,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-unknown-linux-gnu.tar.gz"
         },
         {
           "name": "atuin-x86_64-unknown-linux-musl.tar.gz",
-          "size": 23185892,
-          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.0/atuin-x86_64-unknown-linux-musl.tar.gz"
+          "size": 23449875,
+          "url": "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-unknown-linux-musl.tar.gz"
         }
       ]
     }
   },
   "imsnif/bandwhich": {
-    "stars": 12196,
+    "stars": 12197,
     "pushedAt": "2026-08-01T01:34:33Z",
     "release": {
       "tag": "v0.23.1",
@@ -555,11 +555,11 @@
     }
   },
   "erikjuhani/basalt": {
-    "stars": 1440,
+    "stars": 1441,
     "pushedAt": "2026-12-28T18:44:10Z"
   },
   "sharkdp/bat": {
-    "stars": 61984,
+    "stars": 62005,
     "pushedAt": "2026-12-29T10:14:24Z",
     "release": {
       "tag": "v0.27.0",
@@ -630,11 +630,11 @@
     }
   },
   "biomejs/biome": {
-    "stars": 26604,
-    "pushedAt": "2026-12-30T09:11:00Z"
+    "stars": 26626,
+    "pushedAt": "2026-12-31T05:06:55Z"
   },
   "ekzhang/bore": {
-    "stars": 11695,
+    "stars": 11698,
     "pushedAt": "2026-02-04T18:00:26Z",
     "release": {
       "tag": "v0.6.0",
@@ -670,8 +670,8 @@
     }
   },
   "ClementTsang/bottom": {
-    "stars": 14489,
-    "pushedAt": "2026-12-30T08:55:23Z",
+    "stars": 14490,
+    "pushedAt": "2026-12-31T02:38:33Z",
     "release": {
       "tag": "0.16.1",
       "date": "2026-12-25T21:36:59Z",
@@ -781,8 +781,8 @@
     }
   },
   "reubeno/brush": {
-    "stars": 2558,
-    "pushedAt": "2026-12-30T10:42:04Z",
+    "stars": 2560,
+    "pushedAt": "2026-12-31T06:10:07Z",
     "release": {
       "tag": "brush-shell-v0.5.0",
       "date": "2026-11-26T11:26:17Z",
@@ -832,8 +832,8 @@
     }
   },
   "storytold/cadcraft": {
-    "stars": 9423,
-    "pushedAt": "2026-12-30T11:52:22Z",
+    "stars": 9447,
+    "pushedAt": "2026-12-31T12:17:25Z",
     "release": {
       "tag": "v0.22.1",
       "date": "2026-12-17T08:05:23Z",
@@ -841,7 +841,7 @@
     }
   },
   "ifd3f/caligula": {
-    "stars": 2514,
+    "stars": 2518,
     "pushedAt": "2026-12-17T17:07:20Z",
     "release": {
       "tag": "v0.5.0",
@@ -868,8 +868,8 @@
     }
   },
   "storytold/craft-anything": {
-    "stars": 57404,
-    "pushedAt": "2026-12-30T10:56:40Z",
+    "stars": 57748,
+    "pushedAt": "2026-12-31T08:30:44Z",
     "release": {
       "tag": "v0.7.0",
       "date": "2026-12-08T17:40:00Z",
@@ -877,8 +877,8 @@
     }
   },
   "storytold/craft-launcher": {
-    "stars": 6574,
-    "pushedAt": "2026-12-30T11:07:31Z",
+    "stars": 6650,
+    "pushedAt": "2026-12-31T12:11:50Z",
     "release": {
       "tag": "v0.21.3",
       "date": "2026-12-25T22:15:01Z",
@@ -886,7 +886,7 @@
     }
   },
   "YS-L/csvlens": {
-    "stars": 4078,
+    "stars": 4079,
     "pushedAt": "2026-12-13T14:44:58Z",
     "release": {
       "tag": "v0.15.1",
@@ -895,7 +895,7 @@
     }
   },
   "tuna-f1sh/cyme": {
-    "stars": 1241,
+    "stars": 1243,
     "pushedAt": "2026-12-22T12:47:05Z",
     "release": {
       "tag": "v3.1.0",
@@ -904,8 +904,8 @@
     }
   },
   "qarmin/czkawka": {
-    "stars": 36862,
-    "pushedAt": "2026-12-30T10:16:27Z",
+    "stars": 36916,
+    "pushedAt": "2026-12-31T11:54:09Z",
     "release": {
       "tag": "12.0.2",
       "date": "2026-09-09T19:48:14Z",
@@ -935,8 +935,8 @@
     }
   },
   "ShayanAbbas1/dbdelve": {
-    "stars": 3047,
-    "pushedAt": "2026-12-30T10:54:58Z",
+    "stars": 3063,
+    "pushedAt": "2026-12-31T11:58:37Z",
     "release": {
       "tag": "v0.10.0",
       "date": "2026-12-29T20:54:52Z",
@@ -976,8 +976,8 @@
     }
   },
   "storytold/deckcraft": {
-    "stars": 5330,
-    "pushedAt": "2026-12-30T11:07:15Z",
+    "stars": 5337,
+    "pushedAt": "2026-12-31T11:07:10Z",
     "release": {
       "tag": "v0.21.0",
       "date": "2026-12-26T05:49:07Z",
@@ -985,8 +985,8 @@
     }
   },
   "dandavison/delta": {
-    "stars": 33177,
-    "pushedAt": "2026-12-30T06:28:06Z",
+    "stars": 33181,
+    "pushedAt": "2026-12-30T21:45:47Z",
     "release": {
       "tag": "0.26.3",
       "date": "2026-12-30T06:49:08Z",
@@ -994,7 +994,7 @@
     }
   },
   "denoland/deno": {
-    "stars": 109128,
+    "stars": 109140,
     "pushedAt": "2026-12-30T09:10:41Z",
     "release": {
       "tag": "v2.9.10",
@@ -1003,8 +1003,8 @@
     }
   },
   "storytold/designcraft": {
-    "stars": 5698,
-    "pushedAt": "2026-12-29T23:38:30Z",
+    "stars": 5704,
+    "pushedAt": "2026-12-31T11:04:53Z",
     "release": {
       "tag": "v0.23.0",
       "date": "2026-12-20T02:06:11Z",
@@ -1012,7 +1012,7 @@
     }
   },
   "lymvista/DeskDive": {
-    "stars": 7200,
+    "stars": 7412,
     "pushedAt": "2026-12-29T13:16:48Z",
     "release": {
       "tag": "v0.5.2",
@@ -1128,8 +1128,8 @@
     }
   },
   "yinnho/diting": {
-    "stars": 30,
-    "pushedAt": "2026-12-30T11:53:30Z",
+    "stars": 31,
+    "pushedAt": "2026-12-31T11:29:20Z",
     "release": {
       "tag": "v0.22.0",
       "date": "2026-12-27T23:58:56Z",
@@ -1137,8 +1137,8 @@
     }
   },
   "dprint/dprint": {
-    "stars": 4178,
-    "pushedAt": "2026-12-29T19:28:09Z",
+    "stars": 4181,
+    "pushedAt": "2026-12-30T16:21:27Z",
     "release": {
       "tag": "0.67.2",
       "date": "2026-12-21T20:45:54Z",
@@ -1155,7 +1155,7 @@
     }
   },
   "bootandy/dust": {
-    "stars": 12905,
+    "stars": 12908,
     "pushedAt": "2026-12-23T10:07:31Z",
     "release": {
       "tag": "v1.2.8",
@@ -1173,8 +1173,8 @@
     }
   },
   "EasyTier/EasyTier": {
-    "stars": 16127,
-    "pushedAt": "2026-12-29T20:35:56Z",
+    "stars": 16158,
+    "pushedAt": "2026-12-30T20:29:40Z",
     "release": {
       "tag": "v2.7.2",
       "date": "2026-12-23T13:17:56Z",
@@ -1182,7 +1182,7 @@
     }
   },
   "microsoft/edit": {
-    "stars": 14973,
+    "stars": 15001,
     "pushedAt": "2026-12-26T09:31:59Z",
     "release": {
       "tag": "v2.1.0",
@@ -1191,8 +1191,8 @@
     }
   },
   "storytold/effectcraft": {
-    "stars": 10302,
-    "pushedAt": "2026-12-30T11:05:29Z",
+    "stars": 10328,
+    "pushedAt": "2026-12-31T11:05:15Z",
     "release": {
       "tag": "v0.27.0",
       "date": "2026-12-20T14:17:33Z",
@@ -1200,7 +1200,7 @@
     }
   },
   "espanso/espanso": {
-    "stars": 15036,
+    "stars": 15047,
     "pushedAt": "2026-12-27T12:24:33Z",
     "release": {
       "tag": "v2.4.1",
@@ -1209,7 +1209,7 @@
     }
   },
   "eza-community/eza": {
-    "stars": 24502,
+    "stars": 24519,
     "pushedAt": "2026-08-06T19:53:22Z",
     "release": {
       "tag": "v0.23.5",
@@ -1218,7 +1218,7 @@
     }
   },
   "sharkdp/fd": {
-    "stars": 45683,
+    "stars": 45697,
     "pushedAt": "2026-12-29T08:04:01Z",
     "release": {
       "tag": "v10.5.2",
@@ -1227,16 +1227,16 @@
     }
   },
   "DamienDrash/ferris-idea": {
-    "stars": 144,
-    "pushedAt": "2026-12-29T22:46:14Z",
+    "stars": 149,
+    "pushedAt": "2026-12-30T17:43:51Z",
     "release": {
-      "tag": "v1.19.1",
-      "date": "2026-12-29T22:07:33Z",
-      "url": "https://github.com/DamienDrash/ferris-idea/releases/tag/v1.19.1"
+      "tag": "v1.20.0",
+      "date": "2026-12-30T16:44:43Z",
+      "url": "https://github.com/DamienDrash/ferris-idea/releases/tag/v1.20.0"
     }
   },
   "OlaProeis/Ferrite": {
-    "stars": 2003,
+    "stars": 2011,
     "pushedAt": "2026-12-17T08:09:13Z",
     "release": {
       "tag": "v0.3.1",
@@ -1297,8 +1297,8 @@
     }
   },
   "ferronweb/ferron": {
-    "stars": 2279,
-    "pushedAt": "2026-12-30T11:49:55Z",
+    "stars": 2280,
+    "pushedAt": "2026-12-31T06:35:40Z",
     "release": {
       "tag": "2.8.1",
       "date": "2026-06-17T13:38:17Z",
@@ -1348,8 +1348,8 @@
     }
   },
   "storytold/figcraft": {
-    "stars": 6341,
-    "pushedAt": "2026-12-30T05:17:17Z",
+    "stars": 6366,
+    "pushedAt": "2026-12-31T11:32:50Z",
     "release": {
       "tag": "v0.21.0",
       "date": "2026-12-16T13:18:18Z",
@@ -1439,8 +1439,8 @@
     }
   },
   "storytold/filmcraft": {
-    "stars": 20540,
-    "pushedAt": "2026-12-30T11:08:38Z",
+    "stars": 20589,
+    "pushedAt": "2026-12-31T11:07:49Z",
     "release": {
       "tag": "v0.21.1",
       "date": "2026-12-07T05:12:12Z",
@@ -1448,7 +1448,7 @@
     }
   },
   "fish-shell/fish-shell": {
-    "stars": 34759,
+    "stars": 34762,
     "pushedAt": "2026-12-23T07:49:49Z",
     "release": {
       "tag": "4.10.0",
@@ -1457,7 +1457,7 @@
     }
   },
   "Schniz/fnm": {
-    "stars": 27734,
+    "stars": 27746,
     "pushedAt": "2026-12-28T18:18:22Z",
     "release": {
       "tag": "v1.39.0",
@@ -1466,8 +1466,8 @@
     }
   },
   "storytold/fontcraft": {
-    "stars": 143,
-    "pushedAt": "2026-12-30T11:09:09Z",
+    "stars": 144,
+    "pushedAt": "2026-12-31T12:22:01Z",
     "release": {
       "tag": "v0.2.0",
       "date": "2026-12-23T16:55:20Z",
@@ -1475,8 +1475,8 @@
     }
   },
   "sinelaw/fresh": {
-    "stars": 9882,
-    "pushedAt": "2026-12-29T20:39:42Z",
+    "stars": 9889,
+    "pushedAt": "2026-12-31T11:40:58Z",
     "release": {
       "tag": "v0.5.13",
       "date": "2026-12-18T10:52:23Z",
@@ -1485,7 +1485,7 @@
   },
   "frust-rs/frust": {
     "stars": 61,
-    "pushedAt": "2026-12-30T11:24:06Z",
+    "pushedAt": "2026-12-31T11:50:08Z",
     "release": {
       "tag": "v0.6.11",
       "date": "2026-12-29T13:45:22Z",
@@ -1502,7 +1502,7 @@
     }
   },
   "orhun/git-cliff": {
-    "stars": 12531,
+    "stars": 12535,
     "pushedAt": "2026-12-05T18:55:57Z",
     "release": {
       "tag": "v2.14.2",
@@ -1511,8 +1511,8 @@
     }
   },
   "GitoxideLabs/gitoxide": {
-    "stars": 12299,
-    "pushedAt": "2026-12-30T10:18:40Z",
+    "stars": 12303,
+    "pushedAt": "2026-12-31T09:25:35Z",
     "release": {
       "tag": "v0.62.0",
       "date": "2026-11-22T21:12:12Z",
@@ -1529,7 +1529,7 @@
     }
   },
   "gitui-org/gitui": {
-    "stars": 22773,
+    "stars": 22776,
     "pushedAt": "2026-10-06T07:08:04Z",
     "release": {
       "tag": "v0.28.1",
@@ -1538,7 +1538,7 @@
     }
   },
   "glzr-io/glazewm": {
-    "stars": 13207,
+    "stars": 13216,
     "pushedAt": "2026-06-20T06:02:04Z",
     "release": {
       "tag": "v3.10.1",
@@ -1547,7 +1547,7 @@
     }
   },
   "orf/gping": {
-    "stars": 12794,
+    "stars": 12795,
     "pushedAt": "2026-12-03T10:33:15Z",
     "release": {
       "tag": "gping-v1.21.0",
@@ -1556,8 +1556,8 @@
     }
   },
   "GreptimeTeam/greptimedb": {
-    "stars": 6935,
-    "pushedAt": "2026-12-30T11:55:12Z",
+    "stars": 6937,
+    "pushedAt": "2026-12-31T12:22:36Z",
     "release": {
       "tag": "v1.3.3",
       "date": "2026-12-18T06:55:05Z",
@@ -1565,8 +1565,8 @@
     }
   },
   "storytold/gridcraft": {
-    "stars": 8489,
-    "pushedAt": "2026-12-30T11:07:47Z",
+    "stars": 8518,
+    "pushedAt": "2026-12-31T11:07:45Z",
     "release": {
       "tag": "v0.20.0",
       "date": "2026-11-29T04:23:55Z",
@@ -1574,7 +1574,7 @@
     }
   },
   "gyroflow/gyroflow": {
-    "stars": 9915,
+    "stars": 9922,
     "pushedAt": "2026-12-30T03:38:31Z",
     "release": {
       "tag": "v1.7.1",
@@ -1583,8 +1583,8 @@
     }
   },
   "squidowl/halloy": {
-    "stars": 4716,
-    "pushedAt": "2026-12-30T05:54:36Z",
+    "stars": 4718,
+    "pushedAt": "2026-12-31T01:17:14Z",
     "release": {
       "tag": "2026.10.1",
       "date": "2026-12-08T20:12:41Z",
@@ -1592,7 +1592,7 @@
     }
   },
   "helix-editor/helix": {
-    "stars": 47501,
+    "stars": 47518,
     "pushedAt": "2026-11-30T06:30:31Z",
     "release": {
       "tag": "25.07.1",
@@ -1610,7 +1610,7 @@
     }
   },
   "pimalaya/himalaya": {
-    "stars": 7975,
+    "stars": 7993,
     "pushedAt": "2026-12-26T21:26:04Z",
     "release": {
       "tag": "v3.0.0",
@@ -1619,8 +1619,8 @@
     }
   },
   "Orange-OpenSource/hurl": {
-    "stars": 19495,
-    "pushedAt": "2026-12-30T03:02:59Z",
+    "stars": 19497,
+    "pushedAt": "2026-12-31T10:19:36Z",
     "release": {
       "tag": "8.1.0",
       "date": "2026-10-28T12:39:02Z",
@@ -1628,16 +1628,16 @@
     }
   },
   "blacknon/hwatch": {
-    "stars": 1102,
-    "pushedAt": "2026-12-30T08:27:17Z",
+    "stars": 1101,
+    "pushedAt": "2026-12-30T18:06:59Z",
     "release": {
-      "tag": "0.4.2",
-      "date": "2026-04-29T11:27:12Z",
-      "url": "https://github.com/blacknon/hwatch/releases/tag/0.4.2"
+      "tag": "0.4.3",
+      "date": "2026-12-30T15:27:37Z",
+      "url": "https://github.com/blacknon/hwatch/releases/tag/0.4.3"
     }
   },
   "sharkdp/hyperfine": {
-    "stars": 29575,
+    "stars": 29581,
     "pushedAt": "2026-11-01T03:02:36Z",
     "release": {
       "tag": "v2.0.0",
@@ -1764,7 +1764,7 @@
     }
   },
   "janhq/jan": {
-    "stars": 46955,
+    "stars": 46988,
     "pushedAt": "2026-12-28T08:36:23Z",
     "release": {
       "tag": "v0.8.8",
@@ -1795,7 +1795,7 @@
     }
   },
   "01mf02/jaq": {
-    "stars": 3897,
+    "stars": 3898,
     "pushedAt": "2026-12-30T11:28:52Z",
     "release": {
       "tag": "v3.3.0",
@@ -1811,8 +1811,8 @@
     }
   },
   "jj-vcs/jj": {
-    "stars": 33062,
-    "pushedAt": "2026-12-30T08:52:29Z",
+    "stars": 33071,
+    "pushedAt": "2026-12-31T02:01:17Z",
     "release": {
       "tag": "v0.48.0",
       "date": "2026-12-03T19:08:55Z",
@@ -1852,7 +1852,7 @@
     }
   },
   "PaulJuliusMartinez/jless": {
-    "stars": 5544,
+    "stars": 5545,
     "pushedAt": "2026-12-20T02:56:48Z",
     "release": {
       "tag": "v0.9.0",
@@ -1878,11 +1878,11 @@
     }
   },
   "kamiyaa/joshuto": {
-    "stars": 3749,
+    "stars": 3747,
     "pushedAt": "2026-10-26T03:51:12Z"
   },
   "casey/just": {
-    "stars": 37250,
+    "stars": 37259,
     "pushedAt": "2026-12-30T04:32:43Z",
     "release": {
       "tag": "1.60.0",
@@ -1944,8 +1944,8 @@
     }
   },
   "libracoder/kiri": {
-    "stars": 19775,
-    "pushedAt": "2026-12-30T11:04:36Z",
+    "stars": 19898,
+    "pushedAt": "2026-12-31T11:55:55Z",
     "release": {
       "tag": "v0.3.4",
       "date": "2026-12-22T10:11:50Z",
@@ -2092,8 +2092,8 @@
     }
   },
   "lapce/lapce": {
-    "stars": 39308,
-    "pushedAt": "2026-12-30T11:54:04Z",
+    "stars": 39311,
+    "pushedAt": "2026-12-31T11:47:37Z",
     "release": {
       "tag": "v0.4.6",
       "date": "2026-01-21T21:44:37Z",
@@ -2190,23 +2190,23 @@
   },
   "rolarocka/LeanGet": {
     "stars": 7,
-    "pushedAt": "2026-12-30T11:54:16Z",
+    "pushedAt": "2026-12-31T12:16:32Z",
     "release": {
-      "tag": "v1.1.0",
-      "date": "2026-12-28T21:39:52Z",
-      "url": "https://github.com/rolarocka/LeanGet/releases/tag/v1.1.0",
+      "tag": "v1.2.0",
+      "date": "2026-12-30T21:57:48Z",
+      "url": "https://github.com/rolarocka/LeanGet/releases/tag/v1.2.0",
       "files": [
         {
-          "name": "LeanGet-v1.1.0-win64-portable.zip",
-          "size": 6768705,
-          "url": "https://github.com/rolarocka/LeanGet/releases/download/v1.1.0/LeanGet-v1.1.0-win64-portable.zip"
+          "name": "LeanGet-v1.2.0-win64-portable.zip",
+          "size": 6784591,
+          "url": "https://github.com/rolarocka/LeanGet/releases/download/v1.2.0/LeanGet-v1.2.0-win64-portable.zip"
         }
       ]
     }
   },
   "storytold/lightcraft": {
-    "stars": 17467,
-    "pushedAt": "2026-12-30T11:39:57Z",
+    "stars": 17512,
+    "pushedAt": "2026-12-31T11:35:47Z",
     "release": {
       "tag": "v0.24.0",
       "date": "2026-12-25T01:25:28Z",
@@ -2306,7 +2306,7 @@
     }
   },
   "lsd-rs/lsd": {
-    "stars": 16427,
+    "stars": 16428,
     "pushedAt": "2026-12-21T16:03:26Z",
     "release": {
       "tag": "v1.2.0",
@@ -2397,7 +2397,7 @@
     }
   },
   "JakWai01/lurk": {
-    "stars": 1164,
+    "stars": 1163,
     "pushedAt": "2026-04-20T12:10:43Z",
     "release": {
       "tag": "v0.3.14",
@@ -2413,8 +2413,8 @@
     }
   },
   "lycheeverse/lychee": {
-    "stars": 4252,
-    "pushedAt": "2026-12-29T16:45:48Z",
+    "stars": 4257,
+    "pushedAt": "2026-12-30T16:52:58Z",
     "release": {
       "tag": "lychee-v0.25.0",
       "date": "2026-12-28T00:16:18Z",
@@ -2510,8 +2510,8 @@
     }
   },
   "storytold/materialcraft": {
-    "stars": 632,
-    "pushedAt": "2026-12-30T11:09:43Z",
+    "stars": 637,
+    "pushedAt": "2026-12-31T11:09:34Z",
     "release": {
       "tag": "v0.5.0",
       "date": "2026-12-07T12:12:33Z",
@@ -2591,8 +2591,8 @@
     }
   },
   "cantino/mcfly": {
-    "stars": 7849,
-    "pushedAt": "2026-12-28T22:46:17Z",
+    "stars": 7850,
+    "pushedAt": "2026-12-30T17:10:45Z",
     "release": {
       "tag": "v0.9.4",
       "date": "2025-12-24T21:10:19Z",
@@ -2627,7 +2627,7 @@
     }
   },
   "rust-lang/mdBook": {
-    "stars": 22447,
+    "stars": 22450,
     "pushedAt": "2026-12-24T13:10:39Z",
     "release": {
       "tag": "v0.5.4",
@@ -2636,7 +2636,7 @@
     }
   },
   "meilisearch/meilisearch": {
-    "stars": 60372,
+    "stars": 60384,
     "pushedAt": "2026-12-29T17:16:37Z",
     "release": {
       "tag": "v1.60.2",
@@ -2645,7 +2645,7 @@
     }
   },
   "svenstaro/miniserve": {
-    "stars": 8284,
+    "stars": 8287,
     "pushedAt": "2026-12-23T03:46:18Z",
     "release": {
       "tag": "v0.35.0",
@@ -2654,8 +2654,8 @@
     }
   },
   "jdx/mise": {
-    "stars": 37615,
-    "pushedAt": "2026-12-30T10:23:45Z",
+    "stars": 37646,
+    "pushedAt": "2026-12-31T12:16:27Z",
     "release": {
       "tag": "v2026.12.22",
       "date": "2026-12-30T11:02:54Z",
@@ -2663,8 +2663,8 @@
     }
   },
   "anefzaoui/misterdownloadmanager": {
-    "stars": 28231,
-    "pushedAt": "2026-12-29T07:49:36Z",
+    "stars": 28495,
+    "pushedAt": "2026-12-31T07:37:01Z",
     "release": {
       "tag": "v0.6.1",
       "date": "2026-12-20T04:07:44Z",
@@ -2672,8 +2672,8 @@
     }
   },
   "Y2Z/monolith": {
-    "stars": 15715,
-    "pushedAt": "2026-12-29T21:01:08Z",
+    "stars": 15722,
+    "pushedAt": "2026-12-30T18:31:01Z",
     "release": {
       "tag": "v2.12.0",
       "date": "2026-11-02T13:55:44Z",
@@ -2681,16 +2681,16 @@
     }
   },
   "crafter-station/Muelle": {
-    "stars": 2091,
-    "pushedAt": "2026-12-30T05:42:52Z",
+    "stars": 2125,
+    "pushedAt": "2026-12-31T04:08:43Z",
     "release": {
-      "tag": "v0.1.58",
-      "date": "2026-12-30T06:02:35Z",
-      "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.58"
+      "tag": "v0.1.60",
+      "date": "2026-12-31T01:16:08Z",
+      "url": "https://github.com/crafter-station/Muelle/releases/tag/v0.1.60"
     }
   },
   "denisidoro/navi": {
-    "stars": 17954,
+    "stars": 17955,
     "pushedAt": "2026-10-16T11:52:42Z",
     "release": {
       "tag": "v2.24.0",
@@ -2716,8 +2716,8 @@
     }
   },
   "hrkfdn/ncspot": {
-    "stars": 6838,
-    "pushedAt": "2026-12-25T16:02:51Z",
+    "stars": 6839,
+    "pushedAt": "2026-12-30T18:43:09Z",
     "release": {
       "tag": "v1.5.1",
       "date": "2026-11-08T14:49:49Z",
@@ -2752,8 +2752,8 @@
     }
   },
   "neovide/neovide": {
-    "stars": 15388,
-    "pushedAt": "2026-12-12T05:18:06Z",
+    "stars": 15389,
+    "pushedAt": "2026-12-31T05:31:54Z",
     "release": {
       "tag": "0.17.7",
       "date": "2026-12-06T20:04:29Z",
@@ -2784,48 +2784,63 @@
   },
   "Abdullah-Masood-05/noir-music-player-desktop": {
     "stars": 9,
-    "pushedAt": "2026-12-27T19:15:21Z",
+    "pushedAt": "2026-12-30T18:29:56Z",
     "release": {
-      "tag": "v2.7.3",
-      "date": "2026-12-27T18:42:54Z",
-      "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/tag/v2.7.3",
+      "tag": "v2.7.4",
+      "date": "2026-12-30T18:56:22Z",
+      "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/tag/v2.7.4",
       "files": [
         {
-          "name": "noir-player-2.7.3-windows-x64.msi",
+          "name": "noir-player-2.7.4-macos-arm64.dmg",
+          "size": 13325195,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-macos-arm64.dmg"
+        },
+        {
+          "name": "noir-player-2.7.4-windows-x64.msi",
           "size": 12599296,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-windows-x64.msi"
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-windows-x64.msi"
         },
         {
-          "name": "noir-player-2.7.3-windows-x64-setup.exe",
-          "size": 8660597,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-windows-x64-setup.exe"
+          "name": "noir-player-2.7.4-linux-x64.deb",
+          "size": 14325600,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-linux-x64.deb"
         },
         {
-          "name": "noir-player-2.7.3-linux-x64.deb",
-          "size": 14319262,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-linux-x64.deb"
+          "name": "noir-player-2.7.4-windows-x64-setup.exe",
+          "size": 8665863,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-windows-x64-setup.exe"
         },
         {
-          "name": "noir-player-2.7.3-macos-arm64.dmg",
-          "size": 13325179,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-macos-arm64.dmg"
+          "name": "noir-player-2.7.4-linux-x64.rpm",
+          "size": 18247708,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-linux-x64.rpm"
         },
         {
-          "name": "noir-player-2.7.3-linux-x64.rpm",
-          "size": 18247271,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-linux-x64.rpm"
+          "name": "noir-player-2.7.4-linux-x64.pkg.tar.zst",
+          "size": 17824434,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-linux-x64.pkg.tar.zst"
         },
         {
-          "name": "noir-player-2.7.3-linux-x64.pkg.tar.zst",
-          "size": 17825497,
-          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.3/noir-player-2.7.3-linux-x64.pkg.tar.zst"
+          "name": "noir-player-2.7.4-windows-arm64-installer.exe",
+          "size": 7798905,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-windows-arm64-installer.exe"
+        },
+        {
+          "name": "noir-player-2.7.4-windows-arm64-portable.zip",
+          "size": 11602845,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-windows-arm64-portable.zip"
+        },
+        {
+          "name": "noir-player-2.7.4-linux-arm64.AppImage",
+          "size": 16615944,
+          "url": "https://github.com/Abdullah-Masood-05/noir-music-player-desktop/releases/download/v2.7.4/noir-player-2.7.4-linux-arm64.AppImage"
         }
       ]
     }
   },
   "nushell/nushell": {
-    "stars": 41493,
-    "pushedAt": "2026-12-30T00:22:07Z",
+    "stars": 41503,
+    "pushedAt": "2026-12-31T03:17:50Z",
     "release": {
       "tag": "0.118.0",
       "date": "2026-12-19T23:36:30Z",
@@ -2885,7 +2900,7 @@
     }
   },
   "woelper/oculante": {
-    "stars": 1829,
+    "stars": 1830,
     "pushedAt": "2026-12-08T07:09:40Z",
     "release": {
       "tag": "0.9.6",
@@ -2895,8 +2910,8 @@
     }
   },
   "hatoo/oha": {
-    "stars": 10838,
-    "pushedAt": "2026-12-30T11:37:25Z",
+    "stars": 10840,
+    "pushedAt": "2026-12-31T07:35:23Z",
     "release": {
       "tag": "v1.17.0",
       "date": "2026-11-14T07:47:02Z",
@@ -2916,7 +2931,7 @@
     }
   },
   "o2sh/onefetch": {
-    "stars": 12128,
+    "stars": 12132,
     "pushedAt": "2026-12-28T03:42:26Z",
     "release": {
       "tag": "3.6.0",
@@ -2932,8 +2947,8 @@
     }
   },
   "l0ng-ai/openidea": {
-    "stars": 18088,
-    "pushedAt": "2026-12-30T11:54:55Z",
+    "stars": 18302,
+    "pushedAt": "2026-12-31T12:22:45Z",
     "release": {
       "tag": "v0.1.64",
       "date": "2026-12-29T14:38:47Z",
@@ -3013,8 +3028,8 @@
     }
   },
   "alztrk/opentaskbar": {
-    "stars": 861,
-    "pushedAt": "2026-12-28T15:12:14Z",
+    "stars": 865,
+    "pushedAt": "2026-12-31T11:49:57Z",
     "release": {
       "tag": "v0.3.8-stable",
       "date": "2026-12-24T21:00:53Z",
@@ -3023,7 +3038,7 @@
   },
   "ouch-org/ouch": {
     "stars": 3961,
-    "pushedAt": "2026-12-29T21:45:57Z",
+    "pushedAt": "2026-12-31T03:16:10Z",
     "release": {
       "tag": "0.8.3",
       "date": "2026-09-13T15:53:15Z",
@@ -3031,7 +3046,7 @@
     }
   },
   "curlpipe/ox": {
-    "stars": 3770,
+    "stars": 3771,
     "pushedAt": "2026-12-20T13:37:00Z",
     "release": {
       "tag": "0.8.0",
@@ -3040,8 +3055,8 @@
     }
   },
   "oxipng/oxipng": {
-    "stars": 4417,
-    "pushedAt": "2026-12-25T12:18:30Z",
+    "stars": 4419,
+    "pushedAt": "2026-12-30T22:48:08Z",
     "release": {
       "tag": "v10.2.1",
       "date": "2026-09-02T19:50:49Z",
@@ -3049,7 +3064,7 @@
     }
   },
   "mrjackwills/oxker": {
-    "stars": 2114,
+    "stars": 2116,
     "pushedAt": "2026-12-18T15:42:08Z",
     "release": {
       "tag": "v0.14.0",
@@ -3058,8 +3073,8 @@
     }
   },
   "oxc-project/oxc": {
-    "stars": 24088,
-    "pushedAt": "2026-12-30T10:00:30Z",
+    "stars": 24109,
+    "pushedAt": "2026-12-31T12:22:36Z",
     "release": {
       "tag": "oxlint_v1.100.0",
       "date": "2026-12-28T10:09:58Z",
@@ -3067,7 +3082,7 @@
     }
   },
   "bariskisir/pathfinder": {
-    "stars": 15,
+    "stars": 16,
     "pushedAt": "2026-12-28T16:55:52Z",
     "release": {
       "tag": "v0.15.1",
@@ -3076,8 +3091,8 @@
     }
   },
   "storytold/pdfcraft": {
-    "stars": 24978,
-    "pushedAt": "2026-12-30T11:09:51Z",
+    "stars": 25084,
+    "pushedAt": "2026-12-31T12:11:42Z",
     "release": {
       "tag": "v0.23.2",
       "date": "2026-12-02T11:09:44Z",
@@ -3167,8 +3182,8 @@
     }
   },
   "storytold/photocraft": {
-    "stars": 86870,
-    "pushedAt": "2026-12-30T11:32:01Z",
+    "stars": 87085,
+    "pushedAt": "2026-12-31T11:09:49Z",
     "release": {
       "tag": "v0.25.0",
       "date": "2026-12-28T19:49:04Z",
@@ -3185,7 +3200,7 @@
     }
   },
   "prefix-dev/pixi": {
-    "stars": 8101,
+    "stars": 8106,
     "pushedAt": "2026-12-30T01:56:39Z",
     "release": {
       "tag": "v0.87.0",
@@ -3194,8 +3209,8 @@
     }
   },
   "pola-rs/polars": {
-    "stars": 40945,
-    "pushedAt": "2026-12-30T11:44:50Z",
+    "stars": 40953,
+    "pushedAt": "2026-12-31T12:19:59Z",
     "release": {
       "tag": "py-2.2.0",
       "date": "2026-11-24T18:19:22Z",
@@ -3203,8 +3218,8 @@
     }
   },
   "j178/prek": {
-    "stars": 9003,
-    "pushedAt": "2026-12-28T02:41:03Z",
+    "stars": 9008,
+    "pushedAt": "2026-12-31T11:27:27Z",
     "release": {
       "tag": "v0.6.2",
       "date": "2026-12-21T05:40:05Z",
@@ -3221,7 +3236,7 @@
     }
   },
   "dalance/procs": {
-    "stars": 6337,
+    "stars": 6340,
     "pushedAt": "2026-12-28T20:02:06Z",
     "release": {
       "tag": "v0.14.12",
@@ -3230,8 +3245,8 @@
     }
   },
   "pyrefly-org/pyrefly": {
-    "stars": 7313,
-    "pushedAt": "2026-12-30T07:04:41Z",
+    "stars": 7314,
+    "pushedAt": "2026-12-31T04:30:31Z",
     "release": {
       "tag": "1.5.3",
       "date": "2026-12-08T22:15:16Z",
@@ -3239,8 +3254,8 @@
     }
   },
   "qdrant/qdrant": {
-    "stars": 36237,
-    "pushedAt": "2026-12-29T17:48:13Z",
+    "stars": 36249,
+    "pushedAt": "2026-12-30T18:19:17Z",
     "release": {
       "tag": "v1.21.0",
       "date": "2026-12-21T17:30:50Z",
@@ -3249,7 +3264,7 @@
   },
   "dathere/qsv": {
     "stars": 3942,
-    "pushedAt": "2026-12-30T03:05:55Z",
+    "pushedAt": "2026-12-30T21:39:05Z",
     "release": {
       "tag": "30.0.0",
       "date": "2026-11-30T04:48:50Z",
@@ -3304,7 +3319,7 @@
     }
   },
   "quickwit-oss/quickwit": {
-    "stars": 11894,
+    "stars": 11895,
     "pushedAt": "2026-12-30T02:59:00Z",
     "release": {
       "tag": "v0.9.3",
@@ -3335,7 +3350,7 @@
     }
   },
   "str4d/rage": {
-    "stars": 3840,
+    "stars": 3842,
     "pushedAt": "2026-12-02T23:28:52Z",
     "release": {
       "tag": "v0.13.0",
@@ -3446,8 +3461,8 @@
     }
   },
   "raphamorim/rio": {
-    "stars": 7874,
-    "pushedAt": "2026-12-29T23:23:55Z",
+    "stars": 7876,
+    "pushedAt": "2026-12-30T17:58:06Z",
     "release": {
       "tag": "v0.6.1",
       "date": "2026-12-29T23:52:36Z",
@@ -3464,7 +3479,7 @@
     }
   },
   "BurntSushi/ripgrep": {
-    "stars": 71391,
+    "stars": 71426,
     "pushedAt": "2026-12-23T18:01:37Z",
     "release": {
       "tag": "16.0.0",
@@ -3473,7 +3488,7 @@
     }
   },
   "phiresky/ripgrep-all": {
-    "stars": 9989,
+    "stars": 9987,
     "pushedAt": "2026-09-17T11:25:07Z",
     "release": {
       "tag": "v0.10.10",
@@ -3482,8 +3497,8 @@
     }
   },
   "flxzt/rnote": {
-    "stars": 12043,
-    "pushedAt": "2026-12-30T10:32:19Z",
+    "stars": 12050,
+    "pushedAt": "2026-12-30T23:31:22Z",
     "release": {
       "tag": "v0.14.2",
       "date": "2026-05-01T11:07:16Z",
@@ -3492,7 +3507,7 @@
   },
   "lordgreg/rodeo": {
     "stars": 14,
-    "pushedAt": "2026-12-30T11:33:43Z",
+    "pushedAt": "2026-12-31T11:56:31Z",
     "release": {
       "tag": "v0.7.1",
       "date": "2026-12-12T19:49:43Z",
@@ -3500,7 +3515,7 @@
     }
   },
   "ikatson/rqbit": {
-    "stars": 2137,
+    "stars": 2142,
     "pushedAt": "2026-11-03T23:08:41Z",
     "release": {
       "tag": "v9.1.0",
@@ -3509,7 +3524,7 @@
     }
   },
   "Martichou/rquickshare": {
-    "stars": 3703,
+    "stars": 3704,
     "pushedAt": "2026-05-01T03:36:09Z",
     "release": {
       "tag": "v0.11.5",
@@ -3518,8 +3533,8 @@
     }
   },
   "rokartur/rscode": {
-    "stars": 17047,
-    "pushedAt": "2026-12-30T11:52:10Z",
+    "stars": 17225,
+    "pushedAt": "2026-12-31T11:31:19Z",
     "release": {
       "tag": "v1.151.0.6",
       "date": "2026-12-26T15:57:29Z",
@@ -3527,8 +3542,8 @@
     }
   },
   "astral-sh/ruff": {
-    "stars": 52319,
-    "pushedAt": "2026-12-30T01:46:21Z",
+    "stars": 52350,
+    "pushedAt": "2026-12-31T04:43:41Z",
     "release": {
       "tag": "0.17.8",
       "date": "2026-12-17T17:08:56Z",
@@ -3578,8 +3593,8 @@
     }
   },
   "ruffle-rs/ruffle": {
-    "stars": 19279,
-    "pushedAt": "2026-12-30T02:17:28Z",
+    "stars": 19295,
+    "pushedAt": "2026-12-31T11:00:29Z",
     "release": {
       "tag": "v0.8.0",
       "date": "2026-11-19T21:16:52Z",
@@ -3604,8 +3619,8 @@
     }
   },
   "erkamyaman/rust-anything": {
-    "stars": 18835,
-    "pushedAt": "2026-12-30T11:37:35Z",
+    "stars": 18957,
+    "pushedAt": "2026-12-31T11:54:11Z",
     "release": {
       "tag": "v6.5.0",
       "date": "2026-12-29T09:36:41Z",
@@ -3660,7 +3675,7 @@
     }
   },
   "PycKamil/rustbird": {
-    "stars": 72,
+    "stars": 76,
     "pushedAt": "2026-12-26T19:49:22Z",
     "release": {
       "tag": "v0.4.0",
@@ -3669,8 +3684,8 @@
     }
   },
   "rustdesk/rustdesk": {
-    "stars": 138581,
-    "pushedAt": "2026-12-29T15:54:13Z",
+    "stars": 138854,
+    "pushedAt": "2026-12-31T12:19:26Z",
     "release": {
       "tag": "1.5.5",
       "date": "2026-12-08T11:40:02Z",
@@ -3678,8 +3693,8 @@
     }
   },
   "rustfs/rustfs": {
-    "stars": 37702,
-    "pushedAt": "2026-12-30T11:53:11Z",
+    "stars": 37733,
+    "pushedAt": "2026-12-31T12:22:47Z",
     "release": {
       "tag": "1.1.0",
       "date": "2026-12-18T22:58:00Z",
@@ -3687,8 +3702,8 @@
     }
   },
   "rustic-rs/rustic": {
-    "stars": 3581,
-    "pushedAt": "2026-12-30T07:17:17Z",
+    "stars": 3583,
+    "pushedAt": "2026-12-30T20:26:40Z",
     "release": {
       "tag": "v0.12.1",
       "date": "2026-12-29T07:22:56Z",
@@ -3705,7 +3720,7 @@
     }
   },
   "bee-san/RustScan": {
-    "stars": 21051,
+    "stars": 21054,
     "pushedAt": "2026-12-28T09:59:13Z",
     "release": {
       "tag": "4.0.1",
@@ -3714,8 +3729,8 @@
     }
   },
   "gelenmedya/rustyfiles": {
-    "stars": 27010,
-    "pushedAt": "2026-12-30T11:30:38Z",
+    "stars": 28008,
+    "pushedAt": "2026-12-31T12:03:05Z",
     "release": {
       "tag": "v1.3.5",
       "date": "2026-12-28T08:03:19Z",
@@ -3733,8 +3748,8 @@
     }
   },
   "erkamyaman/safe-anything": {
-    "stars": 1405,
-    "pushedAt": "2026-12-30T10:41:44Z",
+    "stars": 1408,
+    "pushedAt": "2026-12-31T11:53:58Z",
     "release": {
       "tag": "v1.2.1",
       "date": "2026-12-02T13:36:57Z",
@@ -3770,7 +3785,7 @@
   },
   "Satty-org/Satty": {
     "stars": 2586,
-    "pushedAt": "2026-12-29T19:45:45Z",
+    "pushedAt": "2026-12-31T07:06:50Z",
     "release": {
       "tag": "v0.23.1",
       "date": "2026-12-21T09:16:40Z",
@@ -3791,7 +3806,7 @@
   },
   "DamienDrash/sayglyph": {
     "stars": 13,
-    "pushedAt": "2026-12-29T13:56:52Z",
+    "pushedAt": "2026-12-30T17:46:14Z",
     "release": {
       "tag": "v1.2.1",
       "date": "2026-12-28T20:47:28Z",
@@ -3831,8 +3846,8 @@
     }
   },
   "mozilla/sccache": {
-    "stars": 8275,
-    "pushedAt": "2026-12-29T23:05:09Z",
+    "stars": 8291,
+    "pushedAt": "2026-12-30T22:00:25Z",
     "release": {
       "tag": "v0.23.0",
       "date": "2026-12-23T21:00:18Z",
@@ -3882,7 +3897,7 @@
     }
   },
   "chmln/sd": {
-    "stars": 7559,
+    "stars": 7560,
     "pushedAt": "2026-02-25T19:26:21Z",
     "release": {
       "tag": "v1.1.0",
@@ -3928,8 +3943,8 @@
     }
   },
   "Sensei002/senzo": {
-    "stars": 17,
-    "pushedAt": "2026-12-30T11:45:12Z",
+    "stars": 18,
+    "pushedAt": "2026-12-31T11:43:12Z",
     "release": {
       "tag": "v0.2.3",
       "date": "2026-12-19T20:25:33Z",
@@ -3964,8 +3979,8 @@
     }
   },
   "lusingander/serie": {
-    "stars": 2250,
-    "pushedAt": "2026-12-29T02:39:29Z",
+    "stars": 2251,
+    "pushedAt": "2026-12-31T07:53:31Z",
     "release": {
       "tag": "v0.11.4",
       "date": "2026-12-29T02:51:36Z",
@@ -4005,8 +4020,8 @@
     }
   },
   "servo/servo": {
-    "stars": 39278,
-    "pushedAt": "2026-12-30T10:51:16Z",
+    "stars": 39307,
+    "pushedAt": "2026-12-31T11:16:40Z",
     "release": {
       "tag": "v0.9.0",
       "date": "2026-12-11T09:38:23Z",
@@ -4015,16 +4030,16 @@
   },
   "skim-rs/skim": {
     "stars": 7056,
-    "pushedAt": "2026-12-30T11:34:35Z",
+    "pushedAt": "2026-12-31T11:57:41Z",
     "release": {
-      "tag": "v5.9.0",
-      "date": "2026-10-27T20:41:52Z",
-      "url": "https://github.com/skim-rs/skim/releases/tag/v5.9.0"
+      "tag": "v6.0.1",
+      "date": "2026-12-30T23:30:53Z",
+      "url": "https://github.com/skim-rs/skim/releases/tag/v6.0.1"
     }
   },
   "erkamyaman/sleepytoken": {
-    "stars": 2971,
-    "pushedAt": "2026-12-30T10:50:47Z",
+    "stars": 3007,
+    "pushedAt": "2026-12-31T11:53:56Z",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-12-14T09:00:26Z",
@@ -4041,8 +4056,8 @@
     }
   },
   "GyulyVGC/sniffnet": {
-    "stars": 44424,
-    "pushedAt": "2026-12-30T11:30:02Z",
+    "stars": 44498,
+    "pushedAt": "2026-12-31T10:21:31Z",
     "release": {
       "tag": "v1.6.0",
       "date": "2026-11-16T09:39:14Z",
@@ -4050,8 +4065,8 @@
     }
   },
   "sonorahq/sonora": {
-    "stars": 4325,
-    "pushedAt": "2026-12-30T11:33:50Z",
+    "stars": 4386,
+    "pushedAt": "2026-12-31T10:36:55Z",
     "release": {
       "tag": "v0.55.2",
       "date": "2026-12-26T23:52:59Z",
@@ -4059,8 +4074,8 @@
     }
   },
   "storytold/soundcraft": {
-    "stars": 4963,
-    "pushedAt": "2026-12-30T11:48:51Z",
+    "stars": 4976,
+    "pushedAt": "2026-12-31T11:54:52Z",
     "release": {
       "tag": "v0.21.0",
       "date": "2026-11-29T07:39:09Z",
@@ -4140,8 +4155,8 @@
     }
   },
   "sozu-proxy/sozu": {
-    "stars": 3784,
-    "pushedAt": "2026-12-30T11:53:08Z",
+    "stars": 3785,
+    "pushedAt": "2026-12-31T12:20:11Z",
     "release": {
       "tag": "2.3.8",
       "date": "2026-12-05T19:23:35Z",
@@ -4201,8 +4216,8 @@
     }
   },
   "crmne/spotifast": {
-    "stars": 12937,
-    "pushedAt": "2026-12-29T22:14:57Z",
+    "stars": 13006,
+    "pushedAt": "2026-12-31T00:54:56Z",
     "release": {
       "tag": "v0.19.0",
       "date": "2026-12-25T08:10:55Z",
@@ -4272,8 +4287,8 @@
     }
   },
   "aome510/spotify-player": {
-    "stars": 7380,
-    "pushedAt": "2026-12-29T19:27:24Z",
+    "stars": 7385,
+    "pushedAt": "2026-12-30T17:52:54Z",
     "release": {
       "tag": "v0.26.0",
       "date": "2026-12-24T02:04:54Z",
@@ -4298,7 +4313,7 @@
     }
   },
   "stalwartlabs/stalwart": {
-    "stars": 17368,
+    "stars": 17395,
     "pushedAt": "2026-12-29T15:33:39Z",
     "release": {
       "tag": "v1.4.0",
@@ -4344,8 +4359,8 @@
     }
   },
   "starship/starship": {
-    "stars": 61498,
-    "pushedAt": "2026-12-30T08:55:08Z",
+    "stars": 61520,
+    "pushedAt": "2026-12-31T05:05:24Z",
     "release": {
       "tag": "v1.28.1",
       "date": "2026-12-19T17:42:17Z",
@@ -4486,7 +4501,7 @@
     }
   },
   "rgwood/systemctl-tui": {
-    "stars": 2145,
+    "stars": 2147,
     "pushedAt": "2026-12-16T04:45:39Z",
     "release": {
       "tag": "v0.9.2",
@@ -4559,17 +4574,17 @@
   },
   "3otxe/taqueria": {
     "stars": 47,
-    "pushedAt": "2026-12-30T11:33:31Z",
+    "pushedAt": "2026-12-30T12:26:29Z",
     "release": {
-      "tag": "v0.3.6",
-      "date": "2026-12-21T08:15:51Z",
-      "url": "https://github.com/3otxe/taqueria/releases/tag/v0.3.6",
+      "tag": "v0.3.7",
+      "date": "2026-12-30T12:31:54Z",
+      "url": "https://github.com/3otxe/taqueria/releases/tag/v0.3.7",
       "files": []
     }
   },
   "tauri-apps/tauri": {
-    "stars": 114371,
-    "pushedAt": "2026-12-30T09:31:46Z",
+    "stars": 114415,
+    "pushedAt": "2026-12-31T09:14:46Z",
     "release": {
       "tag": "tauri-driver-v3.0.0-alpha.2",
       "date": "2026-12-13T03:17:55Z",
@@ -4578,7 +4593,7 @@
     }
   },
   "tealdeer-rs/tealdeer": {
-    "stars": 6761,
+    "stars": 6759,
     "pushedAt": "2026-12-23T21:44:18Z",
     "release": {
       "tag": "v1.9.1",
@@ -4599,7 +4614,7 @@
     }
   },
   "alexpasmantier/television": {
-    "stars": 6491,
+    "stars": 6492,
     "pushedAt": "2026-12-29T20:53:47Z",
     "release": {
       "tag": "0.15.9",
@@ -4711,7 +4726,7 @@
     }
   },
   "tramhao/termusic": {
-    "stars": 2282,
+    "stars": 2283,
     "pushedAt": "2026-12-24T15:48:43Z",
     "release": {
       "tag": "v0.13.2",
@@ -4747,8 +4762,8 @@
     }
   },
   "storytold/texturecraft": {
-    "stars": 973,
-    "pushedAt": "2026-12-30T04:19:43Z",
+    "stars": 977,
+    "pushedAt": "2026-12-31T11:07:38Z",
     "release": {
       "tag": "v0.7.4",
       "date": "2026-12-18T00:28:13Z",
@@ -4828,7 +4843,7 @@
     }
   },
   "XAMPPRocky/tokei": {
-    "stars": 15270,
+    "stars": 15274,
     "pushedAt": "2026-09-06T17:28:57Z",
     "release": {
       "tag": "v15.0.0",
@@ -4838,8 +4853,8 @@
     }
   },
   "fujiapple852/trippy": {
-    "stars": 8305,
-    "pushedAt": "2026-12-28T02:52:11Z",
+    "stars": 8309,
+    "pushedAt": "2026-12-31T02:51:53Z",
     "release": {
       "tag": "0.13.0",
       "date": "2025-05-05T12:35:13Z",
@@ -4909,8 +4924,8 @@
     }
   },
   "tursodatabase/turso": {
-    "stars": 25745,
-    "pushedAt": "2026-12-30T11:45:47Z",
+    "stars": 25756,
+    "pushedAt": "2026-12-31T12:19:22Z",
     "release": {
       "tag": "v0.8.4",
       "date": "2026-11-20T09:28:03Z",
@@ -4950,17 +4965,17 @@
     }
   },
   "SalihEfeTosunBayraktar/RustyTwinkles": {
-    "stars": 21,
-    "pushedAt": "2026-12-30T07:42:26Z",
+    "stars": 24,
+    "pushedAt": "2026-12-30T22:02:37Z",
     "release": {
-      "tag": "v0.1.11",
-      "date": "2026-12-30T07:42:37Z",
-      "url": "https://github.com/SalihEfeTosunBayraktar/RustyTwinkles/releases/tag/v0.1.11",
+      "tag": "v0.1.13",
+      "date": "2026-12-30T22:02:38Z",
+      "url": "https://github.com/SalihEfeTosunBayraktar/RustyTwinkles/releases/tag/v0.1.13",
       "files": []
     }
   },
   "crate-ci/typos": {
-    "stars": 4264,
+    "stars": 4265,
     "pushedAt": "2026-12-27T20:50:41Z",
     "release": {
       "tag": "v1.53.0",
@@ -5001,8 +5016,8 @@
     }
   },
   "typst/typst": {
-    "stars": 58174,
-    "pushedAt": "2026-12-30T05:59:44Z",
+    "stars": 58199,
+    "pushedAt": "2026-12-31T10:08:56Z",
     "release": {
       "tag": "v0.15.1",
       "date": "2026-07-17T11:12:06Z",
@@ -5042,8 +5057,8 @@
     }
   },
   "uutils/coreutils": {
-    "stars": 24584,
-    "pushedAt": "2026-12-30T10:26:26Z",
+    "stars": 24589,
+    "pushedAt": "2026-12-31T08:43:01Z",
     "release": {
       "tag": "0.13.0",
       "date": "2026-11-20T06:53:26Z",
@@ -5083,8 +5098,8 @@
     }
   },
   "astral-sh/uv": {
-    "stars": 94062,
-    "pushedAt": "2026-12-30T06:10:13Z",
+    "stars": 94109,
+    "pushedAt": "2026-12-30T22:02:00Z",
     "release": {
       "tag": "0.14.0",
       "date": "2026-12-17T22:59:47Z",
@@ -5180,8 +5195,8 @@
     }
   },
   "vectordotdev/vector": {
-    "stars": 23234,
-    "pushedAt": "2026-12-29T21:40:42Z",
+    "stars": 23238,
+    "pushedAt": "2026-12-31T11:35:13Z",
     "release": {
       "tag": "v0.64.0",
       "date": "2026-12-14T18:39:33Z",
@@ -5246,8 +5261,8 @@
     }
   },
   "storytold/vectorcraft": {
-    "stars": 12837,
-    "pushedAt": "2026-12-30T11:10:22Z",
+    "stars": 12851,
+    "pushedAt": "2026-12-31T12:17:08Z",
     "release": {
       "tag": "v0.27.0",
       "date": "2026-12-21T13:14:38Z",
@@ -5255,7 +5270,7 @@
     }
   },
   "sharkdp/vivid": {
-    "stars": 2299,
+    "stars": 2298,
     "pushedAt": "2026-12-18T16:06:33Z",
     "release": {
       "tag": "v0.11.1",
@@ -5264,7 +5279,7 @@
     }
   },
   "watchexec/watchexec": {
-    "stars": 7444,
+    "stars": 7447,
     "pushedAt": "2026-12-30T09:13:23Z",
     "release": {
       "tag": "v2.10.0",
@@ -5282,7 +5297,7 @@
     }
   },
   "wezterm/wezterm": {
-    "stars": 30165,
+    "stars": 30185,
     "pushedAt": "2026-12-28T05:11:57Z",
     "release": {
       "tag": "20240203-110809-5046fc22",
@@ -5291,8 +5306,8 @@
     }
   },
   "storytold/wordcraft": {
-    "stars": 19918,
-    "pushedAt": "2026-12-30T11:07:14Z",
+    "stars": 19972,
+    "pushedAt": "2026-12-31T11:06:58Z",
     "release": {
       "tag": "v0.22.0",
       "date": "2026-12-23T18:06:07Z",
@@ -5309,8 +5324,8 @@
     }
   },
   "ducaale/xh": {
-    "stars": 8338,
-    "pushedAt": "2026-12-29T20:05:54Z",
+    "stars": 8341,
+    "pushedAt": "2026-12-30T14:31:24Z",
     "release": {
       "tag": "v0.26.3",
       "date": "2026-10-21T07:47:42Z",
@@ -5318,7 +5333,7 @@
     }
   },
   "sayanarijit/xplr": {
-    "stars": 4878,
+    "stars": 4879,
     "pushedAt": "2026-11-17T16:52:03Z",
     "release": {
       "tag": "v1.2.2",
@@ -5327,8 +5342,8 @@
     }
   },
   "sxyazi/yazi": {
-    "stars": 44394,
-    "pushedAt": "2026-12-30T11:50:17Z",
+    "stars": 44415,
+    "pushedAt": "2026-12-31T08:09:06Z",
     "release": {
       "tag": "v26.9.1",
       "date": "2026-09-01T08:52:30Z",
@@ -5336,8 +5351,8 @@
     }
   },
   "grapedjuice/aeri": {
-    "stars": 7110,
-    "pushedAt": "2026-12-30T06:15:42Z",
+    "stars": 7209,
+    "pushedAt": "2026-12-31T07:40:38Z",
     "release": {
       "tag": "v0.5.2",
       "date": "2026-12-30T06:39:38Z",
@@ -5345,8 +5360,8 @@
     }
   },
   "crmne/zapfast": {
-    "stars": 6914,
-    "pushedAt": "2026-12-30T11:02:48Z",
+    "stars": 6977,
+    "pushedAt": "2026-12-30T19:57:28Z",
     "release": {
       "tag": "v0.23.0",
       "date": "2026-12-28T06:32:34Z",
@@ -5416,7 +5431,7 @@
     }
   },
   "zed-industries/zed": {
-    "stars": 97883,
+    "stars": 97949,
     "pushedAt": "2026-12-29T16:09:48Z",
     "release": {
       "tag": "v1.33.0",
@@ -5457,7 +5472,7 @@
     }
   },
   "zellij-org/zellij": {
-    "stars": 36940,
+    "stars": 36958,
     "pushedAt": "2026-12-23T09:53:33Z",
     "release": {
       "tag": "v0.46.2",
@@ -5549,7 +5564,7 @@
   },
   "zerobrewhq/zerobrew": {
     "stars": 8316,
-    "pushedAt": "2026-12-03T13:07:42Z",
+    "pushedAt": "2026-12-31T01:44:31Z",
     "release": {
       "tag": "v0.4.2",
       "date": "2026-10-21T22:23:32Z",
@@ -5558,8 +5573,8 @@
     }
   },
   "getzola/zola": {
-    "stars": 17727,
-    "pushedAt": "2026-12-28T14:55:51Z",
+    "stars": 17729,
+    "pushedAt": "2026-12-30T22:03:58Z",
     "release": {
       "tag": "v0.23.6",
       "date": "2026-09-12T22:06:53Z",
@@ -5599,7 +5614,7 @@
     }
   },
   "ajeetdsouza/zoxide": {
-    "stars": 41351,
+    "stars": 41377,
     "pushedAt": "2026-12-03T10:33:45Z",
     "release": {
       "tag": "v0.11.0",
@@ -5608,7 +5623,7 @@
     }
   },
   "openai/codex": {
-    "stars": 140682,
+    "stars": 140803,
     "pushedAt": "2026-12-28T18:09:12Z",
     "release": {
       "tag": "rust-v0.180.0",
@@ -5617,7 +5632,7 @@
     }
   },
   "Zackriya-Solutions/meetily": {
-    "stars": 33859,
+    "stars": 33885,
     "pushedAt": "2026-12-30T10:05:21Z",
     "release": {
       "tag": "v0.5.1",
@@ -5626,17 +5641,17 @@
     }
   },
   "vercel/turborepo": {
-    "stars": 31536,
-    "pushedAt": "2026-12-29T17:57:47Z",
+    "stars": 31541,
+    "pushedAt": "2026-12-31T10:12:47Z",
     "release": {
-      "tag": "v2.11.18",
-      "date": "2026-12-28T22:21:52Z",
-      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.18"
+      "tag": "v2.11.19",
+      "date": "2026-12-31T09:23:42Z",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.19"
     }
   },
   "valeriansaliou/sonic": {
     "stars": 21424,
-    "pushedAt": "2026-12-30T09:48:09Z",
+    "pushedAt": "2026-12-31T09:13:31Z",
     "release": {
       "tag": "v1.10.2",
       "date": "2026-10-05T13:25:51Z",
@@ -5644,8 +5659,8 @@
     }
   },
   "mountain-loop/yaak": {
-    "stars": 19716,
-    "pushedAt": "2026-12-30T00:59:18Z",
+    "stars": 19718,
+    "pushedAt": "2026-12-30T12:28:59Z",
     "release": {
       "tag": "v2026.9.1",
       "date": "2026-11-01T17:03:45Z",
@@ -5653,8 +5668,8 @@
     }
   },
   "eythaann/Seelen-UI": {
-    "stars": 19346,
-    "pushedAt": "2026-12-23T22:53:14Z",
+    "stars": 19395,
+    "pushedAt": "2026-12-30T23:52:34Z",
     "release": {
       "tag": "v2.9.0",
       "date": "2026-12-23T22:29:11Z",
@@ -5662,8 +5677,8 @@
     }
   },
   "Automattic/harper": {
-    "stars": 18724,
-    "pushedAt": "2026-12-30T11:50:45Z",
+    "stars": 18744,
+    "pushedAt": "2026-12-30T22:22:49Z",
     "release": {
       "tag": "v3.5.0",
       "date": "2026-12-29T23:40:13Z",
@@ -5671,8 +5686,8 @@
     }
   },
   "rui314/mold": {
-    "stars": 17934,
-    "pushedAt": "2026-12-30T07:16:13Z",
+    "stars": 17937,
+    "pushedAt": "2026-12-31T12:08:50Z",
     "release": {
       "tag": "v3.1.0",
       "date": "2026-12-24T05:13:50Z",
@@ -5680,7 +5695,7 @@
     }
   },
   "Canop/broot": {
-    "stars": 13312,
+    "stars": 13315,
     "pushedAt": "2026-12-27T20:24:33Z",
     "release": {
       "tag": "v1.63.0",
@@ -5689,7 +5704,7 @@
     }
   },
   "CyberTimon/RapidRAW": {
-    "stars": 11808,
+    "stars": 11822,
     "pushedAt": "2026-12-28T23:11:20Z",
     "release": {
       "tag": "v1.7.5",
@@ -5698,8 +5713,8 @@
     }
   },
   "shadowsocks/shadowsocks-rust": {
-    "stars": 11082,
-    "pushedAt": "2026-12-29T19:38:31Z",
+    "stars": 11084,
+    "pushedAt": "2026-12-31T07:53:36Z",
     "release": {
       "tag": "v1.25.0",
       "date": "2026-08-26T18:31:35Z",
@@ -5707,7 +5722,7 @@
     }
   },
   "rustdesk/rustdesk-server": {
-    "stars": 11091,
+    "stars": 11101,
     "pushedAt": "2026-12-29T01:44:34Z",
     "release": {
       "tag": "1.1.16",
@@ -5716,7 +5731,7 @@
     }
   },
   "Spotifyd/spotifyd": {
-    "stars": 10862,
+    "stars": 10863,
     "pushedAt": "2026-05-28T17:31:55Z",
     "release": {
       "tag": "v0.4.2",
@@ -5725,8 +5740,8 @@
     }
   },
   "foundry-rs/foundry": {
-    "stars": 10831,
-    "pushedAt": "2026-12-30T11:25:15Z",
+    "stars": 10833,
+    "pushedAt": "2026-12-31T12:22:22Z",
     "release": {
       "tag": "v1.11.0",
       "date": "2026-12-17T16:51:27Z",
@@ -5743,7 +5758,7 @@
     }
   },
   "jely2002/youtube-dl-gui": {
-    "stars": 9974,
+    "stars": 9978,
     "pushedAt": "2026-10-31T23:39:26Z",
     "release": {
       "tag": "app-v3.2.1",
@@ -5752,8 +5767,8 @@
     }
   },
   "risingwavelabs/risingwave": {
-    "stars": 9484,
-    "pushedAt": "2026-12-30T10:57:12Z",
+    "stars": 9486,
+    "pushedAt": "2026-12-31T11:37:32Z",
     "release": {
       "tag": "v3.1.2",
       "date": "2026-11-23T11:42:15Z",
@@ -5761,7 +5776,7 @@
     }
   },
   "epi052/feroxbuster": {
-    "stars": 8253,
+    "stars": 8254,
     "pushedAt": "2026-12-25T00:53:01Z",
     "release": {
       "tag": "v2.14.0",
@@ -5770,7 +5785,7 @@
     }
   },
   "jtroo/kanata": {
-    "stars": 8264,
+    "stars": 8271,
     "pushedAt": "2026-12-30T10:01:58Z",
     "release": {
       "tag": "v1.13.0",
@@ -5779,7 +5794,7 @@
     }
   },
   "tailcallhq/forgecode": {
-    "stars": 7637,
+    "stars": 7639,
     "pushedAt": "2026-12-27T00:52:08Z",
     "release": {
       "tag": "v2.14.0",
@@ -5788,7 +5803,7 @@
     }
   },
   "malisper/pgrust": {
-    "stars": 6977,
+    "stars": 6984,
     "pushedAt": "2026-11-18T06:05:18Z",
     "release": {
       "tag": "v0.4-beta",
@@ -5797,7 +5812,7 @@
     }
   },
   "lldap/lldap": {
-    "stars": 6749,
+    "stars": 6750,
     "pushedAt": "2026-12-05T09:30:15Z",
     "release": {
       "tag": "v0.6.4",
@@ -5806,7 +5821,7 @@
     }
   },
   "ynqa/jnv": {
-    "stars": 6150,
+    "stars": 6151,
     "pushedAt": "2026-12-28T06:16:59Z",
     "release": {
       "tag": "v0.7.1",
@@ -5815,8 +5830,8 @@
     }
   },
   "trailbaseio/trailbase": {
-    "stars": 5845,
-    "pushedAt": "2026-12-26T15:00:12Z",
+    "stars": 5847,
+    "pushedAt": "2026-12-31T12:13:51Z",
     "release": {
       "tag": "v0.38.0",
       "date": "2026-12-16T19:50:54Z",
@@ -5824,8 +5839,8 @@
     }
   },
   "domcyrus/rustnet": {
-    "stars": 6011,
-    "pushedAt": "2026-12-30T02:28:44Z",
+    "stars": 6016,
+    "pushedAt": "2026-12-31T08:53:25Z",
     "release": {
       "tag": "v1.8.0",
       "date": "2026-11-30T19:21:33Z",
@@ -5833,8 +5848,8 @@
     }
   },
   "pgdogdev/pgdog": {
-    "stars": 5729,
-    "pushedAt": "2026-12-30T08:07:42Z",
+    "stars": 5730,
+    "pushedAt": "2026-12-31T03:59:34Z",
     "release": {
       "tag": "v0.1.69",
       "date": "2026-12-18T01:49:49Z",
@@ -5842,8 +5857,8 @@
     }
   },
   "feschber/lan-mouse": {
-    "stars": 5628,
-    "pushedAt": "2026-12-30T00:42:39Z",
+    "stars": 5632,
+    "pushedAt": "2026-12-31T12:13:41Z",
     "release": {
       "tag": "v0.12.0",
       "date": "2026-12-24T15:46:57Z",
@@ -5851,8 +5866,8 @@
     }
   },
   "metalbear-co/mirrord": {
-    "stars": 5479,
-    "pushedAt": "2026-12-30T10:07:30Z",
+    "stars": 5478,
+    "pushedAt": "2026-12-31T11:04:37Z",
     "release": {
       "tag": "3.301.1",
       "date": "2026-12-29T14:39:24Z",
@@ -5869,8 +5884,8 @@
     }
   },
   "EpicenterHQ/epicenter": {
-    "stars": 4869,
-    "pushedAt": "2026-12-28T03:20:40Z",
+    "stars": 4870,
+    "pushedAt": "2026-12-31T00:49:22Z",
     "release": {
       "tag": "v7.11.0",
       "date": "2025-12-27T02:38:16Z",
@@ -5878,7 +5893,7 @@
     }
   },
   "medialab/xan": {
-    "stars": 4604,
+    "stars": 4603,
     "pushedAt": "2026-12-18T16:05:10Z",
     "release": {
       "tag": "0.61.0",
@@ -5896,7 +5911,7 @@
     }
   },
   "jmacdonald/amp": {
-    "stars": 4149,
+    "stars": 4150,
     "pushedAt": "2026-12-05T03:50:32Z",
     "release": {
       "tag": "0.7.1",
@@ -5906,7 +5921,7 @@
     }
   },
   "AtalayaLabs/OxiCloud": {
-    "stars": 3868,
+    "stars": 3871,
     "pushedAt": "2026-12-25T17:07:20Z",
     "release": {
       "tag": "v0.10.1",
@@ -5915,7 +5930,7 @@
     }
   },
   "Julien-cpsn/ATAC": {
-    "stars": 3769,
+    "stars": 3770,
     "pushedAt": "2026-10-19T19:12:45Z",
     "release": {
       "tag": "v0.24.0",
@@ -5924,8 +5939,8 @@
     }
   },
   "nextest-rs/nextest": {
-    "stars": 3488,
-    "pushedAt": "2026-12-30T10:01:14Z",
+    "stars": 3491,
+    "pushedAt": "2026-12-31T11:30:53Z",
     "release": {
       "tag": "cargo-nextest-0.9.155",
       "date": "2026-12-30T00:53:16Z",
@@ -5933,12 +5948,12 @@
     }
   },
   "athasdev/athas": {
-    "stars": 3380,
-    "pushedAt": "2026-12-28T15:02:55Z",
+    "stars": 3383,
+    "pushedAt": "2026-12-30T22:00:21Z",
     "release": {
-      "tag": "v0.21.3",
-      "date": "2026-12-14T20:37:38Z",
-      "url": "https://github.com/athasdev/athas/releases/tag/v0.21.3"
+      "tag": "v0.22.0",
+      "date": "2026-12-30T15:37:57Z",
+      "url": "https://github.com/athasdev/athas/releases/tag/v0.22.0"
     }
   },
   "bvaisvil/zenith": {
@@ -5952,7 +5967,7 @@
   },
   "probe-rs/probe-rs": {
     "stars": 3062,
-    "pushedAt": "2026-12-30T11:45:31Z",
+    "pushedAt": "2026-12-31T10:53:59Z",
     "release": {
       "tag": "v0.32.0",
       "date": "2026-07-22T22:23:09Z",
@@ -5960,7 +5975,7 @@
     }
   },
   "pkolaczk/fclones": {
-    "stars": 3054,
+    "stars": 3055,
     "pushedAt": "2025-03-03T09:50:02Z",
     "release": {
       "tag": "v0.35.0",
@@ -5970,16 +5985,16 @@
   },
   "sagiegurari/cargo-make": {
     "stars": 2968,
-    "pushedAt": "2026-12-29T21:01:55Z",
+    "pushedAt": "2026-12-31T08:24:15Z",
     "release": {
-      "tag": "0.38.0",
-      "date": "2026-12-28T18:52:45Z",
-      "url": "https://github.com/sagiegurari/cargo-make/releases/tag/0.38.0"
+      "tag": "0.38.3",
+      "date": "2026-12-31T08:24:16Z",
+      "url": "https://github.com/sagiegurari/cargo-make/releases/tag/0.38.3"
     }
   },
   "matrix-construct/tuwunel": {
-    "stars": 2939,
-    "pushedAt": "2026-12-30T07:06:41Z",
+    "stars": 2943,
+    "pushedAt": "2026-12-31T09:41:13Z",
     "release": {
       "tag": "v2.1.1",
       "date": "2026-12-15T14:47:00Z",
@@ -5987,7 +6002,7 @@
     }
   },
   "pvolok/dekit": {
-    "stars": 2865,
+    "stars": 2866,
     "pushedAt": "2026-12-27T22:35:26Z",
     "release": {
       "tag": "v0.12.1",
@@ -5996,8 +6011,8 @@
     }
   },
   "acsandmann/rift": {
-    "stars": 2890,
-    "pushedAt": "2026-12-30T04:12:21Z",
+    "stars": 2898,
+    "pushedAt": "2026-12-31T03:52:36Z",
     "release": {
       "tag": "v0.9.7",
       "date": "2026-12-29T04:47:01Z",
@@ -6005,7 +6020,7 @@
     }
   },
   "agersant/polaris": {
-    "stars": 2759,
+    "stars": 2760,
     "pushedAt": "2026-12-11T08:16:43Z",
     "release": {
       "tag": "0.16.1",
@@ -6014,7 +6029,7 @@
     }
   },
   "adileo/squirreldisk": {
-    "stars": 2839,
+    "stars": 2872,
     "pushedAt": "2026-12-16T22:08:19Z",
     "release": {
       "tag": "v2.7.0",
@@ -6023,8 +6038,8 @@
     }
   },
   "parseablehq/parseable": {
-    "stars": 2608,
-    "pushedAt": "2026-12-29T05:52:31Z",
+    "stars": 2609,
+    "pushedAt": "2026-12-31T11:28:24Z",
     "release": {
       "tag": "v3.2.10",
       "date": "2026-12-24T18:10:27Z",
@@ -6032,7 +6047,7 @@
     }
   },
   "nekename/OpenDeck": {
-    "stars": 2652,
+    "stars": 2655,
     "pushedAt": "2026-12-26T06:33:31Z",
     "release": {
       "tag": "v2.14.4",
@@ -6042,7 +6057,7 @@
   },
   "Feel-ix-343/markdown-oxide": {
     "stars": 2374,
-    "pushedAt": "2026-12-30T03:14:23Z",
+    "pushedAt": "2026-12-31T03:24:07Z",
     "release": {
       "tag": "v0.25.12",
       "date": "2026-06-29T04:43:57Z",
@@ -6050,7 +6065,7 @@
     }
   },
   "xremap/xremap": {
-    "stars": 2254,
+    "stars": 2256,
     "pushedAt": "2026-12-23T15:25:53Z",
     "release": {
       "tag": "v0.15.21",
@@ -6059,7 +6074,7 @@
     }
   },
   "vladkens/macmon": {
-    "stars": 2302,
+    "stars": 2305,
     "pushedAt": "2026-12-25T00:36:12Z",
     "release": {
       "tag": "v0.13.0",
@@ -6068,8 +6083,8 @@
     }
   },
   "LargeModGames/spotatui": {
-    "stars": 1959,
-    "pushedAt": "2026-12-28T20:03:46Z",
+    "stars": 1960,
+    "pushedAt": "2026-12-30T21:22:28Z",
     "release": {
       "tag": "v0.50.0",
       "date": "2026-12-13T00:03:20Z",
@@ -6077,8 +6092,8 @@
     }
   },
   "peteonrails/voxtype": {
-    "stars": 1949,
-    "pushedAt": "2026-12-30T03:38:11Z",
+    "stars": 1953,
+    "pushedAt": "2026-12-30T19:11:55Z",
     "release": {
       "tag": "v2.0.0",
       "date": "2026-12-29T23:52:01Z",
@@ -6086,7 +6101,7 @@
     }
   },
   "robustmq/robustmq": {
-    "stars": 1886,
+    "stars": 1885,
     "pushedAt": "2026-12-28T00:09:32Z",
     "release": {
       "tag": "v0.4.11",
@@ -6095,8 +6110,8 @@
     }
   },
   "jdx/hk": {
-    "stars": 1458,
-    "pushedAt": "2026-12-30T06:18:22Z",
+    "stars": 1460,
+    "pushedAt": "2026-12-31T06:34:53Z",
     "release": {
       "tag": "v2.19.0",
       "date": "2026-12-25T18:53:24Z",
@@ -6104,8 +6119,8 @@
     }
   },
   "Xoshbin/asyar": {
-    "stars": 1248,
-    "pushedAt": "2026-12-30T11:52:21Z",
+    "stars": 1263,
+    "pushedAt": "2026-12-31T10:32:28Z",
     "release": {
       "tag": "v0.1.2",
       "date": "2026-11-21T11:59:24Z",
@@ -6131,12 +6146,12 @@
     }
   },
   "ppmpreetham/fastrapi": {
-    "stars": 170,
+    "stars": 171,
     "pushedAt": "2026-12-20T10:38:09Z"
   },
   "erkamyaman/rustify": {
-    "stars": 258,
-    "pushedAt": "2026-12-27T15:44:14Z",
+    "stars": 259,
+    "pushedAt": "2026-12-31T11:54:04Z",
     "release": {
       "tag": "v0.4.1",
       "date": "2026-12-23T19:02:52Z",
@@ -6144,8 +6159,8 @@
     }
   },
   "Joansitoh/lumbak": {
-    "stars": 51,
-    "pushedAt": "2026-12-30T00:03:40Z",
+    "stars": 52,
+    "pushedAt": "2026-12-31T01:50:50Z",
     "release": {
       "tag": "v2.3.0",
       "date": "2026-12-29T18:16:44Z",
@@ -6153,39 +6168,39 @@
     }
   },
   "aliumutidiz/frame-rust": {
-    "stars": 2760,
-    "pushedAt": "2026-12-29T11:28:45Z",
+    "stars": 2844,
+    "pushedAt": "2026-12-31T11:39:42Z",
     "release": {
-      "tag": "v3.7.0",
-      "date": "2026-12-29T11:36:53Z",
-      "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.7.0",
+      "tag": "v3.8.0",
+      "date": "2026-12-30T16:24:04Z",
+      "url": "https://github.com/aliumutidiz/frame-rust/releases/tag/v3.8.0",
       "files": [
         {
-          "name": "frame-rust-v3.7.0-win64-setup.msi",
-          "size": 46948352,
-          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.7.0/frame-rust-v3.7.0-win64-setup.msi"
+          "name": "frame-rust-v3.8.0-win64-setup.msi",
+          "size": 47058944,
+          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.8.0/frame-rust-v3.8.0-win64-setup.msi"
         },
         {
-          "name": "frame-rust-v3.7.0-win64-portable.zip",
-          "size": 57455424,
-          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.7.0/frame-rust-v3.7.0-win64-portable.zip"
+          "name": "frame-rust-v3.8.0-win64-portable.zip",
+          "size": 57618949,
+          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.8.0/frame-rust-v3.8.0-win64-portable.zip"
         },
         {
-          "name": "frame-rust_3.7.0_amd64.deb",
-          "size": 11223826,
-          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.7.0/frame-rust_3.7.0_amd64.deb"
+          "name": "frame-rust-3.8.0-1.fc44.x86_64.rpm",
+          "size": 11356443,
+          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.8.0/frame-rust-3.8.0-1.fc44.x86_64.rpm"
         },
         {
-          "name": "frame-rust-3.7.0-1.fc44.x86_64.rpm",
-          "size": 11259079,
-          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.7.0/frame-rust-3.7.0-1.fc44.x86_64.rpm"
+          "name": "frame-rust_3.8.0_amd64.deb",
+          "size": 11314956,
+          "url": "https://github.com/aliumutidiz/frame-rust/releases/download/v3.8.0/frame-rust_3.8.0_amd64.deb"
         }
       ]
     }
   },
   "ryanduguid/aasb-corpus": {
     "stars": 0,
-    "pushedAt": "2026-12-30T03:57:46Z",
+    "pushedAt": "2026-12-31T00:29:52Z",
     "release": {
       "tag": "v0.5.0",
       "date": "2026-12-28T16:23:41Z",
@@ -6225,7 +6240,7 @@
     }
   },
   "graykode/abtop": {
-    "stars": 3933,
+    "stars": 3932,
     "pushedAt": "2026-09-14T04:45:00Z",
     "release": {
       "tag": "v0.5.5",
@@ -6266,7 +6281,7 @@
     }
   },
   "Lissy93/AdGuardian-Term": {
-    "stars": 1706,
+    "stars": 1707,
     "pushedAt": "2026-11-13T17:17:02Z",
     "release": {
       "tag": "1.8.0",
@@ -6276,74 +6291,74 @@
     }
   },
   "akitaonrails/ai-memory": {
-    "stars": 17450,
-    "pushedAt": "2026-12-27T23:28:36Z",
+    "stars": 17469,
+    "pushedAt": "2026-12-31T02:42:58Z",
     "release": {
-      "tag": "v3.8.4",
-      "date": "2026-12-27T18:22:14Z",
-      "url": "https://github.com/akitaonrails/ai-memory/releases/tag/v3.8.4",
+      "tag": "v3.8.5",
+      "date": "2026-12-31T02:47:38Z",
+      "url": "https://github.com/akitaonrails/ai-memory/releases/tag/v3.8.5",
       "files": [
         {
-          "name": "ai-memory-3.8.4-1.x86_64.rpm",
-          "size": 30092640,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-3.8.4-1.x86_64.rpm"
+          "name": "ai-memory-3.8.5-1.aarch64.rpm",
+          "size": 28273467,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-3.8.5-1.aarch64.rpm"
         },
         {
-          "name": "ai-memory-3.8.4-1.aarch64.rpm",
-          "size": 28244205,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-3.8.4-1.aarch64.rpm"
+          "name": "ai-memory-3.8.5-1.x86_64.rpm",
+          "size": 30129561,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-3.8.5-1.x86_64.rpm"
         },
         {
           "name": "ai-memory-importer-linux-aarch64.tar.gz",
-          "size": 6272280,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-importer-linux-aarch64.tar.gz"
+          "size": 6302458,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-importer-linux-aarch64.tar.gz"
         },
         {
           "name": "ai-memory-importer-linux-x86_64.tar.gz",
-          "size": 6415419,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-importer-linux-x86_64.tar.gz"
+          "size": 6439558,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-importer-linux-x86_64.tar.gz"
         },
         {
           "name": "ai-memory-importer-macos-aarch64.tar.gz",
-          "size": 5771892,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-importer-macos-aarch64.tar.gz"
+          "size": 5791519,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-importer-macos-aarch64.tar.gz"
         },
         {
           "name": "ai-memory-importer-macos-x86_64.tar.gz",
-          "size": 6095556,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-importer-macos-x86_64.tar.gz"
+          "size": 6120308,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-importer-macos-x86_64.tar.gz"
         },
         {
           "name": "ai-memory-linux-aarch64.tar.gz",
-          "size": 28276088,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-linux-aarch64.tar.gz"
+          "size": 28304863,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-linux-aarch64.tar.gz"
         },
         {
           "name": "ai-memory-linux-x86_64.tar.gz",
-          "size": 30304477,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-linux-x86_64.tar.gz"
+          "size": 30342942,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-linux-x86_64.tar.gz"
         },
         {
           "name": "ai-memory-macos-aarch64.tar.gz",
-          "size": 27268757,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-macos-aarch64.tar.gz"
+          "size": 27296317,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-macos-aarch64.tar.gz"
         },
         {
           "name": "ai-memory-macos-x86_64.tar.gz",
-          "size": 29479537,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-macos-x86_64.tar.gz"
+          "size": 29498186,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-macos-x86_64.tar.gz"
         },
         {
           "name": "ai-memory-windows-x86_64.zip",
-          "size": 33274803,
-          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.4/ai-memory-windows-x86_64.zip"
+          "size": 33299298,
+          "url": "https://github.com/akitaonrails/ai-memory/releases/download/v3.8.5/ai-memory-windows-x86_64.zip"
         }
       ]
     }
   },
   "akitaonrails/ai-usagebar": {
-    "stars": 860,
-    "pushedAt": "2026-12-27T18:56:56Z",
+    "stars": 861,
+    "pushedAt": "2026-12-31T08:13:43Z",
     "release": {
       "tag": "v1.64.0",
       "date": "2026-12-27T19:16:46Z",
@@ -6393,7 +6408,7 @@
     }
   },
   "sigoden/aichat": {
-    "stars": 10681,
+    "stars": 10683,
     "pushedAt": "2026-02-23T11:16:42Z",
     "release": {
       "tag": "v0.30.0",
@@ -6456,16 +6471,16 @@
   },
   "skidium/Anora": {
     "stars": 42,
-    "pushedAt": "2026-12-29T21:25:47Z",
+    "pushedAt": "2026-12-30T16:46:11Z",
     "release": {
-      "tag": "v1.12.0",
-      "date": "2026-12-29T21:05:11Z",
-      "url": "https://github.com/skidium/Anora/releases/tag/v1.12.0"
+      "tag": "v1.13.0",
+      "date": "2026-12-30T16:45:52Z",
+      "url": "https://github.com/skidium/Anora/releases/tag/v1.13.0"
     }
   },
   "SylphxAI/anymd": {
-    "stars": 1151,
-    "pushedAt": "2026-12-29T14:52:08Z",
+    "stars": 1154,
+    "pushedAt": "2026-12-30T14:03:07Z",
     "release": {
       "tag": "v8.6.0",
       "date": "2026-12-25T14:33:43Z",
@@ -6474,31 +6489,31 @@
   },
   "agent-of-empires/agent-of-empires": {
     "stars": 5518,
-    "pushedAt": "2026-12-30T11:55:00Z",
+    "pushedAt": "2026-12-31T12:16:01Z",
     "release": {
-      "tag": "v1.31.0",
-      "date": "2026-12-23T21:00:26Z",
-      "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.31.0",
+      "tag": "v1.32.0",
+      "date": "2026-12-30T15:43:40Z",
+      "url": "https://github.com/agent-of-empires/agent-of-empires/releases/tag/v1.32.0",
       "files": [
         {
-          "name": "aoe-linux-amd64.tar.gz",
-          "size": 49275293,
-          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.31.0/aoe-linux-amd64.tar.gz"
-        },
-        {
-          "name": "aoe-linux-arm64.tar.gz",
-          "size": 46449094,
-          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.31.0/aoe-linux-arm64.tar.gz"
+          "name": "aoe-darwin-amd64.tar.gz",
+          "size": 50135825,
+          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.32.0/aoe-darwin-amd64.tar.gz"
         },
         {
           "name": "aoe-darwin-arm64.tar.gz",
-          "size": 45189519,
-          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.31.0/aoe-darwin-arm64.tar.gz"
+          "size": 47719327,
+          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.32.0/aoe-darwin-arm64.tar.gz"
         },
         {
-          "name": "aoe-darwin-amd64.tar.gz",
-          "size": 47688196,
-          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.31.0/aoe-darwin-amd64.tar.gz"
+          "name": "aoe-linux-arm64.tar.gz",
+          "size": 48873101,
+          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.32.0/aoe-linux-arm64.tar.gz"
+        },
+        {
+          "name": "aoe-linux-amd64.tar.gz",
+          "size": 51827768,
+          "url": "https://github.com/agent-of-empires/agent-of-empires/releases/download/v1.32.0/aoe-linux-amd64.tar.gz"
         }
       ]
     }
@@ -6514,7 +6529,7 @@
   },
   "yungSNAT/ApollinaireASCII": {
     "stars": 11,
-    "pushedAt": "2026-12-30T02:46:52Z",
+    "pushedAt": "2026-12-31T05:40:02Z",
     "release": {
       "tag": "v0.18.0",
       "date": "2026-12-29T20:08:03Z",
@@ -6522,7 +6537,7 @@
     }
   },
   "zheerkhalid/archiveforge": {
-    "stars": 8,
+    "stars": 10,
     "pushedAt": "2026-12-23T16:59:24Z",
     "release": {
       "tag": "v1.1.1",
@@ -6531,8 +6546,8 @@
     }
   },
   "Koimsurai/Arke": {
-    "stars": 32263,
-    "pushedAt": "2026-12-29T14:45:33Z",
+    "stars": 33464,
+    "pushedAt": "2026-12-31T04:33:49Z",
     "release": {
       "tag": "v0.15.2",
       "date": "2026-12-28T05:11:25Z",
@@ -6540,8 +6555,8 @@
     }
   },
   "louis-e/arnis": {
-    "stars": 19246,
-    "pushedAt": "2026-12-30T04:28:51Z",
+    "stars": 19256,
+    "pushedAt": "2026-12-30T23:56:45Z",
     "release": {
       "tag": "v3.6.0",
       "date": "2026-12-21T17:49:07Z",
@@ -6568,7 +6583,7 @@
   },
   "yungSNAT/BigSister": {
     "stars": 5,
-    "pushedAt": "2026-12-30T00:58:15Z",
+    "pushedAt": "2026-12-31T05:19:59Z",
     "release": {
       "tag": "v0.14.1",
       "date": "2026-12-29T23:53:10Z",
@@ -6590,7 +6605,7 @@
   },
   "bigduu/Bodhi-AI": {
     "stars": 21,
-    "pushedAt": "2026-12-30T09:42:18Z",
+    "pushedAt": "2026-12-31T03:08:36Z",
     "release": {
       "tag": "app-v2026.12.17",
       "date": "2026-12-30T09:38:50Z",
@@ -6598,7 +6613,7 @@
     }
   },
   "Piwqust/BoltTorrent": {
-    "stars": 681,
+    "stars": 699,
     "pushedAt": "2026-12-30T10:43:39Z",
     "release": {
       "tag": "v2.9.4",
@@ -6643,8 +6658,8 @@
     }
   },
   "oven-sh/bun": {
-    "stars": 97665,
-    "pushedAt": "2026-12-30T11:50:54Z",
+    "stars": 97703,
+    "pushedAt": "2026-12-31T12:17:23Z",
     "release": {
       "tag": "bun-v1.5.0",
       "date": "2026-12-18T22:02:22Z",
@@ -6653,7 +6668,7 @@
   },
   "immunant/c2rust": {
     "stars": 4886,
-    "pushedAt": "2026-12-25T19:52:39Z",
+    "pushedAt": "2026-12-31T12:19:42Z",
     "release": {
       "tag": "v0.22.1",
       "date": "2026-02-11T09:35:51Z",
@@ -6661,7 +6676,7 @@
     }
   },
   "EmbarkStudios/cargo-about": {
-    "stars": 820,
+    "stars": 821,
     "pushedAt": "2026-10-26T10:35:20Z",
     "release": {
       "tag": "0.9.3",
@@ -6670,12 +6685,12 @@
     }
   },
   "rustsec/rustsec": {
-    "stars": 2024,
-    "pushedAt": "2026-12-29T16:50:48Z"
+    "stars": 2025,
+    "pushedAt": "2026-12-31T10:44:41Z"
   },
   "cargo-bins/cargo-binstall": {
-    "stars": 3039,
-    "pushedAt": "2026-12-30T11:21:22Z",
+    "stars": 3041,
+    "pushedAt": "2026-12-31T11:48:35Z",
     "release": {
       "tag": "v1.31.0",
       "date": "2026-12-20T17:36:26Z",
@@ -6701,7 +6716,7 @@
     }
   },
   "EmbarkStudios/cargo-deny": {
-    "stars": 2547,
+    "stars": 2550,
     "pushedAt": "2026-12-08T11:10:01Z",
     "release": {
       "tag": "0.22.3",
@@ -6711,7 +6726,7 @@
   },
   "axodotdev/cargo-dist": {
     "stars": 2168,
-    "pushedAt": "2026-12-21T10:05:40Z",
+    "pushedAt": "2026-12-31T07:24:59Z",
     "release": {
       "tag": "v0.34.0",
       "date": "2026-11-02T05:56:43Z",
@@ -6746,7 +6761,7 @@
     }
   },
   "sourcefrog/cargo-mutants": {
-    "stars": 1455,
+    "stars": 1456,
     "pushedAt": "2026-12-22T01:47:50Z",
     "release": {
       "tag": "v27.1.0",
@@ -6765,7 +6780,7 @@
   },
   "obi1kenobi/cargo-semver-checks": {
     "stars": 1718,
-    "pushedAt": "2026-12-30T06:42:02Z",
+    "pushedAt": "2026-12-31T10:01:41Z",
     "release": {
       "tag": "v0.52.0",
       "date": "2026-12-02T06:43:23Z",
@@ -6773,7 +6788,7 @@
     }
   },
   "pacak/cargo-show-asm": {
-    "stars": 1004,
+    "stars": 1005,
     "pushedAt": "2026-12-07T18:32:01Z"
   },
   "est31/cargo-udeps": {
@@ -6804,12 +6819,12 @@
     }
   },
   "farion1231/cc-switch": {
-    "stars": 165206,
-    "pushedAt": "2026-12-30T08:36:20Z",
+    "stars": 165474,
+    "pushedAt": "2026-12-31T11:26:01Z",
     "release": {
-      "tag": "v4.0.65",
-      "date": "2026-12-29T00:47:15Z",
-      "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.65"
+      "tag": "v4.0.66",
+      "date": "2026-12-30T16:15:01Z",
+      "url": "https://github.com/farion1231/cc-switch/releases/tag/v4.0.66"
     }
   },
   "dominikwilkowski/cfonts": {
@@ -6849,8 +6864,8 @@
     }
   },
   "clash-verge-rev/clash-verge-rev": {
-    "stars": 169001,
-    "pushedAt": "2026-12-30T10:15:12Z",
+    "stars": 169313,
+    "pushedAt": "2026-12-31T11:24:05Z",
     "release": {
       "tag": "v2.6.0",
       "date": "2026-12-15T10:03:04Z",
@@ -6858,7 +6873,7 @@
     }
   },
   "J-x-Z/cocoa-way": {
-    "stars": 1106,
+    "stars": 1107,
     "pushedAt": "2026-12-28T12:02:18Z",
     "release": {
       "tag": "v2.1.6",
@@ -6867,8 +6882,8 @@
     }
   },
   "codewhale-hq/Codewhale": {
-    "stars": 41310,
-    "pushedAt": "2026-12-30T11:22:59Z",
+    "stars": 41311,
+    "pushedAt": "2026-12-31T11:19:44Z",
     "release": {
       "tag": "v0.10.6",
       "date": "2026-12-30T02:08:00Z",
@@ -6876,17 +6891,17 @@
     }
   },
   "leepokai/Codync": {
-    "stars": 2847,
-    "pushedAt": "2026-12-30T11:49:18Z",
+    "stars": 3069,
+    "pushedAt": "2026-12-31T12:22:29Z",
     "release": {
-      "tag": "v2.66.1",
-      "date": "2026-12-27T14:50:49Z",
-      "url": "https://github.com/leepokai/Codync/releases/tag/v2.66.1"
+      "tag": "v2.67.0",
+      "date": "2026-12-31T06:26:12Z",
+      "url": "https://github.com/leepokai/Codync/releases/tag/v2.67.0"
     }
   },
   "chojs23/concord": {
-    "stars": 1757,
-    "pushedAt": "2026-12-26T14:02:13Z",
+    "stars": 1758,
+    "pushedAt": "2026-12-31T03:59:09Z",
     "release": {
       "tag": "v2.8.2",
       "date": "2026-12-26T14:43:12Z",
@@ -6894,25 +6909,25 @@
     }
   },
   "cooklang/cookcli": {
-    "stars": 1483,
-    "pushedAt": "2026-12-29T10:22:58Z",
+    "stars": 1484,
+    "pushedAt": "2026-12-30T19:31:25Z",
     "release": {
-      "tag": "v0.44.0",
-      "date": "2026-12-28T08:45:35Z",
-      "url": "https://github.com/cooklang/cookcli/releases/tag/v0.44.0"
+      "tag": "v0.45.0",
+      "date": "2026-12-30T19:31:25Z",
+      "url": "https://github.com/cooklang/cookcli/releases/tag/v0.45.0"
     }
   },
   "cresohq/cresoedit": {
-    "stars": 67,
-    "pushedAt": "2026-12-30T11:44:43Z",
+    "stars": 68,
+    "pushedAt": "2026-12-31T11:58:59Z",
     "release": {
-      "tag": "v4.6.0",
-      "date": "2026-12-27T21:50:50Z",
-      "url": "https://github.com/cresohq/cresoedit/releases/tag/v4.6.0"
+      "tag": "v5.0.0",
+      "date": "2026-12-30T12:54:33Z",
+      "url": "https://github.com/cresohq/cresoedit/releases/tag/v5.0.0"
     }
   },
   "Squirreljetpack/cyst": {
-    "stars": 38,
+    "stars": 39,
     "pushedAt": "2026-12-25T20:10:52Z",
     "release": {
       "tag": "v0.2.3",
@@ -6921,7 +6936,7 @@
     }
   },
   "datanymizer/datanymizer": {
-    "stars": 571,
+    "stars": 570,
     "pushedAt": "2026-03-11T15:49:50Z",
     "release": {
       "tag": "v0.7.4",
@@ -6930,8 +6945,8 @@
     }
   },
   "t8y2/dbx": {
-    "stars": 35217,
-    "pushedAt": "2026-12-30T09:06:04Z",
+    "stars": 35533,
+    "pushedAt": "2026-12-31T11:07:38Z",
     "release": {
       "tag": "v0.6.86",
       "date": "2026-12-29T04:07:46Z",
@@ -6948,8 +6963,8 @@
     }
   },
   "DefGuard/defguard": {
-    "stars": 2979,
-    "pushedAt": "2026-12-30T11:01:05Z",
+    "stars": 2981,
+    "pushedAt": "2026-12-30T13:53:45Z",
     "release": {
       "tag": "v2.2.2",
       "date": "2026-12-29T09:36:43Z",
@@ -6984,7 +6999,7 @@
     }
   },
   "donutbrowser/donutbrowser": {
-    "stars": 5179,
+    "stars": 5188,
     "pushedAt": "2026-12-28T17:33:56Z",
     "release": {
       "tag": "v0.38.0",
@@ -6993,7 +7008,7 @@
     }
   },
   "SpikeHD/Dorion": {
-    "stars": 2837,
+    "stars": 2836,
     "pushedAt": "2026-12-13T18:17:25Z",
     "release": {
       "tag": "v7.1.0",
@@ -7003,7 +7018,7 @@
   },
   "dotenv-linter/dotenv-linter": {
     "stars": 2125,
-    "pushedAt": "2026-12-22T08:42:05Z",
+    "pushedAt": "2026-12-31T08:42:35Z",
     "release": {
       "tag": "v4.0.0",
       "date": "2025-10-18T14:32:22Z",
@@ -7011,7 +7026,7 @@
     }
   },
   "doukutsu-rs/doukutsu-rs": {
-    "stars": 1344,
+    "stars": 1345,
     "pushedAt": "2026-12-27T20:21:40Z",
     "release": {
       "tag": "1.0.0",
@@ -7038,16 +7053,16 @@
     }
   },
   "immanuwell/dockerfile-roast": {
-    "stars": 1173,
-    "pushedAt": "2026-12-30T07:14:28Z",
+    "stars": 1174,
+    "pushedAt": "2026-12-30T12:09:37Z",
     "release": {
-      "tag": "1.11.0",
-      "date": "2026-12-29T19:50:31Z",
-      "url": "https://github.com/immanuwell/dockerfile-roast/releases/tag/1.11.0"
+      "tag": "1.12.0",
+      "date": "2026-12-30T12:17:55Z",
+      "url": "https://github.com/immanuwell/dockerfile-roast/releases/tag/1.12.0"
     }
   },
   "slothflowlabs/duckle": {
-    "stars": 1638,
+    "stars": 1641,
     "pushedAt": "2026-12-30T08:04:15Z",
     "release": {
       "tag": "v0.9.2",
@@ -7056,7 +7071,7 @@
     }
   },
   "tkellogg/dura": {
-    "stars": 4431,
+    "stars": 4432,
     "pushedAt": "2026-12-15T00:15:24Z"
   },
   "elio-fm/elio": {
@@ -7114,7 +7129,7 @@
     }
   },
   "printfn/fend": {
-    "stars": 1089,
+    "stars": 1090,
     "pushedAt": "2026-12-25T02:39:27Z",
     "release": {
       "tag": "v1.5.9",
@@ -7123,7 +7138,7 @@
     }
   },
   "gorilla-devs/ferium": {
-    "stars": 1447,
+    "stars": 1448,
     "pushedAt": "2026-05-16T10:41:14Z",
     "release": {
       "tag": "v4.7.1",
@@ -7141,7 +7156,7 @@
     }
   },
   "zheerkhalid/findforge": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-23T16:38:29Z",
     "release": {
       "tag": "v1.5.1",
@@ -7150,7 +7165,7 @@
     }
   },
   "Squirreljetpack/fist": {
-    "stars": 52,
+    "stars": 53,
     "pushedAt": "2026-12-28T22:11:51Z",
     "release": {
       "tag": "v0.1.1",
@@ -7159,8 +7174,8 @@
     }
   },
   "flectar/mail": {
-    "stars": 6059,
-    "pushedAt": "2026-12-30T11:53:56Z",
+    "stars": 6153,
+    "pushedAt": "2026-12-31T12:22:54Z",
     "release": {
       "tag": "v0.1.0-beta.2",
       "date": "2026-12-24T20:31:50Z",
@@ -7168,8 +7183,8 @@
     }
   },
   "flox/flox": {
-    "stars": 4240,
-    "pushedAt": "2026-12-29T21:12:16Z",
+    "stars": 4242,
+    "pushedAt": "2026-12-31T11:41:25Z",
     "release": {
       "tag": "v1.21.1",
       "date": "2026-12-16T02:46:25Z",
@@ -7177,8 +7192,8 @@
     }
   },
   "zerx-lab/FluxDown": {
-    "stars": 7149,
-    "pushedAt": "2026-12-30T09:46:13Z",
+    "stars": 7271,
+    "pushedAt": "2026-12-31T09:34:20Z",
     "release": {
       "tag": "v0.6.14",
       "date": "2026-12-11T04:12:44Z",
@@ -7186,7 +7201,7 @@
     }
   },
   "zheerkhalid/forgedock": {
-    "stars": 5,
+    "stars": 6,
     "pushedAt": "2026-12-28T15:02:06Z",
     "release": {
       "tag": "v1.5.2",
@@ -7204,7 +7219,7 @@
     }
   },
   "ImageOptim/gifski": {
-    "stars": 5757,
+    "stars": 5759,
     "pushedAt": "2026-06-17T02:52:51Z",
     "release": {
       "tag": "1.34.0",
@@ -7213,7 +7228,7 @@
     }
   },
   "git-ai-project/git-ai": {
-    "stars": 3098,
+    "stars": 3101,
     "pushedAt": "2026-12-28T15:41:19Z",
     "release": {
       "tag": "v1.7.8",
@@ -7223,7 +7238,7 @@
   },
   "unhappychoice/gitlogue": {
     "stars": 5327,
-    "pushedAt": "2026-12-28T12:42:39Z",
+    "pushedAt": "2026-12-31T02:22:48Z",
     "release": {
       "tag": "v0.12.2",
       "date": "2026-10-31T06:09:34Z",
@@ -7241,7 +7256,7 @@
   },
   "unhappychoice/gittype": {
     "stars": 1697,
-    "pushedAt": "2026-12-28T12:53:39Z",
+    "pushedAt": "2026-12-30T12:52:45Z",
     "release": {
       "tag": "v0.10.5",
       "date": "2026-11-14T14:30:22Z",
@@ -7249,7 +7264,7 @@
     }
   },
   "aaif-goose/goose": {
-    "stars": 58387,
+    "stars": 58419,
     "pushedAt": "2026-12-29T00:26:35Z",
     "release": {
       "tag": "v1.64.0",
@@ -7258,7 +7273,7 @@
     }
   },
   "gopher64/gopher64": {
-    "stars": 1448,
+    "stars": 1453,
     "pushedAt": "2026-12-27T13:24:42Z",
     "release": {
       "tag": "v1.2.8",
@@ -7267,7 +7282,7 @@
     }
   },
   "pemistahl/grex": {
-    "stars": 8331,
+    "stars": 8330,
     "pushedAt": "2026-02-27T17:22:36Z",
     "release": {
       "tag": "v1.4.6",
@@ -7294,7 +7309,7 @@
     }
   },
   "aannoo/hcom": {
-    "stars": 758,
+    "stars": 765,
     "pushedAt": "2026-12-28T16:00:58Z",
     "release": {
       "tag": "v0.7.32",
@@ -7303,8 +7318,8 @@
     }
   },
   "HelixDB/helix-db": {
-    "stars": 6416,
-    "pushedAt": "2026-12-28T20:57:17Z",
+    "stars": 6420,
+    "pushedAt": "2026-12-31T01:45:14Z",
     "release": {
       "tag": "v3.10.1",
       "date": "2026-12-20T12:32:33Z",
@@ -7312,7 +7327,7 @@
     }
   },
   "herdrdev/herdr": {
-    "stars": 56900,
+    "stars": 57027,
     "pushedAt": "2026-12-05T21:06:12Z",
     "release": {
       "tag": "v0.9.5",
@@ -7321,7 +7336,7 @@
     }
   },
   "persiyanov/herdr-reviewr": {
-    "stars": 1083,
+    "stars": 1082,
     "pushedAt": "2026-12-26T06:12:36Z",
     "release": {
       "tag": "v0.52.2",
@@ -7330,12 +7345,12 @@
     }
   },
   "RafaelGoulartB/Heronite": {
-    "stars": 850,
-    "pushedAt": "2026-12-30T06:00:53Z",
+    "stars": 883,
+    "pushedAt": "2026-12-31T01:40:58Z",
     "release": {
-      "tag": "v2.5.0",
-      "date": "2026-12-26T06:44:24Z",
-      "url": "https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.5.0"
+      "tag": "v2.6.0",
+      "date": "2026-12-30T20:04:47Z",
+      "url": "https://github.com/RafaelGoulartB/Heronite/releases/tag/v2.6.0"
     }
   },
   "sitkevij/hex": {
@@ -7348,8 +7363,8 @@
     }
   },
   "hickory-dns/hickory-dns": {
-    "stars": 5554,
-    "pushedAt": "2026-12-30T11:01:15Z",
+    "stars": 5555,
+    "pushedAt": "2026-12-31T11:01:21Z",
     "release": {
       "tag": "v0.26.4",
       "date": "2026-11-24T15:38:02Z",
@@ -7357,8 +7372,8 @@
     }
   },
   "horizon-rust/horizon": {
-    "stars": 16348,
-    "pushedAt": "2026-12-30T11:55:39Z",
+    "stars": 16425,
+    "pushedAt": "2026-12-31T12:20:12Z",
     "release": {
       "tag": "v0.2.97",
       "date": "2026-10-28T20:57:32Z",
@@ -7384,7 +7399,7 @@
     }
   },
   "mgdm/htmlq": {
-    "stars": 7601,
+    "stars": 7600,
     "pushedAt": "2026-05-27T21:47:02Z",
     "release": {
       "tag": "v0.4.0",
@@ -7402,7 +7417,7 @@
     }
   },
   "Inlyne-Project/inlyne": {
-    "stars": 1363,
+    "stars": 1365,
     "pushedAt": "2026-11-28T03:35:22Z",
     "release": {
       "tag": "v0.5.3",
@@ -7411,7 +7426,7 @@
     }
   },
   "tonarino/innernet": {
-    "stars": 5601,
+    "stars": 5602,
     "pushedAt": "2026-11-11T12:50:53Z",
     "release": {
       "tag": "v2.0.0",
@@ -7429,7 +7444,7 @@
     }
   },
   "iwe-org/iwe": {
-    "stars": 1913,
+    "stars": 1914,
     "pushedAt": "2026-12-28T22:09:24Z",
     "release": {
       "tag": "iwe-v0.41.1",
@@ -7456,8 +7471,8 @@
     }
   },
   "kucherenko/jscpd": {
-    "stars": 6765,
-    "pushedAt": "2026-12-30T02:38:46Z",
+    "stars": 6768,
+    "pushedAt": "2026-12-31T09:59:06Z",
     "release": {
       "tag": "v5.5.0",
       "date": "2026-12-28T09:51:00Z",
@@ -7474,8 +7489,8 @@
     }
   },
   "JuliaLang/juliaup": {
-    "stars": 1320,
-    "pushedAt": "2026-12-28T20:01:24Z",
+    "stars": 1319,
+    "pushedAt": "2026-12-30T17:33:13Z",
     "release": {
       "tag": "v1.24.0",
       "date": "2026-10-25T04:14:48Z",
@@ -7492,7 +7507,7 @@
     }
   },
   "tw93/Kaku": {
-    "stars": 6336,
+    "stars": 6337,
     "pushedAt": "2026-12-29T23:30:57Z",
     "release": {
       "tag": "V0.35.0",
@@ -7501,7 +7516,7 @@
     }
   },
   "PaddiM8/kalker": {
-    "stars": 1948,
+    "stars": 1949,
     "pushedAt": "2026-12-12T11:58:36Z",
     "release": {
       "tag": "v2.2.3",
@@ -7510,7 +7525,7 @@
     }
   },
   "emanuele-em/kanzo": {
-    "stars": 1538,
+    "stars": 1544,
     "pushedAt": "2026-12-28T08:27:13Z",
     "release": {
       "tag": "v0.4.3",
@@ -7529,7 +7544,7 @@
   },
   "hcavarsan/kftray": {
     "stars": 1583,
-    "pushedAt": "2026-12-30T08:53:21Z",
+    "pushedAt": "2026-12-31T03:50:25Z",
     "release": {
       "tag": "v0.37.0",
       "date": "2026-12-04T20:54:07Z",
@@ -7537,11 +7552,11 @@
     }
   },
   "ki-editor/ki-editor": {
-    "stars": 1000,
-    "pushedAt": "2026-12-24T06:22:35Z",
+    "stars": 1004,
+    "pushedAt": "2026-12-31T04:43:00Z",
     "release": {
       "tag": "latest",
-      "date": "2026-12-24T06:22:36Z",
+      "date": "2026-12-31T04:43:00Z",
       "url": "https://github.com/ki-editor/ki-editor/releases/tag/latest"
     }
   },
@@ -7555,8 +7570,8 @@
     }
   },
   "mongodb/kingfisher": {
-    "stars": 1387,
-    "pushedAt": "2026-12-29T18:39:25Z",
+    "stars": 1389,
+    "pushedAt": "2026-12-30T16:44:07Z",
     "release": {
       "tag": "v2.25.0",
       "date": "2026-12-22T10:24:08Z",
@@ -7564,8 +7579,8 @@
     }
   },
   "kividbio/kividb": {
-    "stars": 1102,
-    "pushedAt": "2026-12-30T11:45:39Z",
+    "stars": 1110,
+    "pushedAt": "2026-12-31T11:55:09Z",
     "release": {
       "tag": "v1.3.2",
       "date": "2026-12-30T07:27:14Z",
@@ -7573,8 +7588,8 @@
     }
   },
   "koharu-rs/koharu": {
-    "stars": 7256,
-    "pushedAt": "2026-12-30T04:10:52Z",
+    "stars": 7276,
+    "pushedAt": "2026-12-31T07:15:52Z",
     "release": {
       "tag": "0.128.0",
       "date": "2026-12-23T07:29:19Z",
@@ -7582,7 +7597,7 @@
     }
   },
   "tbillington/kondo": {
-    "stars": 2644,
+    "stars": 2643,
     "pushedAt": "2026-04-24T15:58:40Z",
     "release": {
       "tag": "v0.9",
@@ -7592,7 +7607,7 @@
   },
   "yungSNAT/Laconic": {
     "stars": 5,
-    "pushedAt": "2026-12-30T11:26:44Z",
+    "pushedAt": "2026-12-31T05:08:28Z",
     "release": {
       "tag": "laconic-check-v0.15.3",
       "date": "2026-12-29T23:52:46Z",
@@ -7600,8 +7615,8 @@
     }
   },
   "ilya-zlobintsev/LACT": {
-    "stars": 6161,
-    "pushedAt": "2026-12-30T11:25:55Z",
+    "stars": 6165,
+    "pushedAt": "2026-12-31T11:17:11Z",
     "release": {
       "tag": "v0.10.2",
       "date": "2026-12-21T20:39:34Z",
@@ -7610,16 +7625,16 @@
   },
   "yvgude/lean-ctx": {
     "stars": 4107,
-    "pushedAt": "2026-12-30T10:52:36Z",
+    "pushedAt": "2026-12-30T14:33:10Z",
     "release": {
-      "tag": "v3.12.31",
-      "date": "2026-12-28T22:25:49Z",
-      "url": "https://github.com/yvgude/lean-ctx/releases/tag/v3.12.31"
+      "tag": "v3.12.32",
+      "date": "2026-12-30T14:45:46Z",
+      "url": "https://github.com/yvgude/lean-ctx/releases/tag/v3.12.32"
     }
   },
   "AlexsJones/llmfit": {
-    "stars": 42147,
-    "pushedAt": "2026-12-30T11:38:12Z",
+    "stars": 42224,
+    "pushedAt": "2026-12-31T07:21:19Z",
     "release": {
       "tag": "v1.1.28",
       "date": "2026-12-27T22:06:02Z",
@@ -7628,7 +7643,7 @@
   },
   "longbridge/longbridge-terminal": {
     "stars": 1096,
-    "pushedAt": "2026-12-29T04:22:43Z",
+    "pushedAt": "2026-12-31T03:47:03Z",
     "release": {
       "tag": "v0.35.1",
       "date": "2026-12-23T15:04:39Z",
@@ -7636,8 +7651,8 @@
     }
   },
   "mtkennerly/ludusavi": {
-    "stars": 6835,
-    "pushedAt": "2026-12-30T06:45:00Z",
+    "stars": 6849,
+    "pushedAt": "2026-12-31T08:36:00Z",
     "release": {
       "tag": "v0.32.2",
       "date": "2026-12-27T22:50:10Z",
@@ -7663,7 +7678,7 @@
     }
   },
   "zheerkhalid/mailforge": {
-    "stars": 1,
+    "stars": 2,
     "pushedAt": "2026-12-23T17:50:53Z",
     "release": {
       "tag": "v1.1.0",
@@ -7672,7 +7687,7 @@
     }
   },
   "harry0703/MangoDisk": {
-    "stars": 8121,
+    "stars": 8274,
     "pushedAt": "2026-12-26T09:41:44Z",
     "release": {
       "tag": "v3.0.3",
@@ -7681,7 +7696,7 @@
     }
   },
   "dbalsom/martypc": {
-    "stars": 965,
+    "stars": 966,
     "pushedAt": "2026-10-15T16:30:36Z",
     "release": {
       "tag": "0.4.1",
@@ -7694,7 +7709,7 @@
     "pushedAt": "2026-10-28T02:46:08Z"
   },
   "Squirreljetpack/matchmaker": {
-    "stars": 250,
+    "stars": 252,
     "pushedAt": "2026-12-28T21:17:05Z",
     "release": {
       "tag": "v0.4.1",
@@ -7712,7 +7727,7 @@
     }
   },
   "Skardyy/mcat": {
-    "stars": 1523,
+    "stars": 1524,
     "pushedAt": "2026-12-27T10:28:32Z",
     "release": {
       "tag": "v0.7.0",
@@ -7739,8 +7754,8 @@
     }
   },
   "superradcompany/microsandbox": {
-    "stars": 9657,
-    "pushedAt": "2026-12-30T04:48:06Z",
+    "stars": 9673,
+    "pushedAt": "2026-12-31T11:41:10Z",
     "release": {
       "tag": "v0.8.7",
       "date": "2026-12-19T07:31:55Z",
@@ -7748,8 +7763,8 @@
     }
   },
   "yuxino/Mimi": {
-    "stars": 1283,
-    "pushedAt": "2026-12-30T11:50:02Z",
+    "stars": 1287,
+    "pushedAt": "2026-12-31T11:32:08Z",
     "release": {
       "tag": "v1.8.13",
       "date": "2026-12-27T03:04:52Z",
@@ -7758,7 +7773,7 @@
   },
   "reyamira/models": {
     "stars": 528,
-    "pushedAt": "2026-12-30T06:18:17Z",
+    "pushedAt": "2026-12-31T06:18:17Z",
     "release": {
       "tag": "v0.14.1",
       "date": "2026-08-28T18:14:35Z",
@@ -7766,8 +7781,8 @@
     }
   },
   "harehare/mq": {
-    "stars": 1105,
-    "pushedAt": "2026-12-30T11:25:00Z",
+    "stars": 1106,
+    "pushedAt": "2026-12-31T07:22:16Z",
     "release": {
       "tag": "v0.12.0",
       "date": "2026-12-21T14:24:48Z",
@@ -7793,8 +7808,8 @@
     }
   },
   "matthart1983/netwatch": {
-    "stars": 4804,
-    "pushedAt": "2026-12-29T22:00:28Z",
+    "stars": 4811,
+    "pushedAt": "2026-12-31T01:44:11Z",
     "release": {
       "tag": "v1.1.0",
       "date": "2026-12-25T10:29:25Z",
@@ -7820,7 +7835,7 @@
     }
   },
   "sharkdp/numbat": {
-    "stars": 2895,
+    "stars": 2896,
     "pushedAt": "2026-10-11T19:59:20Z",
     "release": {
       "tag": "v1.24.0",
@@ -7838,7 +7853,7 @@
     }
   },
   "provrb/obdium": {
-    "stars": 603,
+    "stars": 606,
     "pushedAt": "2026-12-30T00:09:03Z",
     "release": {
       "tag": "v2.0.0",
@@ -7847,8 +7862,8 @@
     }
   },
   "obs-rust/obs-studio": {
-    "stars": 479,
-    "pushedAt": "2026-12-30T10:51:26Z",
+    "stars": 484,
+    "pushedAt": "2026-12-31T12:08:27Z",
     "release": {
       "tag": "obs-studio-rust-v1.1.2",
       "date": "2026-12-25T12:02:44Z",
@@ -7856,7 +7871,7 @@
     }
   },
   "Muvon/octocode": {
-    "stars": 538,
+    "stars": 539,
     "pushedAt": "2026-12-27T10:01:36Z",
     "release": {
       "tag": "0.30.4",
@@ -7865,17 +7880,17 @@
     }
   },
   "Muvon/octomind": {
-    "stars": 685,
-    "pushedAt": "2026-12-30T10:07:37Z",
+    "stars": 686,
+    "pushedAt": "2026-12-31T11:22:26Z",
     "release": {
-      "tag": "0.86.2",
-      "date": "2026-12-27T09:37:00Z",
-      "url": "https://github.com/Muvon/octomind/releases/tag/0.86.2"
+      "tag": "0.86.4",
+      "date": "2026-12-30T13:57:40Z",
+      "url": "https://github.com/Muvon/octomind/releases/tag/0.86.4"
     }
   },
   "ModernRelay/omnigraph": {
     "stars": 3615,
-    "pushedAt": "2026-12-30T05:47:18Z",
+    "pushedAt": "2026-12-31T06:15:54Z",
     "release": {
       "tag": "v0.18.1",
       "date": "2026-12-10T07:08:03Z",
@@ -7883,7 +7898,7 @@
     }
   },
   "timhartmann7/omnyssh": {
-    "stars": 1380,
+    "stars": 1382,
     "pushedAt": "2026-10-09T08:23:10Z",
     "release": {
       "tag": "v1.1.5",
@@ -7892,16 +7907,16 @@
     }
   },
   "openBitFun/OpenBitFun": {
-    "stars": 5181,
-    "pushedAt": "2026-12-30T09:59:33Z",
+    "stars": 5196,
+    "pushedAt": "2026-12-31T09:35:32Z",
     "release": {
-      "tag": "v2.0.0-preview.2",
-      "date": "2026-12-26T01:29:07Z",
-      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview.2"
+      "tag": "v2.0.0-preview.3",
+      "date": "2026-12-31T10:02:41Z",
+      "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v2.0.0-preview.3"
     }
   },
   "tinyhumansai/openhuman": {
-    "stars": 43389,
+    "stars": 43397,
     "pushedAt": "2026-12-15T11:30:52Z",
     "release": {
       "tag": "v0.64.15",
@@ -7910,8 +7925,8 @@
     }
   },
   "alphaXiv/OpenResearch": {
-    "stars": 9590,
-    "pushedAt": "2026-12-30T06:43:19Z",
+    "stars": 9794,
+    "pushedAt": "2026-12-31T09:07:05Z",
     "release": {
       "tag": "v0.3.0",
       "date": "2026-12-22T22:47:55Z",
@@ -7919,7 +7934,7 @@
     }
   },
   "tover0314-w/opentypeless": {
-    "stars": 757,
+    "stars": 758,
     "pushedAt": "2026-12-28T15:33:37Z",
     "release": {
       "tag": "v1.1.104",
@@ -7937,8 +7952,8 @@
     }
   },
   "AnalyseDeCircuit/oxideterm": {
-    "stars": 2574,
-    "pushedAt": "2026-12-30T11:07:33Z",
+    "stars": 2586,
+    "pushedAt": "2026-12-31T12:12:39Z",
     "release": {
       "tag": "v2.6.0",
       "date": "2026-12-25T17:51:59Z",
@@ -7946,8 +7961,8 @@
     }
   },
   "oxigraph/oxigraph": {
-    "stars": 2144,
-    "pushedAt": "2026-12-30T07:03:10Z",
+    "stars": 2146,
+    "pushedAt": "2026-12-31T09:30:49Z",
     "release": {
       "tag": "v0.5.14",
       "date": "2026-12-09T20:11:30Z",
@@ -7983,7 +7998,7 @@
   },
   "ryanduguid/PaulGoodman": {
     "stars": 3,
-    "pushedAt": "2026-12-30T04:34:23Z",
+    "pushedAt": "2026-12-31T06:07:16Z",
     "release": {
       "tag": "v0.19.0",
       "date": "2026-12-30T05:09:05Z",
@@ -8019,7 +8034,7 @@
   },
   "madeofpendletonwool/PinePods": {
     "stars": 1161,
-    "pushedAt": "2026-12-29T03:13:21Z",
+    "pushedAt": "2026-12-30T16:05:20Z",
     "release": {
       "tag": "0.9.3",
       "date": "2026-12-18T17:50:32Z",
@@ -8027,7 +8042,7 @@
     }
   },
   "Rover1218/PixelPerch": {
-    "stars": 3064,
+    "stars": 3196,
     "pushedAt": "2026-12-29T20:50:59Z",
     "release": {
       "tag": "v1.4.2",
@@ -8037,7 +8052,7 @@
   },
   "pixtuoid/pixtuoid": {
     "stars": 641,
-    "pushedAt": "2026-12-30T11:20:03Z",
+    "pushedAt": "2026-12-31T11:45:36Z",
     "release": {
       "tag": "v0.24.0",
       "date": "2026-12-15T19:29:09Z",
@@ -8054,7 +8069,7 @@
     }
   },
   "ppmpreetham/plonk": {
-    "stars": 11,
+    "stars": 12,
     "pushedAt": "2026-12-25T07:54:42Z",
     "release": {
       "tag": "v0.1.2",
@@ -8072,7 +8087,7 @@
     }
   },
   "FortoGraphy/prism-download-manager": {
-    "stars": 8079,
+    "stars": 8462,
     "pushedAt": "2026-12-29T18:51:48Z",
     "release": {
       "tag": "v1.4.5",
@@ -8090,8 +8105,8 @@
     }
   },
   "PRQL/prql": {
-    "stars": 10973,
-    "pushedAt": "2026-12-30T10:14:54Z",
+    "stars": 10975,
+    "pushedAt": "2026-12-31T07:41:21Z",
     "release": {
       "tag": "0.13.14",
       "date": "2026-07-24T14:41:44Z",
@@ -8099,7 +8114,7 @@
     }
   },
   "Nukesor/pueue": {
-    "stars": 6535,
+    "stars": 6537,
     "pushedAt": "2026-11-18T15:29:09Z",
     "release": {
       "tag": "v4.0.5",
@@ -8117,17 +8132,17 @@
     }
   },
   "erickochen/purple": {
-    "stars": 833,
-    "pushedAt": "2026-12-29T15:35:51Z",
+    "stars": 844,
+    "pushedAt": "2026-12-31T12:11:44Z",
     "release": {
-      "tag": "v4.6.0",
-      "date": "2026-12-29T16:23:11Z",
-      "url": "https://github.com/erickochen/purple/releases/tag/v4.6.0"
+      "tag": "v4.6.1",
+      "date": "2026-12-30T17:56:03Z",
+      "url": "https://github.com/erickochen/purple/releases/tag/v4.6.1"
     }
   },
   "ppmpreetham/Raddle": {
     "stars": 7,
-    "pushedAt": "2026-12-18T10:09:47Z",
+    "pushedAt": "2026-12-31T09:25:49Z",
     "release": {
       "tag": "v0.1.0",
       "date": "2026-12-18T10:27:27Z",
@@ -8135,7 +8150,7 @@
     }
   },
   "yurijmikhalevich/rclip": {
-    "stars": 1151,
+    "stars": 1155,
     "pushedAt": "2026-12-28T08:03:35Z",
     "release": {
       "tag": "v5.1.6",
@@ -8144,7 +8159,7 @@
     }
   },
   "redlib-org/redlib": {
-    "stars": 4110,
+    "stars": 4111,
     "pushedAt": "2026-10-22T03:24:31Z",
     "release": {
       "tag": "v0.40.0",
@@ -8171,8 +8186,8 @@
     }
   },
   "yungSNAT/reformed-agent": {
-    "stars": 2173,
-    "pushedAt": "2026-12-30T11:30:17Z",
+    "stars": 2301,
+    "pushedAt": "2026-12-31T11:50:33Z",
     "release": {
       "tag": "v0.25.11",
       "date": "2026-12-30T00:26:52Z",
@@ -8181,7 +8196,7 @@
   },
   "release-plz/release-plz": {
     "stars": 1543,
-    "pushedAt": "2026-12-29T23:03:07Z",
+    "pushedAt": "2026-12-30T13:22:55Z",
     "release": {
       "tag": "release-plz-v0.5.1",
       "date": "2026-12-26T16:35:12Z",
@@ -8207,8 +8222,8 @@
     }
   },
   "respanai/respan-gateway": {
-    "stars": 1627,
-    "pushedAt": "2026-12-28T06:54:13Z",
+    "stars": 1628,
+    "pushedAt": "2026-12-31T08:43:54Z",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-12-21T23:40:49Z",
@@ -8216,7 +8231,7 @@
     }
   },
   "linebender/resvg": {
-    "stars": 4306,
+    "stars": 4310,
     "pushedAt": "2026-12-28T13:56:08Z",
     "release": {
       "tag": "v0.51.0",
@@ -8225,8 +8240,8 @@
     }
   },
   "mcthesw/game-save-manager": {
-    "stars": 1188,
-    "pushedAt": "2026-12-30T07:50:49Z",
+    "stars": 1189,
+    "pushedAt": "2026-12-31T05:05:09Z",
     "release": {
       "tag": "v1.8.0",
       "date": "2026-03-08T14:06:18Z",
@@ -8244,7 +8259,7 @@
   },
   "mierak/rmpc": {
     "stars": 3629,
-    "pushedAt": "2026-12-30T09:32:03Z",
+    "pushedAt": "2026-12-30T21:57:32Z",
     "release": {
       "tag": "v0.12.0",
       "date": "2026-12-06T22:09:52Z",
@@ -8252,8 +8267,8 @@
     }
   },
   "rmqtt/rmqtt": {
-    "stars": 1107,
-    "pushedAt": "2026-12-30T10:13:57Z",
+    "stars": 1105,
+    "pushedAt": "2026-12-31T03:34:57Z",
     "release": {
       "tag": "0.24.0",
       "date": "2026-09-19T13:42:20Z",
@@ -8270,8 +8285,8 @@
     }
   },
   "rtk-ai/rtk": {
-    "stars": 91797,
-    "pushedAt": "2026-12-30T06:33:11Z",
+    "stars": 91953,
+    "pushedAt": "2026-12-31T01:48:54Z",
     "release": {
       "tag": "v1.4.0",
       "date": "2026-12-16T08:26:32Z",
@@ -8288,8 +8303,8 @@
     }
   },
   "rvben/rumdl": {
-    "stars": 1788,
-    "pushedAt": "2026-12-30T11:49:03Z",
+    "stars": 1792,
+    "pushedAt": "2026-12-31T12:06:02Z",
     "release": {
       "tag": "v0.4.5",
       "date": "2026-12-29T18:50:06Z",
@@ -8316,7 +8331,7 @@
   },
   "yicheng47/runner": {
     "stars": 696,
-    "pushedAt": "2026-12-30T11:49:37Z",
+    "pushedAt": "2026-12-31T12:16:51Z",
     "release": {
       "tag": "v0.23.1",
       "date": "2026-12-30T07:17:15Z",
@@ -8325,7 +8340,7 @@
   },
   "omwardhanM/RustDLNA": {
     "stars": 59,
-    "pushedAt": "2026-12-26T20:44:26Z",
+    "pushedAt": "2026-12-30T12:15:32Z",
     "release": {
       "tag": "v1.3.1",
       "date": "2026-12-14T13:25:38Z",
@@ -8333,16 +8348,16 @@
     }
   },
   "nightbluees/RustKicket": {
-    "stars": 9,
-    "pushedAt": "2026-12-29T16:34:01Z",
+    "stars": 11,
+    "pushedAt": "2026-12-31T09:23:32Z",
     "release": {
-      "tag": "v0.12.0",
-      "date": "2026-12-29T16:57:40Z",
-      "url": "https://github.com/nightbluees/RustKicket/releases/tag/v0.12.0"
+      "tag": "v0.13.0",
+      "date": "2026-12-31T09:05:58Z",
+      "url": "https://github.com/nightbluees/RustKicket/releases/tag/v0.13.0"
     }
   },
   "cordx56/rustowl": {
-    "stars": 5293,
+    "stars": 5294,
     "pushedAt": "2026-12-27T08:26:27Z",
     "release": {
       "tag": "v0.4.0",
@@ -8351,11 +8366,11 @@
     }
   },
   "RustPython/RustPython": {
-    "stars": 22606,
-    "pushedAt": "2026-12-30T02:45:50Z"
+    "stars": 22608,
+    "pushedAt": "2026-12-31T11:53:39Z"
   },
   "joaoh82/rustunnel": {
-    "stars": 726,
+    "stars": 728,
     "pushedAt": "2026-12-17T10:32:23Z",
     "release": {
       "tag": "v0.9.0",
@@ -8364,16 +8379,16 @@
     }
   },
   "rust-lang/rustup": {
-    "stars": 7197,
-    "pushedAt": "2026-12-29T10:39:23Z"
+    "stars": 7199,
+    "pushedAt": "2026-12-31T07:31:51Z"
   },
   "danieldaeschle/rusty-teams": {
-    "stars": 4163,
-    "pushedAt": "2026-12-30T11:38:48Z",
+    "stars": 4189,
+    "pushedAt": "2026-12-31T12:09:06Z",
     "release": {
-      "tag": "v0.12.0",
-      "date": "2026-12-23T15:15:48Z",
-      "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.12.0"
+      "tag": "v0.13.0",
+      "date": "2026-12-30T13:28:43Z",
+      "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.13.0"
     }
   },
   "osrg/rustybgp": {
@@ -8387,7 +8402,7 @@
   },
   "orhun/rustypaste": {
     "stars": 1240,
-    "pushedAt": "2026-12-28T16:31:35Z",
+    "pushedAt": "2026-12-31T11:42:02Z",
     "release": {
       "tag": "v0.18.2",
       "date": "2026-11-08T16:59:23Z",
@@ -8413,8 +8428,8 @@
     }
   },
   "mstange/samply": {
-    "stars": 4538,
-    "pushedAt": "2026-12-29T15:24:17Z",
+    "stars": 4544,
+    "pushedAt": "2026-12-30T13:26:46Z",
     "release": {
       "tag": "samply-v0.13.1",
       "date": "2025-02-01T07:26:38Z",
@@ -8458,7 +8473,7 @@
     }
   },
   "Ataraxy-Labs/sem": {
-    "stars": 3758,
+    "stars": 3759,
     "pushedAt": "2026-12-29T11:10:03Z",
     "release": {
       "tag": "v0.30.1",
@@ -8485,8 +8500,8 @@
     }
   },
   "cfal/shoes": {
-    "stars": 1368,
-    "pushedAt": "2026-12-30T09:27:38Z",
+    "stars": 1370,
+    "pushedAt": "2026-12-30T17:57:42Z",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-12-30T10:17:07Z",
@@ -8512,7 +8527,7 @@
     }
   },
   "TheWaWaR/simple-http-server": {
-    "stars": 3481,
+    "stars": 3483,
     "pushedAt": "2026-08-27T13:24:41Z",
     "release": {
       "tag": "v0.8.0",
@@ -8521,7 +8536,7 @@
     }
   },
   "janreges/siteone-crawler": {
-    "stars": 1072,
+    "stars": 1071,
     "pushedAt": "2026-09-27T09:09:04Z",
     "release": {
       "tag": "v2.5.1",
@@ -8530,7 +8545,7 @@
     }
   },
   "xingkongliang/skills-manager": {
-    "stars": 8331,
+    "stars": 8351,
     "pushedAt": "2026-12-25T21:22:27Z",
     "release": {
       "tag": "v1.51.0",
@@ -8539,8 +8554,8 @@
     }
   },
   "YashwanthKamireddi/Skykeep": {
-    "stars": 1514,
-    "pushedAt": "2026-12-29T13:02:21Z",
+    "stars": 1534,
+    "pushedAt": "2026-12-31T11:02:03Z",
     "release": {
       "tag": "v0.5.0",
       "date": "2026-12-29T13:22:33Z",
@@ -8548,7 +8563,7 @@
     }
   },
   "skytable/skytable": {
-    "stars": 2665,
+    "stars": 2666,
     "pushedAt": "2026-12-10T17:00:25Z",
     "release": {
       "tag": "v0.8.5",
@@ -8557,7 +8572,7 @@
     }
   },
   "zheerkhalid/snapforge": {
-    "stars": 7,
+    "stars": 8,
     "pushedAt": "2026-12-23T17:45:11Z",
     "release": {
       "tag": "v0.2.4",
@@ -8566,8 +8581,8 @@
     }
   },
   "pkgforge/soar": {
-    "stars": 920,
-    "pushedAt": "2026-12-30T10:35:58Z",
+    "stars": 923,
+    "pushedAt": "2026-12-31T10:33:32Z",
     "release": {
       "tag": "v0.15.0",
       "date": "2026-12-21T15:02:14Z",
@@ -8584,17 +8599,17 @@
     }
   },
   "tangency-labs/solidcraft": {
-    "stars": 23667,
-    "pushedAt": "2026-12-30T11:52:42Z",
+    "stars": 23798,
+    "pushedAt": "2026-12-31T12:19:24Z",
     "release": {
-      "tag": "v0.77.0",
-      "date": "2026-12-29T13:00:04Z",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.77.0"
+      "tag": "v0.78.0",
+      "date": "2026-12-30T15:32:16Z",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/tag/v0.78.0"
     }
   },
   "spacedriveapp/spacedrive": {
-    "stars": 39996,
-    "pushedAt": "2026-12-30T11:46:00Z",
+    "stars": 40009,
+    "pushedAt": "2026-12-31T12:17:37Z",
     "release": {
       "tag": "0.4.3",
       "date": "2025-03-24T14:16:59Z",
@@ -8602,7 +8617,7 @@
     }
   },
   "zheerkhalid/spaceforge": {
-    "stars": 6,
+    "stars": 7,
     "pushedAt": "2026-12-23T17:15:14Z",
     "release": {
       "tag": "v1.3.0",
@@ -8611,7 +8626,7 @@
     }
   },
   "rostikowb/sparkclip": {
-    "stars": 21,
+    "stars": 23,
     "pushedAt": "2026-12-28T00:35:30Z",
     "release": {
       "tag": "v0.2.0",
@@ -8638,8 +8653,8 @@
     }
   },
   "SinaXhpm/Submarine": {
-    "stars": 590,
-    "pushedAt": "2026-12-30T05:51:38Z",
+    "stars": 594,
+    "pushedAt": "2026-12-31T10:58:01Z",
     "release": {
       "tag": "v0.5.2",
       "date": "2026-11-24T12:24:02Z",
@@ -8665,7 +8680,7 @@
     }
   },
   "swc-project/swc": {
-    "stars": 34242,
+    "stars": 34244,
     "pushedAt": "2026-12-30T08:43:53Z",
     "release": {
       "tag": "v1.16.32",
@@ -8674,7 +8689,7 @@
     }
   },
   "matheus-git/systemd-manager-tui": {
-    "stars": 1610,
+    "stars": 1611,
     "pushedAt": "2026-10-18T13:15:52Z",
     "release": {
       "tag": "v1.3.0",
@@ -8701,7 +8716,7 @@
     }
   },
   "bensadeh/tailspin": {
-    "stars": 8135,
+    "stars": 8136,
     "pushedAt": "2026-12-29T06:14:44Z",
     "release": {
       "tag": "7.0.0",
@@ -8710,8 +8725,8 @@
     }
   },
   "gotempsh/temps": {
-    "stars": 1231,
-    "pushedAt": "2026-12-30T11:52:33Z",
+    "stars": 1237,
+    "pushedAt": "2026-12-31T12:14:47Z",
     "release": {
       "tag": "v0.0.8",
       "date": "2026-03-31T08:31:30Z",
@@ -8773,8 +8788,8 @@
     }
   },
   "topgrade-rs/topgrade": {
-    "stars": 4970,
-    "pushedAt": "2026-12-29T17:19:34Z",
+    "stars": 4974,
+    "pushedAt": "2026-12-31T10:00:07Z",
     "release": {
       "tag": "v18.0.0",
       "date": "2026-12-06T16:36:58Z",
@@ -8791,7 +8806,7 @@
     }
   },
   "touchHLE/touchHLE": {
-    "stars": 4166,
+    "stars": 4169,
     "pushedAt": "2026-12-28T20:18:11Z",
     "release": {
       "tag": "v0.3.0",
@@ -8800,8 +8815,8 @@
     }
   },
   "agavra/tuicr": {
-    "stars": 3851,
-    "pushedAt": "2026-12-30T10:59:47Z",
+    "stars": 3858,
+    "pushedAt": "2026-12-31T11:26:06Z",
     "release": {
       "tag": "v0.31.0",
       "date": "2026-12-12T14:35:59Z",
@@ -8809,7 +8824,7 @@
     }
   },
   "webstonehq/tuxedo": {
-    "stars": 1933,
+    "stars": 1934,
     "pushedAt": "2026-12-28T10:14:54Z",
     "release": {
       "tag": "v2026.12.1",
@@ -8827,7 +8842,7 @@
     }
   },
   "ppmpreetham/unanimity": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-29T03:34:23Z",
     "release": {
       "tag": "v0.1.0",
@@ -8836,7 +8851,7 @@
     }
   },
   "zheerkhalid/unforge": {
-    "stars": 12,
+    "stars": 13,
     "pushedAt": "2026-12-23T16:23:48Z",
     "release": {
       "tag": "v1.2.0",
@@ -8845,8 +8860,8 @@
     }
   },
   "harsheye/valor": {
-    "stars": 24,
-    "pushedAt": "2026-12-30T11:48:19Z",
+    "stars": 27,
+    "pushedAt": "2026-12-31T10:46:09Z",
     "release": {
       "tag": "v1.2.1",
       "date": "2026-12-29T08:01:00Z",
@@ -8863,7 +8878,7 @@
     }
   },
   "manyougz/velotype": {
-    "stars": 696,
+    "stars": 699,
     "pushedAt": "2026-12-01T04:45:20Z",
     "release": {
       "tag": "v0.7.8",
@@ -8872,7 +8887,7 @@
     }
   },
   "thewh1teagle/vibe": {
-    "stars": 8574,
+    "stars": 8579,
     "pushedAt": "2026-12-01T23:38:29Z",
     "release": {
       "tag": "v3.4.0",
@@ -8899,7 +8914,7 @@
     }
   },
   "visioncortex/vtracer": {
-    "stars": 7925,
+    "stars": 7940,
     "pushedAt": "2026-12-25T16:07:06Z",
     "release": {
       "tag": "1.1.0",
@@ -8908,8 +8923,8 @@
     }
   },
   "warpdotdev/warp": {
-    "stars": 66467,
-    "pushedAt": "2026-12-30T06:05:01Z",
+    "stars": 66474,
+    "pushedAt": "2026-12-31T05:42:58Z",
     "release": {
       "tag": "v0.2026.06.03.09.49.stable_00",
       "date": "2026-06-03T09:49:25Z",
@@ -8917,7 +8932,7 @@
     }
   },
   "wasm-bindgen/wasm-pack": {
-    "stars": 7319,
+    "stars": 7320,
     "pushedAt": "2026-12-30T08:43:34Z",
     "release": {
       "tag": "v0.15.2",
@@ -8926,7 +8941,7 @@
     }
   },
   "wasmerio/wasmer": {
-    "stars": 21342,
+    "stars": 21346,
     "pushedAt": "2026-12-04T10:19:18Z",
     "release": {
       "tag": "v7.6.0",
@@ -8935,8 +8950,8 @@
     }
   },
   "wealthfolio/wealthfolio": {
-    "stars": 10121,
-    "pushedAt": "2026-12-29T22:39:33Z",
+    "stars": 10138,
+    "pushedAt": "2026-12-31T05:12:05Z",
     "release": {
       "tag": "v3.14.1",
       "date": "2026-12-23T01:46:11Z",
@@ -8944,7 +8959,7 @@
     }
   },
   "Veirt/weathr": {
-    "stars": 3118,
+    "stars": 3116,
     "pushedAt": "2026-12-22T18:51:00Z",
     "release": {
       "tag": "v1.4.0",
@@ -8953,7 +8968,7 @@
     }
   },
   "0xMassi/webclaw": {
-    "stars": 2540,
+    "stars": 2543,
     "pushedAt": "2026-12-30T09:00:24Z",
     "release": {
       "tag": "v1.0.0",
@@ -8962,7 +8977,7 @@
     }
   },
   "ppmpreetham/whatzapp": {
-    "stars": 3,
+    "stars": 4,
     "pushedAt": "2026-12-09T07:58:41Z",
     "release": {
       "tag": "v0.2.0",
@@ -8971,7 +8986,7 @@
     }
   },
   "zheerkhalid/wireforge": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-23T17:00:58Z",
     "release": {
       "tag": "v1.2.4",
@@ -8980,7 +8995,7 @@
     }
   },
   "raine/workmux": {
-    "stars": 3142,
+    "stars": 3144,
     "pushedAt": "2026-12-29T18:15:14Z",
     "release": {
       "tag": "v0.1.290",
@@ -8989,8 +9004,8 @@
     }
   },
   "max-sixty/worktrunk": {
-    "stars": 13195,
-    "pushedAt": "2026-12-30T11:07:39Z",
+    "stars": 13214,
+    "pushedAt": "2026-12-31T07:40:27Z",
     "release": {
       "tag": "v0.86.0",
       "date": "2026-12-30T11:29:50Z",
@@ -8999,7 +9014,7 @@
   },
   "ad-si/Woxi": {
     "stars": 1020,
-    "pushedAt": "2026-12-28T23:47:51Z",
+    "pushedAt": "2026-12-30T19:41:28Z",
     "release": {
       "tag": "v0.5.0",
       "date": "2026-12-07T11:27:38Z",
@@ -9008,7 +9023,7 @@
   },
   "ttytm/wthrr-the-weathercrab": {
     "stars": 501,
-    "pushedAt": "2026-12-18T14:42:27Z",
+    "pushedAt": "2026-12-30T22:36:11Z",
     "release": {
       "tag": "v1.2.1",
       "date": "2024-10-04T09:53:06Z",
@@ -9016,8 +9031,8 @@
     }
   },
   "harlanc/xiu": {
-    "stars": 2401,
-    "pushedAt": "2026-12-30T11:55:45Z",
+    "stars": 2403,
+    "pushedAt": "2026-12-30T12:19:46Z",
     "release": {
       "tag": "v0.18.0",
       "date": "2026-12-25T12:02:10Z",
@@ -9025,8 +9040,8 @@
     }
   },
   "yapfast/yapfast": {
-    "stars": 648,
-    "pushedAt": "2026-12-30T06:01:11Z",
+    "stars": 657,
+    "pushedAt": "2026-12-30T21:58:46Z",
     "release": {
       "tag": "v0.5.1",
       "date": "2026-12-11T23:40:21Z",
@@ -9034,8 +9049,8 @@
     }
   },
   "youki-dev/youki": {
-    "stars": 7781,
-    "pushedAt": "2026-12-30T09:53:26Z",
+    "stars": 7784,
+    "pushedAt": "2026-12-31T00:57:56Z",
     "release": {
       "tag": "v0.9.0",
       "date": "2026-12-22T11:15:59Z",
@@ -9043,8 +9058,8 @@
     }
   },
   "zeroclaw-labs/zeroclaw": {
-    "stars": 33946,
-    "pushedAt": "2026-12-30T11:52:51Z",
+    "stars": 33958,
+    "pushedAt": "2026-12-31T12:21:04Z",
     "release": {
       "tag": "v0.9.1",
       "date": "2026-12-13T19:39:31Z",
@@ -9052,7 +9067,7 @@
     }
   },
   "zizmorcore/zizmor": {
-    "stars": 7405,
+    "stars": 7411,
     "pushedAt": "2026-12-29T18:50:58Z",
     "release": {
       "tag": "v1.34.0",
@@ -9061,7 +9076,7 @@
     }
   },
   "xyris-co/aetherdrop": {
-    "stars": 3,
+    "stars": 4,
     "pushedAt": "2026-12-26T13:14:26Z",
     "release": {
       "tag": "AetherDrop-v1.0.6",
@@ -9080,11 +9095,11 @@
   },
   "HrshD1eux/anything": {
     "stars": 26,
-    "pushedAt": "2026-12-26T08:20:25Z",
+    "pushedAt": "2026-12-31T11:38:59Z",
     "release": {
-      "tag": "v0.8.3",
-      "date": "2026-12-26T08:20:23Z",
-      "url": "https://github.com/HrshD1eux/anything/releases/tag/v0.8.3"
+      "tag": "v0.8.8",
+      "date": "2026-12-31T11:38:57Z",
+      "url": "https://github.com/HrshD1eux/anything/releases/tag/v0.8.8"
     }
   },
   "RobbyAJM/api-lab": {
@@ -9097,7 +9112,7 @@
     }
   },
   "Freaction/Aquilum": {
-    "stars": 440,
+    "stars": 442,
     "pushedAt": "2026-12-24T07:39:51Z",
     "release": {
       "tag": "v0.4.10",
@@ -9116,7 +9131,7 @@
   },
   "pham-noah/atonacht-revival": {
     "stars": 7,
-    "pushedAt": "2026-12-29T11:57:21Z",
+    "pushedAt": "2026-12-31T00:59:37Z",
     "release": {
       "tag": "v0.1.8",
       "date": "2026-12-28T17:51:49Z",
@@ -9124,7 +9139,7 @@
     }
   },
   "mollie2999/Aurora": {
-    "stars": 305,
+    "stars": 318,
     "pushedAt": "2026-12-24T23:08:24Z",
     "release": {
       "tag": "v1.0.0-rc8",
@@ -9133,16 +9148,16 @@
     }
   },
   "ryanduguid/australian-accounting": {
-    "stars": 27,
-    "pushedAt": "2026-12-30T10:36:54Z"
+    "stars": 28,
+    "pushedAt": "2026-12-31T12:17:46Z"
   },
   "Tsprnay/barograph": {
     "stars": 4,
-    "pushedAt": "2026-12-26T13:00:38Z",
+    "pushedAt": "2026-12-31T00:28:15Z",
     "release": {
-      "tag": "v0.4.4",
-      "date": "2026-12-24T18:26:11Z",
-      "url": "https://github.com/Tsprnay/barograph/releases/tag/v0.4.4"
+      "tag": "v0.5.0",
+      "date": "2026-12-31T00:20:46Z",
+      "url": "https://github.com/Tsprnay/barograph/releases/tag/v0.5.0"
     }
   },
   "boyanpp-sudo/battery-pack-estimator": {
@@ -9156,7 +9171,7 @@
   },
   "BigTiger12688/BatteryHub": {
     "stars": 120,
-    "pushedAt": "2026-12-30T09:56:57Z",
+    "pushedAt": "2026-12-31T11:12:01Z",
     "release": {
       "tag": "V1.3.1",
       "date": "2026-12-30T03:13:58Z",
@@ -9164,8 +9179,8 @@
     }
   },
   "rustmailer/bichon": {
-    "stars": 2181,
-    "pushedAt": "2026-12-30T09:54:32Z",
+    "stars": 2185,
+    "pushedAt": "2026-12-30T15:06:39Z",
     "release": {
       "tag": "2.5.0",
       "date": "2026-12-30T06:33:50Z",
@@ -9173,7 +9188,7 @@
     }
   },
   "helsing-ai/buffrs": {
-    "stars": 386,
+    "stars": 385,
     "pushedAt": "2026-12-16T14:28:13Z",
     "release": {
       "tag": "v0.13.3",
@@ -9183,16 +9198,16 @@
   },
   "Atatapupu/bulochka-h5": {
     "stars": 13,
-    "pushedAt": "2026-12-29T21:29:58Z",
+    "pushedAt": "2026-12-31T09:49:04Z",
     "release": {
-      "tag": "v5.0.126",
-      "date": "2026-12-30T10:13:11Z",
-      "url": "https://github.com/Atatapupu/bulochka-h5/releases/tag/v5.0.126"
+      "tag": "v5.0.127",
+      "date": "2026-12-31T10:40:57Z",
+      "url": "https://github.com/Atatapupu/bulochka-h5/releases/tag/v5.0.127"
     }
   },
   "mr-open-dev/Caius": {
-    "stars": 4,
-    "pushedAt": "2026-12-30T11:51:03Z",
+    "stars": 5,
+    "pushedAt": "2026-12-31T11:05:02Z",
     "release": {
       "tag": "v0.1.1",
       "date": "2026-12-29T10:40:24Z",
@@ -9218,16 +9233,16 @@
     }
   },
   "ChroniCat/CELLAN": {
-    "stars": 18,
-    "pushedAt": "2026-12-30T09:34:22Z",
+    "stars": 19,
+    "pushedAt": "2026-12-31T11:59:43Z",
     "release": {
-      "tag": "v2.18",
-      "date": "2026-12-26T23:31:03Z",
-      "url": "https://github.com/ChroniCat/CELLAN/releases/tag/v2.18"
+      "tag": "v2.19",
+      "date": "2026-12-31T03:42:41Z",
+      "url": "https://github.com/ChroniCat/CELLAN/releases/tag/v2.19"
     }
   },
   "Aplex1234/Clip-It-Software": {
-    "stars": 13,
+    "stars": 15,
     "pushedAt": "2026-12-28T09:11:22Z",
     "release": {
       "tag": "v2.40.0",
@@ -9237,7 +9252,7 @@
   },
   "vegecederi/ClipX": {
     "stars": 6,
-    "pushedAt": "2026-12-29T14:26:25Z",
+    "pushedAt": "2026-12-31T00:11:10Z",
     "release": {
       "tag": "v26.5.1",
       "date": "2026-12-28T23:41:00Z",
@@ -9246,7 +9261,7 @@
   },
   "Vaishnav-Sabari-Girish/ComChan": {
     "stars": 182,
-    "pushedAt": "2026-12-30T08:43:03Z",
+    "pushedAt": "2026-12-31T11:08:39Z",
     "release": {
       "tag": "v0.17.0",
       "date": "2026-12-29T04:45:22Z",
@@ -9254,7 +9269,7 @@
     }
   },
   "giodec2/Cozy-Nook": {
-    "stars": 4,
+    "stars": 5,
     "pushedAt": "2026-12-23T09:20:11Z",
     "release": {
       "tag": "v1.0.1",
@@ -9264,11 +9279,11 @@
   },
   "kasper9n/cpc": {
     "stars": 166,
-    "pushedAt": "2026-10-06T21:12:49Z",
+    "pushedAt": "2026-12-31T06:33:27Z",
     "release": {
-      "tag": "v5.0.0",
-      "date": "2026-08-02T03:16:44Z",
-      "url": "https://github.com/kasper9n/cpc/releases/tag/v5.0.0"
+      "tag": "v5.1.0",
+      "date": "2026-12-31T06:37:24Z",
+      "url": "https://github.com/kasper9n/cpc/releases/tag/v5.1.0"
     }
   },
   "sstadick/crabz": {
@@ -9282,16 +9297,16 @@
   },
   "DanialZaree/danDown": {
     "stars": 3,
-    "pushedAt": "2026-12-30T10:15:05Z",
+    "pushedAt": "2026-12-30T15:40:48Z",
     "release": {
-      "tag": "v0.6.3",
-      "date": "2026-12-26T14:42:22Z",
-      "url": "https://github.com/DanialZaree/danDown/releases/tag/v0.6.3"
+      "tag": "v0.6.4",
+      "date": "2026-12-30T16:00:42Z",
+      "url": "https://github.com/DanialZaree/danDown/releases/tag/v0.6.4"
     }
   },
   "0xErwin1/dbflux": {
-    "stars": 694,
-    "pushedAt": "2026-12-30T10:17:37Z",
+    "stars": 699,
+    "pushedAt": "2026-12-31T12:05:49Z",
     "release": {
       "tag": "v0.13.1",
       "date": "2026-12-26T05:40:37Z",
@@ -9335,12 +9350,12 @@
     }
   },
   "triadwoozie/douri": {
-    "stars": 42,
-    "pushedAt": "2026-12-30T08:35:45Z",
+    "stars": 43,
+    "pushedAt": "2026-12-31T11:44:05Z",
     "release": {
-      "tag": "v0.1.0-alpha.19",
-      "date": "2026-12-27T08:30:27Z",
-      "url": "https://github.com/triadwoozie/douri/releases/tag/v0.1.0-alpha.19"
+      "tag": "v0.1.0-alpha.20",
+      "date": "2026-12-31T11:23:29Z",
+      "url": "https://github.com/triadwoozie/douri/releases/tag/v0.1.0-alpha.20"
     }
   },
   "saikatnjm/dumpsure": {
@@ -9362,8 +9377,8 @@
     }
   },
   "Resister0/echoclip": {
-    "stars": 37,
-    "pushedAt": "2026-12-30T04:33:33Z",
+    "stars": 43,
+    "pushedAt": "2026-12-31T01:32:40Z",
     "release": {
       "tag": "latest",
       "date": "2026-12-30T04:33:34Z",
@@ -9371,8 +9386,8 @@
     }
   },
   "candygoogy/facet": {
-    "stars": 20,
-    "pushedAt": "2026-12-30T11:46:06Z",
+    "stars": 24,
+    "pushedAt": "2026-12-31T11:53:43Z",
     "release": {
       "tag": "v0.9.0",
       "date": "2026-12-30T03:05:22Z",
@@ -9380,17 +9395,17 @@
     }
   },
   "jhd3197/Faro": {
-    "stars": 117,
-    "pushedAt": "2026-12-26T09:44:57Z",
+    "stars": 120,
+    "pushedAt": "2026-12-31T06:35:36Z",
     "release": {
-      "tag": "v1.4.35",
-      "date": "2026-12-26T09:00:39Z",
-      "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.35"
+      "tag": "v1.4.36",
+      "date": "2026-12-31T07:01:31Z",
+      "url": "https://github.com/jhd3197/Faro/releases/tag/v1.4.36"
     }
   },
   "candygoogy/featherplay": {
-    "stars": 52,
-    "pushedAt": "2026-12-30T11:51:04Z",
+    "stars": 54,
+    "pushedAt": "2026-12-30T15:31:21Z",
     "release": {
       "tag": "v0.14.0",
       "date": "2026-12-30T04:11:57Z",
@@ -9416,7 +9431,7 @@
     }
   },
   "Heinrich23-1/fluify": {
-    "stars": 1,
+    "stars": 2,
     "pushedAt": "2026-12-27T09:30:24Z",
     "release": {
       "tag": "v0.11.1",
@@ -9425,7 +9440,7 @@
     }
   },
   "kitsuneorg/folderfox": {
-    "stars": 17,
+    "stars": 18,
     "pushedAt": "2026-12-30T07:31:44Z",
     "release": {
       "tag": "v0.10.1",
@@ -9435,15 +9450,15 @@
   },
   "nxtg-ai/forge-orchestrator": {
     "stars": 169,
-    "pushedAt": "2026-12-30T11:43:57Z",
+    "pushedAt": "2026-12-31T11:54:12Z",
     "release": {
-      "tag": "v1.9.1",
-      "date": "2026-12-28T10:08:40Z",
-      "url": "https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.9.1"
+      "tag": "v1.10.0",
+      "date": "2026-12-30T12:04:07Z",
+      "url": "https://github.com/nxtg-ai/forge-orchestrator/releases/tag/v1.10.0"
     }
   },
   "adam0307a/freemux": {
-    "stars": 198,
+    "stars": 199,
     "pushedAt": "2026-12-28T23:37:00Z",
     "release": {
       "tag": "v0.5.3",
@@ -9461,12 +9476,12 @@
     }
   },
   "futuregene/future-os": {
-    "stars": 124,
-    "pushedAt": "2026-12-30T11:27:21Z",
+    "stars": 126,
+    "pushedAt": "2026-12-31T09:02:02Z",
     "release": {
-      "tag": "v2.3.0",
-      "date": "2026-12-28T02:41:52Z",
-      "url": "https://github.com/futuregene/future-os/releases/tag/v2.3.0"
+      "tag": "v2.3.1",
+      "date": "2026-12-31T10:38:16Z",
+      "url": "https://github.com/futuregene/future-os/releases/tag/v2.3.1"
     }
   },
   "kyu08/fzf-make": {
@@ -9480,11 +9495,11 @@
   },
   "Musiker15/GFiles": {
     "stars": 3,
-    "pushedAt": "2026-12-30T11:54:33Z",
+    "pushedAt": "2026-12-31T11:46:45Z",
     "release": {
-      "tag": "v0.4.0",
-      "date": "2026-12-30T11:33:05Z",
-      "url": "https://github.com/Musiker15/GFiles/releases/tag/v0.4.0"
+      "tag": "v0.5.0",
+      "date": "2026-12-30T21:15:02Z",
+      "url": "https://github.com/Musiker15/GFiles/releases/tag/v0.5.0"
     }
   },
   "nickgerace/gfold": {
@@ -9515,17 +9530,17 @@
     }
   },
   "shadijhade/glint": {
-    "stars": 801,
-    "pushedAt": "2026-12-30T10:44:20Z",
+    "stars": 823,
+    "pushedAt": "2026-12-31T11:54:21Z",
     "release": {
-      "tag": "v1.1.0",
-      "date": "2026-12-28T15:08:52Z",
-      "url": "https://github.com/shadijhade/glint/releases/tag/v1.1.0"
+      "tag": "v1.2.0",
+      "date": "2026-12-30T15:02:55Z",
+      "url": "https://github.com/shadijhade/glint/releases/tag/v1.2.0"
     }
   },
   "LoreanXavier/gravecord": {
-    "stars": 304,
-    "pushedAt": "2026-12-30T11:54:09Z",
+    "stars": 308,
+    "pushedAt": "2026-12-31T11:51:24Z",
     "release": {
       "tag": "v0.7.1",
       "date": "2026-12-27T19:10:41Z",
@@ -9560,7 +9575,7 @@
     }
   },
   "daijro/honeydew": {
-    "stars": 314,
+    "stars": 318,
     "pushedAt": "2026-12-01T23:42:27Z",
     "release": {
       "tag": "v0.5.6",
@@ -9587,8 +9602,8 @@
     }
   },
   "daedlock/hyperbox": {
-    "stars": 2661,
-    "pushedAt": "2026-12-30T10:33:51Z",
+    "stars": 2702,
+    "pushedAt": "2026-12-31T12:23:23Z",
     "release": {
       "tag": "v0.1.87",
       "date": "2026-12-28T23:22:08Z",
@@ -9615,7 +9630,7 @@
   },
   "kanban-rs/kanban": {
     "stars": 204,
-    "pushedAt": "2026-12-27T14:47:00Z",
+    "pushedAt": "2026-12-31T11:34:31Z",
     "release": {
       "tag": "v0.14.1",
       "date": "2026-12-26T22:35:40Z",
@@ -9642,11 +9657,11 @@
   },
   "alexsergivan/kwant": {
     "stars": 750,
-    "pushedAt": "2026-12-30T11:26:56Z",
+    "pushedAt": "2026-12-31T12:15:09Z",
     "release": {
-      "tag": "mac-v0.12.46",
-      "date": "2026-12-28T23:33:15Z",
-      "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.46"
+      "tag": "mac-v0.12.48",
+      "date": "2026-12-31T04:54:50Z",
+      "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.48"
     }
   },
   "swanandx/lemmeknow": {
@@ -9659,7 +9674,7 @@
     }
   },
   "jcardama/LeopardWM": {
-    "stars": 497,
+    "stars": 501,
     "pushedAt": "2026-12-30T06:07:47Z",
     "release": {
       "tag": "v0.5.0",
@@ -9695,16 +9710,16 @@
     }
   },
   "Ahmad-Ali-AK/LitePlay": {
-    "stars": 1,
-    "pushedAt": "2026-12-30T06:03:29Z",
+    "stars": 2,
+    "pushedAt": "2026-12-31T08:17:51Z",
     "release": {
-      "tag": "v4.8",
-      "date": "2026-12-30T03:48:13Z",
-      "url": "https://github.com/Ahmad-Ali-AK/LitePlay/releases/tag/v4.8"
+      "tag": "v4.9.1",
+      "date": "2026-12-30T12:01:15Z",
+      "url": "https://github.com/Ahmad-Ali-AK/LitePlay/releases/tag/v4.9.1"
     }
   },
   "AlexsJones/llmserve": {
-    "stars": 445,
+    "stars": 448,
     "pushedAt": "2026-12-28T07:22:24Z",
     "release": {
       "tag": "v0.0.11",
@@ -9714,7 +9729,7 @@
   },
   "oguzkaganeren/linux-local-cast": {
     "stars": 1,
-    "pushedAt": "2026-12-29T17:42:13Z",
+    "pushedAt": "2026-12-30T19:44:20Z",
     "release": {
       "tag": "v2.1.2",
       "date": "2026-12-29T17:42:19Z",
@@ -9740,8 +9755,8 @@
     }
   },
   "aduverger/lumiere": {
-    "stars": 55,
-    "pushedAt": "2026-12-29T16:29:21Z",
+    "stars": 54,
+    "pushedAt": "2026-12-30T15:03:42Z",
     "release": {
       "tag": "v0.4.11",
       "date": "2026-12-25T16:30:50Z",
@@ -9758,21 +9773,21 @@
     }
   },
   "madriztra/Madify-Source": {
-    "stars": 24,
-    "pushedAt": "2026-12-27T08:39:45Z"
+    "stars": 25,
+    "pushedAt": "2026-12-31T12:18:19Z"
   },
   "yappologistic/Maia": {
-    "stars": 211,
-    "pushedAt": "2026-12-30T11:55:10Z",
+    "stars": 267,
+    "pushedAt": "2026-12-31T11:32:20Z",
     "release": {
-      "tag": "v0.8.3",
-      "date": "2026-12-30T05:30:04Z",
-      "url": "https://github.com/yappologistic/Maia/releases/tag/v0.8.3"
+      "tag": "v0.8.5",
+      "date": "2026-12-31T02:37:02Z",
+      "url": "https://github.com/yappologistic/Maia/releases/tag/v0.8.5"
     }
   },
   "tontinton/maki": {
-    "stars": 1712,
-    "pushedAt": "2026-12-30T11:53:53Z",
+    "stars": 1718,
+    "pushedAt": "2026-12-31T10:56:18Z",
     "release": {
       "tag": "v0.8.3",
       "date": "2026-12-26T22:26:37Z",
@@ -9798,7 +9813,7 @@
     }
   },
   "TerrorSquad/mezzotint": {
-    "stars": 44,
+    "stars": 45,
     "pushedAt": "2026-12-26T12:34:27Z",
     "release": {
       "tag": "v0.16.0",
@@ -9816,12 +9831,12 @@
     }
   },
   "mioclip/mioclip": {
-    "stars": 182,
-    "pushedAt": "2026-12-30T11:12:37Z",
+    "stars": 184,
+    "pushedAt": "2026-12-31T11:53:24Z",
     "release": {
-      "tag": "v0.8.0",
-      "date": "2026-12-30T11:48:10Z",
-      "url": "https://github.com/mioclip/mioclip/releases/tag/v0.8.0"
+      "tag": "v0.9.0",
+      "date": "2026-12-31T09:38:06Z",
+      "url": "https://github.com/mioclip/mioclip/releases/tag/v0.9.0"
     }
   },
   "Felzow47/ModelCraft": {
@@ -9847,7 +9862,7 @@
     "pushedAt": "2026-12-30T05:19:59Z"
   },
   "web-revizor/movo": {
-    "stars": 8,
+    "stars": 10,
     "pushedAt": "2026-12-28T10:49:19Z",
     "release": {
       "tag": "v1.6.0",
@@ -9856,16 +9871,16 @@
     }
   },
   "hasi98/nettle": {
-    "stars": 10,
-    "pushedAt": "2026-12-29T09:32:26Z",
+    "stars": 11,
+    "pushedAt": "2026-12-31T03:49:27Z",
     "release": {
-      "tag": "v1.6.0",
-      "date": "2026-12-29T10:00:07Z",
-      "url": "https://github.com/hasi98/nettle/releases/tag/v1.6.0"
+      "tag": "v1.6.2",
+      "date": "2026-12-31T04:20:13Z",
+      "url": "https://github.com/hasi98/nettle/releases/tag/v1.6.2"
     }
   },
   "naxhq/NexQ": {
-    "stars": 253,
+    "stars": 255,
     "pushedAt": "2026-12-28T08:30:49Z",
     "release": {
       "tag": "v3.10.0",
@@ -9883,8 +9898,8 @@
     }
   },
   "niri-wm/niri": {
-    "stars": 29836,
-    "pushedAt": "2026-12-29T13:40:34Z",
+    "stars": 29869,
+    "pushedAt": "2026-12-31T08:55:20Z",
     "release": {
       "tag": "v26.12",
       "date": "2026-12-29T13:41:35Z",
@@ -9893,7 +9908,7 @@
   },
   "freedesktop-rs/nmrs": {
     "stars": 341,
-    "pushedAt": "2026-12-29T11:46:10Z",
+    "pushedAt": "2026-12-31T05:30:35Z",
     "release": {
       "tag": "nmrs-v3.5.13",
       "date": "2026-11-18T23:11:24Z",
@@ -9902,7 +9917,7 @@
   },
   "freedesktop-rs/nmrs-gui": {
     "stars": 91,
-    "pushedAt": "2026-12-28T17:31:01Z",
+    "pushedAt": "2026-12-30T22:33:15Z",
     "release": {
       "tag": "v2.3.0",
       "date": "2026-11-29T04:16:38Z",
@@ -9910,8 +9925,8 @@
     }
   },
   "lobbystack/noura": {
-    "stars": 227,
-    "pushedAt": "2026-12-30T07:43:48Z",
+    "stars": 240,
+    "pushedAt": "2026-12-31T09:47:42Z",
     "release": {
       "tag": "v0.8.2",
       "date": "2026-12-29T15:52:59Z",
@@ -9919,8 +9934,8 @@
     }
   },
   "25Dark25/Tinycorder": {
-    "stars": 982,
-    "pushedAt": "2026-12-30T11:52:34Z",
+    "stars": 985,
+    "pushedAt": "2026-12-31T11:19:15Z",
     "release": {
       "tag": "v1.5.0",
       "date": "2026-12-30T00:22:15Z",
@@ -9928,7 +9943,7 @@
     }
   },
   "kz370/OpenLocalServer": {
-    "stars": 39,
+    "stars": 40,
     "pushedAt": "2026-12-28T03:14:40Z",
     "release": {
       "tag": "v2.17.0",
@@ -9947,7 +9962,7 @@
   },
   "buxx/OpenCombat": {
     "stars": 131,
-    "pushedAt": "2026-12-30T11:35:10Z",
+    "pushedAt": "2026-12-31T09:10:27Z",
     "release": {
       "tag": "v0.18.1",
       "date": "2026-12-29T10:08:35Z",
@@ -9955,8 +9970,8 @@
     }
   },
   "nilres/OpenECraft": {
-    "stars": 313,
-    "pushedAt": "2026-12-30T10:31:30Z",
+    "stars": 321,
+    "pushedAt": "2026-12-31T11:46:39Z",
     "release": {
       "tag": "v0.1.8",
       "date": "2026-12-28T21:08:20Z",
@@ -9973,8 +9988,8 @@
     }
   },
   "OpenCloudGaming/OpenNOW": {
-    "stars": 3738,
-    "pushedAt": "2026-12-30T09:21:07Z",
+    "stars": 3743,
+    "pushedAt": "2026-12-30T20:02:40Z",
     "release": {
       "tag": "v1.0.8",
       "date": "2026-12-17T02:07:42Z",
@@ -9983,7 +9998,7 @@
   },
   "oguzkaganeren/openrgb-ruler": {
     "stars": 2,
-    "pushedAt": "2026-12-29T17:41:07Z",
+    "pushedAt": "2026-12-30T19:44:24Z",
     "release": {
       "tag": "v3.3.3",
       "date": "2026-12-29T17:41:15Z",
@@ -9991,25 +10006,25 @@
     }
   },
   "byKarpe/OSVJ": {
-    "stars": 1,
-    "pushedAt": "2026-12-29T00:20:01Z",
+    "stars": 2,
+    "pushedAt": "2026-12-30T20:19:53Z",
     "release": {
-      "tag": "v0.12.0",
-      "date": "2026-12-29T00:32:23Z",
-      "url": "https://github.com/byKarpe/OSVJ/releases/tag/v0.12.0"
+      "tag": "v0.14.0",
+      "date": "2026-12-30T20:33:39Z",
+      "url": "https://github.com/byKarpe/OSVJ/releases/tag/v0.14.0"
     }
   },
   "Walkoud/Palisades": {
     "stars": 8,
-    "pushedAt": "2026-12-29T21:35:37Z",
+    "pushedAt": "2026-12-31T12:20:53Z",
     "release": {
-      "tag": "rust-v0.3.52",
-      "date": "2026-12-29T21:40:32Z",
-      "url": "https://github.com/Walkoud/Palisades/releases/tag/rust-v0.3.52"
+      "tag": "rust-v0.3.56",
+      "date": "2026-12-31T12:06:45Z",
+      "url": "https://github.com/Walkoud/Palisades/releases/tag/rust-v0.3.56"
     }
   },
   "CosmicSharts/Papermoth": {
-    "stars": 13,
+    "stars": 14,
     "pushedAt": "2026-12-29T11:46:37Z",
     "release": {
       "tag": "v0.1.3",
@@ -10018,7 +10033,7 @@
     }
   },
   "museslabs/phonto": {
-    "stars": 455,
+    "stars": 454,
     "pushedAt": "2026-12-11T11:26:05Z",
     "release": {
       "tag": "v0.6.0",
@@ -10046,7 +10061,7 @@
   },
   "yungSNAT/PlutarchPages": {
     "stars": 10,
-    "pushedAt": "2026-12-30T11:55:23Z",
+    "pushedAt": "2026-12-31T11:09:44Z",
     "release": {
       "tag": "v0.24.6",
       "date": "2026-12-29T00:13:50Z",
@@ -10081,7 +10096,7 @@
     }
   },
   "YounesBDz/pulse-capture": {
-    "stars": 15,
+    "stars": 16,
     "pushedAt": "2026-12-30T01:06:25Z",
     "release": {
       "tag": "v0.8.1",
@@ -10099,7 +10114,7 @@
     }
   },
   "tahakuzgun/ravust": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-29T12:38:03Z",
     "release": {
       "tag": "v0.1.1",
@@ -10108,8 +10123,8 @@
     }
   },
   "5wi5wi/RBU-Rust-Bulk-Uninstaller": {
-    "stars": 258,
-    "pushedAt": "2026-12-28T22:04:11Z",
+    "stars": 270,
+    "pushedAt": "2026-12-31T11:34:58Z",
     "release": {
       "tag": "v0.8.0",
       "date": "2026-12-28T22:16:36Z",
@@ -10117,7 +10132,7 @@
     }
   },
   "2716190547/Rclash": {
-    "stars": 105,
+    "stars": 107,
     "pushedAt": "2026-12-29T07:46:40Z",
     "release": {
       "tag": "v0.2.8",
@@ -10135,7 +10150,7 @@
     }
   },
   "gridoe/refryt": {
-    "stars": 88,
+    "stars": 95,
     "pushedAt": "2026-12-29T14:52:58Z",
     "release": {
       "tag": "v0.4.1",
@@ -10145,16 +10160,16 @@
   },
   "zParik/Renver": {
     "stars": 10,
-    "pushedAt": "2026-12-30T11:45:22Z",
+    "pushedAt": "2026-12-30T12:11:47Z",
     "release": {
-      "tag": "v0.2.4-alpha",
-      "date": "2026-12-27T09:21:59Z",
-      "url": "https://github.com/zParik/Renver/releases/tag/v0.2.4-alpha"
+      "tag": "v0.2.5-alpha",
+      "date": "2026-12-30T12:26:30Z",
+      "url": "https://github.com/zParik/Renver/releases/tag/v0.2.5-alpha"
     }
   },
   "yizjak/retroly": {
     "stars": 13,
-    "pushedAt": "2026-12-30T03:37:38Z",
+    "pushedAt": "2026-12-31T05:02:40Z",
     "release": {
       "tag": "v0.3.9",
       "date": "2026-12-28T19:14:39Z",
@@ -10180,8 +10195,8 @@
     }
   },
   "YueMiyuki/Risuko": {
-    "stars": 144,
-    "pushedAt": "2026-12-29T11:27:29Z",
+    "stars": 145,
+    "pushedAt": "2026-12-31T03:57:17Z",
     "release": {
       "tag": "v2.2.0",
       "date": "2026-12-29T11:27:29Z",
@@ -10189,16 +10204,16 @@
     }
   },
   "zealsprince/rox": {
-    "stars": 197,
-    "pushedAt": "2026-12-30T05:06:50Z",
+    "stars": 198,
+    "pushedAt": "2026-12-30T21:08:55Z",
     "release": {
-      "tag": "v2.5.2",
-      "date": "2026-12-29T00:34:50Z",
-      "url": "https://github.com/zealsprince/rox/releases/tag/v2.5.2"
+      "tag": "v2.5.3",
+      "date": "2026-12-30T21:08:55Z",
+      "url": "https://github.com/zealsprince/rox/releases/tag/v2.5.3"
     }
   },
   "shouya/rss-funnel": {
-    "stars": 161,
+    "stars": 162,
     "pushedAt": "2026-12-28T10:26:12Z",
     "release": {
       "tag": "1.0.0",
@@ -10207,8 +10222,8 @@
     }
   },
   "aaronriekenberg/rust-parallel": {
-    "stars": 327,
-    "pushedAt": "2026-12-29T16:13:54Z",
+    "stars": 328,
+    "pushedAt": "2026-12-30T17:59:08Z",
     "release": {
       "tag": "v1.26.0",
       "date": "2026-12-24T10:27:19Z",
@@ -10216,7 +10231,7 @@
     }
   },
   "raam989/rust-view": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-27T21:13:53Z",
     "release": {
       "tag": "v1.1.0",
@@ -10234,12 +10249,12 @@
     }
   },
   "borhanrahi/rustex": {
-    "stars": 8,
-    "pushedAt": "2026-12-25T08:56:09Z",
+    "stars": 9,
+    "pushedAt": "2026-12-31T10:16:16Z",
     "release": {
-      "tag": "v0.1.27",
-      "date": "2026-12-25T08:56:07Z",
-      "url": "https://github.com/borhanrahi/rustex/releases/tag/v0.1.27"
+      "tag": "v0.1.30",
+      "date": "2026-12-31T10:16:14Z",
+      "url": "https://github.com/borhanrahi/rustex/releases/tag/v0.1.30"
     }
   },
   "ShiroKSH/rustferry": {
@@ -10261,7 +10276,7 @@
     }
   },
   "fvaha/Rustiio": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-20T02:19:15Z",
     "release": {
       "tag": "v1.3.1",
@@ -10270,12 +10285,12 @@
     }
   },
   "ahmtozdmr/rustremote": {
-    "stars": 33,
-    "pushedAt": "2026-12-29T11:17:01Z",
+    "stars": 34,
+    "pushedAt": "2026-12-30T21:59:44Z",
     "release": {
-      "tag": "0.3.5",
-      "date": "2026-12-27T20:55:28Z",
-      "url": "https://github.com/ahmtozdmr/rustremote/releases/tag/0.3.5"
+      "tag": "0.3.6",
+      "date": "2026-12-30T22:09:22Z",
+      "url": "https://github.com/ahmtozdmr/rustremote/releases/tag/0.3.6"
     }
   },
   "sharriffajar/rustren": {
@@ -10297,7 +10312,7 @@
     }
   },
   "ShiroKSH/RustTake": {
-    "stars": 6,
+    "stars": 7,
     "pushedAt": "2026-12-27T22:09:13Z",
     "release": {
       "tag": "v0.1.0",
@@ -10306,7 +10321,7 @@
     }
   },
   "rustudio-org/rustudio": {
-    "stars": 596,
+    "stars": 612,
     "pushedAt": "2026-12-29T21:19:27Z",
     "release": {
       "tag": "v0.11.5",
@@ -10316,7 +10331,7 @@
   },
   "Ahmad-Ali-AK/Rusty-Clipper": {
     "stars": 2,
-    "pushedAt": "2026-12-30T07:02:29Z",
+    "pushedAt": "2026-12-31T08:19:15Z",
     "release": {
       "tag": "v3.9.3",
       "date": "2026-12-29T14:12:32Z",
@@ -10333,16 +10348,16 @@
     }
   },
   "SalihEfeTosunBayraktar/RustyAppGroups": {
-    "stars": 3,
-    "pushedAt": "2026-12-29T09:27:20Z",
+    "stars": 5,
+    "pushedAt": "2026-12-30T22:12:03Z",
     "release": {
-      "tag": "v0.1.6",
-      "date": "2026-12-29T09:29:49Z",
-      "url": "https://github.com/SalihEfeTosunBayraktar/RustyAppGroups/releases/tag/v0.1.6"
+      "tag": "v0.1.7",
+      "date": "2026-12-30T23:55:03Z",
+      "url": "https://github.com/SalihEfeTosunBayraktar/RustyAppGroups/releases/tag/v0.1.7"
     }
   },
   "rady96/RustyDisk": {
-    "stars": 1,
+    "stars": 0,
     "pushedAt": "2026-12-29T01:51:21Z",
     "release": {
       "tag": "v0.3.0",
@@ -10351,7 +10366,7 @@
     }
   },
   "Sujalx77/RustyRelay": {
-    "stars": 170,
+    "stars": 176,
     "pushedAt": "2026-12-25T08:26:05Z",
     "release": {
       "tag": "v0.2.1",
@@ -10361,25 +10376,25 @@
   },
   "finnwasabi/rustysteel": {
     "stars": 8,
-    "pushedAt": "2026-12-29T09:18:03Z",
+    "pushedAt": "2026-12-31T12:16:31Z",
     "release": {
-      "tag": "v0.13.1",
-      "date": "2026-12-29T09:30:48Z",
-      "url": "https://github.com/finnwasabi/rustysteel/releases/tag/v0.13.1"
+      "tag": "v0.13.13",
+      "date": "2026-12-31T12:08:44Z",
+      "url": "https://github.com/finnwasabi/rustysteel/releases/tag/v0.13.13"
     }
   },
   "pham-noah/rustysweep": {
-    "stars": 6,
-    "pushedAt": "2026-12-30T00:38:44Z",
+    "stars": 7,
+    "pushedAt": "2026-12-31T02:39:12Z",
     "release": {
-      "tag": "v0.1.5",
-      "date": "2026-12-30T01:10:43Z",
-      "url": "https://github.com/pham-noah/rustysweep/releases/tag/v0.1.5"
+      "tag": "v0.1.6",
+      "date": "2026-12-30T13:50:11Z",
+      "url": "https://github.com/pham-noah/rustysweep/releases/tag/v0.1.6"
     }
   },
   "pham-noah/rustywallpaper": {
-    "stars": 21,
-    "pushedAt": "2026-12-30T00:58:23Z",
+    "stars": 24,
+    "pushedAt": "2026-12-30T18:40:33Z",
     "release": {
       "tag": "v0.6.3",
       "date": "2026-12-30T00:56:20Z",
@@ -10397,7 +10412,7 @@
   },
   "oguzkaganeren/Sennheiser-Control": {
     "stars": 2,
-    "pushedAt": "2026-12-29T17:40:21Z",
+    "pushedAt": "2026-12-30T19:44:26Z",
     "release": {
       "tag": "v0.1.2",
       "date": "2026-12-29T17:40:40Z",
@@ -10405,7 +10420,7 @@
     }
   },
   "konippi/servo-fetch": {
-    "stars": 172,
+    "stars": 173,
     "pushedAt": "2026-12-26T11:34:07Z",
     "release": {
       "tag": "v0.15.2",
@@ -10414,7 +10429,7 @@
     }
   },
   "rossmacarthur/sheldon": {
-    "stars": 1629,
+    "stars": 1630,
     "pushedAt": "2026-12-01T06:51:46Z",
     "release": {
       "tag": "0.8.6",
@@ -10451,16 +10466,16 @@
   },
   "Sentrix-Group/srsendd": {
     "stars": 9,
-    "pushedAt": "2026-12-30T11:39:24Z",
+    "pushedAt": "2026-12-31T08:53:31Z",
     "release": {
-      "tag": "v0.2.0",
-      "date": "2026-12-30T08:23:45Z",
-      "url": "https://github.com/Sentrix-Group/srsendd/releases/tag/v0.2.0"
+      "tag": "v0.2.1",
+      "date": "2026-12-31T04:59:29Z",
+      "url": "https://github.com/Sentrix-Group/srsendd/releases/tag/v0.2.1"
     }
   },
   "isolmaz/SSDownload": {
     "stars": 86,
-    "pushedAt": "2026-12-27T00:23:09Z",
+    "pushedAt": "2026-12-31T12:13:53Z",
     "release": {
       "tag": "v1.12.1",
       "date": "2026-11-22T22:53:34Z",
@@ -10468,12 +10483,12 @@
     }
   },
   "theoneand33/stremflix-rs": {
-    "stars": 196,
-    "pushedAt": "2026-12-30T11:51:33Z",
+    "stars": 199,
+    "pushedAt": "2026-12-31T10:10:50Z",
     "release": {
-      "tag": "v1.11.2",
-      "date": "2026-12-30T01:52:18Z",
-      "url": "https://github.com/theoneand33/stremflix-rs/releases/tag/v1.11.2"
+      "tag": "v1.12.2",
+      "date": "2026-12-31T01:59:52Z",
+      "url": "https://github.com/theoneand33/stremflix-rs/releases/tag/v1.12.2"
     }
   },
   "AppachiTech/suvadu": {
@@ -10487,15 +10502,15 @@
   },
   "enapt/SwarmLLM": {
     "stars": 114,
-    "pushedAt": "2026-12-30T09:01:07Z",
+    "pushedAt": "2026-12-31T12:19:45Z",
     "release": {
-      "tag": "v0.3.369-alpha",
-      "date": "2026-12-30T03:38:35Z",
-      "url": "https://github.com/enapt/SwarmLLM/releases/tag/v0.3.369-alpha"
+      "tag": "v0.3.371-alpha",
+      "date": "2026-12-31T12:09:46Z",
+      "url": "https://github.com/enapt/SwarmLLM/releases/tag/v0.3.371-alpha"
     }
   },
   "Arslan-TR/tailnook": {
-    "stars": 0,
+    "stars": 1,
     "pushedAt": "2026-12-26T02:09:04Z",
     "release": {
       "tag": "v0.1.0",
@@ -10550,11 +10565,11 @@
   },
   "prajwalpatil2204/TokenPulse": {
     "stars": 1,
-    "pushedAt": "2026-12-30T10:48:53Z",
+    "pushedAt": "2026-12-31T10:05:27Z",
     "release": {
-      "tag": "v1.5.0",
-      "date": "2026-12-29T02:17:33Z",
-      "url": "https://github.com/prajwalpatil2204/TokenPulse/releases/tag/v1.5.0"
+      "tag": "v1.6.1",
+      "date": "2026-12-31T07:51:22Z",
+      "url": "https://github.com/prajwalpatil2204/TokenPulse/releases/tag/v1.6.1"
     }
   },
   "mag123c/toktrack": {
@@ -10567,17 +10582,17 @@
     }
   },
   "iagoesteevezz/toysRust": {
-    "stars": 11,
-    "pushedAt": "2026-12-30T11:26:35Z",
+    "stars": 22,
+    "pushedAt": "2026-12-31T12:22:09Z",
     "release": {
-      "tag": "v0.5.0",
-      "date": "2026-12-29T01:44:26Z",
-      "url": "https://github.com/iagoesteevezz/toysRust/releases/tag/v0.5.0"
+      "tag": "v0.6.0",
+      "date": "2026-12-31T11:37:14Z",
+      "url": "https://github.com/iagoesteevezz/toysRust/releases/tag/v0.6.0"
     }
   },
   "roninwuajkja/traypop": {
     "stars": 1,
-    "pushedAt": "2026-12-29T15:10:41Z",
+    "pushedAt": "2026-12-30T14:30:17Z",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-12-27T05:33:04Z",
@@ -10604,16 +10619,16 @@
   },
   "sstraus/tuicommander": {
     "stars": 184,
-    "pushedAt": "2026-12-25T22:16:27Z",
+    "pushedAt": "2026-12-31T10:56:52Z",
     "release": {
-      "tag": "v2.1.6",
-      "date": "2026-12-19T01:36:11Z",
-      "url": "https://github.com/sstraus/tuicommander/releases/tag/v2.1.6"
+      "tag": "v2.1.7",
+      "date": "2026-12-31T10:55:30Z",
+      "url": "https://github.com/sstraus/tuicommander/releases/tag/v2.1.7"
     }
   },
   "oguzkaganeren/8bitdo-ultimate2-linux-rs": {
     "stars": 1,
-    "pushedAt": "2026-12-29T17:40:20Z",
+    "pushedAt": "2026-12-30T19:44:17Z",
     "release": {
       "tag": "v0.2.1",
       "date": "2026-12-29T17:40:25Z",
@@ -10622,7 +10637,7 @@
   },
   "polylint/uncomment": {
     "stars": 162,
-    "pushedAt": "2026-12-30T00:30:01Z",
+    "pushedAt": "2026-12-30T23:05:07Z",
     "release": {
       "tag": "v3.12.3",
       "date": "2026-12-21T13:43:58Z",
@@ -10639,8 +10654,8 @@
     }
   },
   "codecoradev/uteke": {
-    "stars": 350,
-    "pushedAt": "2026-12-29T18:53:56Z",
+    "stars": 351,
+    "pushedAt": "2026-12-31T09:28:14Z",
     "release": {
       "tag": "v0.24.2",
       "date": "2026-11-27T01:31:31Z",
@@ -10648,7 +10663,7 @@
     }
   },
   "dankakshat/Veloce-Browser": {
-    "stars": 11,
+    "stars": 12,
     "pushedAt": "2026-12-29T06:24:32Z",
     "release": {
       "tag": "v0.1.2",
@@ -10667,7 +10682,7 @@
   },
   "tgotwig/vidmerger": {
     "stars": 155,
-    "pushedAt": "2026-12-27T16:08:02Z",
+    "pushedAt": "2026-12-30T19:38:36Z",
     "release": {
       "tag": "0.4.5",
       "date": "2026-12-15T12:20:28Z",
@@ -10675,12 +10690,12 @@
     }
   },
   "byKarpe/VisualLab": {
-    "stars": 1,
-    "pushedAt": "2026-12-29T00:20:02Z",
+    "stars": 2,
+    "pushedAt": "2026-12-30T20:21:06Z",
     "release": {
-      "tag": "v0.2.0",
-      "date": "2026-12-29T00:35:56Z",
-      "url": "https://github.com/byKarpe/VisualLab/releases/tag/v0.2.0"
+      "tag": "v0.3.0",
+      "date": "2026-12-30T20:35:06Z",
+      "url": "https://github.com/byKarpe/VisualLab/releases/tag/v0.3.0"
     }
   },
   "YounesBDz/voltopt": {
@@ -10711,7 +10726,7 @@
     }
   },
   "bytecodealliance/wasmtime": {
-    "stars": 19067,
+    "stars": 19073,
     "pushedAt": "2026-12-28T17:52:45Z",
     "release": {
       "tag": "v52.0.1",
@@ -10720,8 +10735,8 @@
     }
   },
   "y0sif/whisrs": {
-    "stars": 179,
-    "pushedAt": "2026-12-30T10:33:54Z",
+    "stars": 191,
+    "pushedAt": "2026-12-31T09:01:34Z",
     "release": {
       "tag": "v0.3.2",
       "date": "2026-12-29T13:35:07Z",
@@ -10729,8 +10744,8 @@
     }
   },
   "DEEIX-AI/Winc": {
-    "stars": 9119,
-    "pushedAt": "2026-12-30T11:44:39Z",
+    "stars": 9864,
+    "pushedAt": "2026-12-31T11:07:00Z",
     "release": {
       "tag": "v0.4.0",
       "date": "2026-12-27T16:51:45Z",
@@ -10738,8 +10753,8 @@
     }
   },
   "HuhDept/WinRust": {
-    "stars": 20538,
-    "pushedAt": "2026-12-30T11:10:56Z",
+    "stars": 21512,
+    "pushedAt": "2026-12-31T10:47:18Z",
     "release": {
       "tag": "v0.9.1",
       "date": "2026-12-29T19:33:22Z",
@@ -10747,8 +10762,8 @@
     }
   },
   "SanX4/Wren-DAW": {
-    "stars": 4,
-    "pushedAt": "2026-12-30T10:30:15Z",
+    "stars": 5,
+    "pushedAt": "2026-12-31T09:48:18Z",
     "release": {
       "tag": "v0.11.0",
       "date": "2026-12-29T23:10:15Z",
@@ -10792,7 +10807,7 @@
     }
   },
   "ItIsNotKeshav/Zeus": {
-    "stars": 44,
+    "stars": 45,
     "pushedAt": "2026-12-29T16:00:35Z",
     "release": {
       "tag": "v0.48.0",
@@ -10801,7 +10816,7 @@
     }
   },
   "ShiroKSH/RustZip": {
-    "stars": 2,
+    "stars": 3,
     "pushedAt": "2026-12-27T22:09:11Z",
     "release": {
       "tag": "v0.1.0",
